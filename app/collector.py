@@ -151,21 +151,24 @@ def collect(url):
     thread.join(max(0,min(.12,deadline-time.monotonic())))
     return {**fields,**age,"dns_resolved":1,"https":int(urlsplit(url).scheme=="https")}
 
-def reply(request):
+def inspect_page(url):
     try:
-        print(json.dumps({"ok":True,"fields":collect(request["url"])}))
+        return {"ok":True,"fields":collect(url)}
     except InputError as exc:
-        print(json.dumps({"ok":False,"invalid":True,"reason":str(exc)}))
+        return {"ok":False,"invalid":True,"reason":str(exc)}
     except Unavailable as exc:
-        print(json.dumps({"ok":False,"reason":str(exc)}))
+        return {"ok":False,"reason":str(exc)}
     except ssl.SSLCertVerificationError:
-        print(json.dumps({"ok":False,"reason":"The site’s TLS certificate could not be verified."}))
+        return {"ok":False,"reason":"The site’s TLS certificate could not be verified."}
     except socket.gaierror:
-        print(json.dumps({"ok":False,"reason":"The hostname could not be resolved."}))
+        return {"ok":False,"reason":"The hostname could not be resolved."}
     except TimeoutError:
-        print(json.dumps({"ok":False,"reason":"The site did not respond before the page check timed out."}))
+        return {"ok":False,"reason":"The site did not respond before the page check timed out."}
     except Exception:
-        print(json.dumps({"ok":False,"reason":"The website could not be reached or verified."}))
+        return {"ok":False,"reason":"The website could not be reached or verified."}
+
+def reply(request):
+    print(json.dumps(inspect_page(request["url"])))
 
 if __name__=="__main__":
     if "--worker" in sys.argv:

@@ -7,7 +7,8 @@ from app.storage import ROOT,database,release_dir,stamp
 
 def run(identifier):
     with database() as db:
-        if not db.execute("UPDATE jobs SET status='running',detail='Training and validating classifiers' WHERE id=? AND status='queued'",(identifier,)).rowcount:
+        import time
+        if not db.execute("UPDATE jobs SET status='running',detail='Training and validating classifiers',started=? WHERE id=? AND status='queued'",(time.time(),identifier)).rowcount:
             return
         rows=db.execute("SELECT features,group_name,status,review_time,url_hash FROM reports WHERE status IN ('legitimate','phishing') ORDER BY id").fetchall()
     output=release_dir(identifier)
@@ -24,6 +25,8 @@ def run(identifier):
         metrics=(output/"metrics.json").read_text(encoding="utf-8");json.loads(metrics)
         with database() as db:
             db.execute("INSERT INTO releases VALUES(?,?, 'candidate',?,0)",(identifier,stamp(),metrics))
+            from app.release_files import persist
+            persist(db,identifier,output)
             db.execute("UPDATE jobs SET status='succeeded',detail='Candidate evaluated and ready for approval' WHERE id=?",(identifier,))
     except Exception as exc:
         with database() as db:

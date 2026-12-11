@@ -1,4 +1,7 @@
 import asyncio
+import os
+import json
+import threading
 import secrets
 import time
 from functools import lru_cache
@@ -6,14 +9,18 @@ from urllib.parse import urlsplit
 
 from ml.engine import family_predictions, lexical, load_release, predict, registered_domain
 from ml.url_intelligence import SOURCE, URL_WARNING, decision, lookup, url_risk
-from app.network import public_url
-from app.storage import ROOT,database,release_dir,stamp
+from app.network import InputError, public_url
+from app.storage import ROOT,database,database_url,release_dir,stamp
 
 @lru_cache(maxsize=4)
 def release(identifier):
-    return load_release(release_dir(identifier))
+    from app.release_files import restore
+    return load_release(restore(identifier))
 
 def active_release():
+    if os.environ.get("VERCEL") and not database_url():
+        identifier = json.loads((ROOT/"models/default.json").read_text())["release"]
+        return identifier,release(identifier)
     with database() as db:
         row=db.execute("SELECT id FROM releases WHERE active=1").fetchone()
     if not row:
@@ -21,9 +28,12 @@ def active_release():
     return row[0],release(row[0])
 
 pool = None
+cloud_slots = threading.BoundedSemaphore(4)
 
 async def start_workers():
     global pool
+    if os.environ.get("VERCEL"):
+        return
     from app.workers import EvidencePool
     pool=EvidencePool()
     await pool.start()
@@ -33,6 +43,23 @@ async def close_workers():
         await pool.close()
 
 async def evidence(url):
+    if os.environ.get("VERCEL"):
+        # The slot belongs to the actual work, even if the HTTP caller times out.
+        def inspect():
+            from app.collector import inspect_page
+            if not cloud_slots.acquire(blocking=False):
+                return {"ok":False,"reason":"The scanner is busy. Please retry."}
+            try:
+                return inspect_page(url)
+            finally:
+                cloud_slots.release()
+        try:
+            report = await asyncio.wait_for(asyncio.to_thread(inspect), 2.8)
+        except TimeoutError:
+            return None,"The website did not supply evidence within the scan deadline."
+        if report.get("invalid"):
+            raise InputError(report["reason"])
+        return report.get("fields"), report.get("reason")
     return await pool.read(url)
 
 def observations(page,host):

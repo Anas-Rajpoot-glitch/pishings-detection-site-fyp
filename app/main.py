@@ -8,6 +8,7 @@ import sqlite3
 import subprocess
 import sys
 import time
+import threading
 import zipfile
 from collections import OrderedDict, deque
 from contextlib import asynccontextmanager
@@ -23,13 +24,25 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from app import service
 from ml.url_intelligence import intelligence, lookup
 from app.network import InputError, public_url
-from app.storage import ROOT,database,digest,initialize,password_hash,release_dir,stamp,state,verify_password
+from app.storage import ROOT,database,database_url,digest,initialize,password_hash,release_dir,stamp,state,verify_password
+
+_schema_lock = threading.Lock()
+_schema_ready = False
+
+def ensure_cloud_storage():
+    global _schema_ready
+    with _schema_lock:
+        if not _schema_ready:
+            initialize()
+            _schema_ready = True
 
 @asynccontextmanager
 async def lifespan(app):
-    initialize()
+    if not os.environ.get("VERCEL"):
+        initialize()
     try:
-        await asyncio.to_thread(service.active_release)
+        if not os.environ.get("VERCEL"):
+            await asyncio.to_thread(service.active_release)
     except (RuntimeError,ValueError,FileNotFoundError):
         pass
     await service.start_workers()
@@ -40,6 +53,7 @@ async def lifespan(app):
 
 app=FastAPI(title="LinkSentry",docs_url=None,redoc_url=None,openapi_url=None,lifespan=lifespan)
 hosts=os.environ.get("LINKSENTRY_HOSTS","localhost,127.0.0.1,[::1],testserver").split(",")
+hosts.extend(os.environ[key] for key in ("VERCEL_URL","VERCEL_PROJECT_PRODUCTION_URL","VERCEL_BRANCH_URL") if os.environ.get(key))
 app.add_middleware(TrustedHostMiddleware,allowed_hosts=[s.strip() for s in hosts])
 calls=OrderedDict()
 
@@ -64,8 +78,19 @@ async def browser_policy(request:Request,call_next):
         return Response(status_code=204,headers={"Access-Control-Allow-Origin":origin,
             "Access-Control-Allow-Methods":"POST","Access-Control-Allow-Headers":"Content-Type, X-Requested-With","Vary":"Origin"})
     if request.method not in {"GET","HEAD","OPTIONS"}:
-        if (origin and origin!=str(request.base_url).rstrip("/") and not ext_scan) or request.headers.get("x-requested-with")!="LinkSentry":
+        expected_origin = ("https://"+request.url.netloc if os.environ.get("VERCEL") else str(request.base_url).rstrip("/"))
+        if (origin and origin!=expected_origin and not ext_scan) or request.headers.get("x-requested-with")!="LinkSentry":
             return JSONResponse({"detail":"This action must come from the checker."},status_code=403)
+    if os.environ.get("VERCEL") and request.url.path.startswith("/api/"):
+        if database_url():
+            try:
+                await asyncio.to_thread(ensure_cloud_storage)
+            except Exception:
+                return JSONResponse({"ready":False,"storage_ready":False,"detail":"Persistent storage is unavailable."},
+                                    status_code=503,headers={"Cache-Control":"no-store"})
+        elif request.url.path not in {"/api/status","/api/session","/api/scans"}:
+            return JSONResponse({"detail":"Connect Supabase to enable persistent accounts and reports."},
+                                status_code=503,headers={"Cache-Control":"no-store"})
     resp=await call_next(request)
     if ext_scan:
         resp.headers["Access-Control-Allow-Origin"]=origin
@@ -80,6 +105,8 @@ async def browser_policy(request:Request,call_next):
     return resp
 
 def user(request:Request):
+    if os.environ.get("VERCEL") and not database_url():
+        return None
     cookie=request.cookies.get("ls_session","")
     if not cookie or request.headers.get("origin","").startswith("chrome-extension:"):
         return None
@@ -163,7 +190,8 @@ def logout(request:Request,response:Response):
 def status():
     try:
         identifier,_=service.active_release()
-        return {"ready":True,"model_version":identifier,"url_model_version":intelligence()[3]}
+        return {"ready":True,"model_version":identifier,"url_model_version":intelligence()[3],
+                "storage_ready":bool(database_url()) or not os.environ.get("VERCEL")}
     except (RuntimeError,ValueError,OSError):
         return {"ready":False,"model_version":None}
 
@@ -234,6 +262,8 @@ def train(u=Depends(admin)):
             db.execute("INSERT INTO jobs VALUES(?,?,?,?,?,?)",(identifier,stamp(),"queued","Waiting to train",u["id"],time.time()))
         except sqlite3.IntegrityError:
             raise HTTPException(409,"Another training job is already in progress.")
+    if database_url():
+        return {"id":identifier,"status":"queued"}
     try:
         subprocess.Popen([sys.executable,"-m","app.jobs",identifier],cwd=ROOT,
             stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,

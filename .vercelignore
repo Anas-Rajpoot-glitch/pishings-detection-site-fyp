@@ -1,0 +1,14 @@
+.git/
+.venv/
+.pytest_cache/
+**/__pycache__/
+state/
+.env
+.env.*
+docs/
+research/
+tests/
+data/
+models/**/*.csv
+models/**/*.md
+.github/
