@@ -43,6 +43,7 @@ def connect(url):
     # Supabase Marketplace can include this Prisma-specific option.
     query = dict(parse_qsl(parts.query))
     query.pop("pgbouncer", None)
+    query.pop("supa", None)  # Marketplace client attribution, unsupported by libpq.
     if parts.hostname not in {"localhost", "127.0.0.1", "::1"}:
         if query.get("sslmode") not in {"verify-ca", "verify-full"}:
             query["sslmode"] = "require"
