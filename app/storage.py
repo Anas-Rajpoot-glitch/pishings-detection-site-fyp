@@ -75,6 +75,9 @@ def initialize():
             db.execute("""CREATE TABLE IF NOT EXISTS release_files(
                 release_id TEXT NOT NULL REFERENCES releases(id),name TEXT NOT NULL,
                 content BYTEA NOT NULL,PRIMARY KEY(release_id,name))""")
+            db.execute("""CREATE OR REPLACE VIEW reviewed_training_inputs WITH (security_barrier=true) AS
+                SELECT id,features,group_name,status,review_time,url_hash FROM reports
+                WHERE status IN ('legitimate','phishing')""")
         preferred_path = ROOT / "models" / "default.json"
         preferred = json.loads(preferred_path.read_text(encoding="utf-8"))["release"] if preferred_path.exists() else "initial"
         for identifier in ("initial", "enhanced"):

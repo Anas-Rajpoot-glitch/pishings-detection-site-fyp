@@ -3,14 +3,17 @@ import json
 import os
 import subprocess
 import sys
-from app.storage import ROOT,database,release_dir,stamp
+from app.storage import ROOT,database,database_url,release_dir,stamp
 
 def run(identifier):
     with database() as db:
         import time
         if not db.execute("UPDATE jobs SET status='running',detail='Training and validating classifiers',started=? WHERE id=? AND status='queued'",(time.time(),identifier)).rowcount:
             return
-        rows=db.execute("SELECT features,group_name,status,review_time,url_hash FROM reports WHERE status IN ('legitimate','phishing') ORDER BY id").fetchall()
+        if database_url():
+            rows=db.execute("SELECT features,group_name,status,review_time,url_hash FROM reviewed_training_inputs ORDER BY id").fetchall()
+        else:
+            rows=db.execute("SELECT features,group_name,status,review_time,url_hash FROM reports WHERE status IN ('legitimate','phishing') ORDER BY id").fetchall()
     output=release_dir(identifier)
     output.parent.mkdir(parents=True,exist_ok=True)
     reviewed=output.parent/(identifier+"-labels.json")
