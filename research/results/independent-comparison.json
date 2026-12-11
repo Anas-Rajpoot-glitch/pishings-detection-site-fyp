@@ -1,0 +1,280 @@
+{
+  "source": "https://huggingface.co/datasets/phreshphish/phreshphish/resolve/eca603e0ecd4f698f8d4d226c088659e72681239/data/test-000.parquet",
+  "source_license": "CC BY 4.0, Dalton et al., PhreshPhish",
+  "sampling": "One reserved official PhreshPhish test shard. Balanced subset, one example per unseen domain.",
+  "feature_snapshot_sha256": "170f5ff79eab277e17cfdf595db93042eca49b1a8258846da3560744d47c0712",
+  "cohort_sha256": "a889c681526442222b3fd5e28281260bb85c4b52f2d519e0bcf532cba66876a6",
+  "class_counts": {
+    "0": 269,
+    "1": 269
+  },
+  "eligible": 538,
+  "assessed": 378,
+  "coverage": {
+    "estimate": 0.7026022304832714,
+    "numerator": 378,
+    "denominator": 538,
+    "ci95_wilson": [
+      0.6626501533830268,
+      0.7396815553689616
+    ]
+  },
+  "coverage_by_class": {
+    "0": {
+      "estimate": 0.5464684014869888,
+      "numerator": 147,
+      "denominator": 269,
+      "ci95_wilson": [
+        0.48673886376638525,
+        0.6048894397475229
+      ]
+    },
+    "1": {
+      "estimate": 0.8587360594795539,
+      "numerator": 231,
+      "denominator": 269,
+      "ci95_wilson": [
+        0.8120503229668511,
+        0.8953201801605187
+      ]
+    }
+  },
+  "observation_dates": [
+    "2025-09-08",
+    "2025-12-15"
+  ],
+  "outcomes": {
+    "exceeds_live_byte_limit": 160,
+    "complete": 378
+  },
+  "releases": {
+    "initial": {
+      "model_sha256": "02538a86aff22a1d11844d34fb7f158a426229ab62a6bbbae47492f484a300e5",
+      "group_intersection": 0,
+      "frozen_threshold": 0.4455227001841341,
+      "metrics": {
+        "confusion": {
+          "tn": 98,
+          "fp": 49,
+          "fn": 63,
+          "tp": 168
+        },
+        "accuracy": {
+          "estimate": 0.7037037037037037,
+          "numerator": 266,
+          "denominator": 378,
+          "ci95_wilson": [
+            0.6558086417064044,
+            0.7475001044827192
+          ]
+        },
+        "recall": {
+          "estimate": 0.7272727272727273,
+          "numerator": 168,
+          "denominator": 231,
+          "ci95_wilson": [
+            0.6664734035779968,
+            0.7806367469349477
+          ]
+        },
+        "false_positive_rate": {
+          "estimate": 0.3333333333333333,
+          "numerator": 49,
+          "denominator": 147,
+          "ci95_wilson": [
+            0.2622298274704409,
+            0.4129257936493038
+          ]
+        },
+        "precision": {
+          "estimate": 0.7741935483870968,
+          "numerator": 168,
+          "denominator": 217,
+          "ci95_wilson": [
+            0.7140738597803888,
+            0.8247742380154994
+          ]
+        },
+        "f1": 0.75,
+        "roc_auc": 0.732764967458845
+      },
+      "warnings_per_all_phishing": {
+        "estimate": 0.6245353159851301,
+        "numerator": 168,
+        "denominator": 269,
+        "ci95_wilson": [
+          0.5652964586845414,
+          0.6802673947327321
+        ]
+      }
+    },
+    "enhanced": {
+      "model_sha256": "b881c3326888c9e162ff2220c5289632e5fa946fb4dde2b1d68ee0b85379070e",
+      "group_intersection": 0,
+      "frozen_threshold": 0.6072603124675793,
+      "metrics": {
+        "confusion": {
+          "tn": 117,
+          "fp": 30,
+          "fn": 71,
+          "tp": 160
+        },
+        "accuracy": {
+          "estimate": 0.7328042328042328,
+          "numerator": 277,
+          "denominator": 378,
+          "ci95_wilson": [
+            0.6860175234460211,
+            0.7749067579129774
+          ]
+        },
+        "recall": {
+          "estimate": 0.6926406926406926,
+          "numerator": 160,
+          "denominator": 231,
+          "ci95_wilson": [
+            0.630393797749691,
+            0.7485852822089001
+          ]
+        },
+        "false_positive_rate": {
+          "estimate": 0.20408163265306123,
+          "numerator": 30,
+          "denominator": 147,
+          "ci95_wilson": [
+            0.1468610105822017,
+            0.276374479977345
+          ]
+        },
+        "precision": {
+          "estimate": 0.8421052631578947,
+          "numerator": 160,
+          "denominator": 190,
+          "ci95_wilson": [
+            0.7835473834899592,
+            0.8871037805639167
+          ]
+        },
+        "f1": 0.7600950118764845,
+        "roc_auc": 0.7964778985187149
+      },
+      "warnings_per_all_phishing": {
+        "estimate": 0.5947955390334573,
+        "numerator": 160,
+        "denominator": 269,
+        "ci95_wilson": [
+          0.5351931754454005,
+          0.6517285637229719
+        ]
+      }
+    },
+    "uci967": {
+      "model_sha256": "5fac151c42bc16dcfe11438a615a89c68c0966e67926a50bb2f223e1e029c43b",
+      "group_intersection": 0,
+      "frozen_threshold": 0.39,
+      "metrics": {
+        "confusion": {
+          "tn": 0,
+          "fp": 147,
+          "fn": 0,
+          "tp": 231
+        },
+        "accuracy": {
+          "estimate": 0.6111111111111112,
+          "numerator": 231,
+          "denominator": 378,
+          "ci95_wilson": [
+            0.5610838349535613,
+            0.6589027538768698
+          ]
+        },
+        "recall": {
+          "estimate": 1.0,
+          "numerator": 231,
+          "denominator": 231,
+          "ci95_wilson": [
+            0.9836423311284778,
+            0.9999999999999999
+          ]
+        },
+        "false_positive_rate": {
+          "estimate": 1.0,
+          "numerator": 147,
+          "denominator": 147,
+          "ci95_wilson": [
+            0.9745331366407661,
+            1
+          ]
+        },
+        "precision": {
+          "estimate": 0.6111111111111112,
+          "numerator": 231,
+          "denominator": 378,
+          "ci95_wilson": [
+            0.5610838349535613,
+            0.6589027538768698
+          ]
+        },
+        "f1": 0.7586206896551724,
+        "roc_auc": 0.7138439791501016
+      },
+      "warnings_per_all_phishing": {
+        "estimate": 0.8587360594795539,
+        "numerator": 231,
+        "denominator": 269,
+        "ci95_wilson": [
+          0.8120503229668511,
+          0.8953201801605187
+        ]
+      }
+    }
+  },
+  "paired_comparisons": {
+    "initial_to_enhanced": {
+      "paired_rows": 378,
+      "corrections": 31,
+      "regressions": 20,
+      "accuracy_delta": 0.0291005291005291,
+      "paired_stratified_bootstrap_ci95": [
+        -0.005291005291005291,
+        0.06349206349206349
+      ],
+      "bootstrap_reps": 3000,
+      "seed": 20261209,
+      "exact_mcnemar_p": 0.16077960181198847
+    },
+    "initial_to_uci967": {
+      "paired_rows": 378,
+      "corrections": 63,
+      "regressions": 98,
+      "accuracy_delta": -0.09259259259259259,
+      "paired_stratified_bootstrap_ci95": [
+        -0.1402116402116402,
+        -0.04497354497354497
+      ],
+      "bootstrap_reps": 3000,
+      "seed": 20261209,
+      "exact_mcnemar_p": 0.007182068473081054
+    },
+    "enhanced_to_uci967": {
+      "paired_rows": 378,
+      "corrections": 71,
+      "regressions": 117,
+      "accuracy_delta": -0.12169312169312169,
+      "paired_stratified_bootstrap_ci95": [
+        -0.16666666666666666,
+        -0.07671957671957672
+      ],
+      "bootstrap_reps": 3000,
+      "seed": 20261209,
+      "exact_mcnemar_p": 0.0009790560536514442
+    }
+  },
+  "limitations": [
+    "Single published test shard and an artificial equal per-class starting distribution.",
+    "URL and archived HTML are observed. Domain registration, current DNS, redirects and network latency are unavailable. Missing values pass through the trained imputer.",
+    "The archived HTML is a serialized page snapshot. Its UTF-8 byte length approximates the live HTTP body limit and the recorded URL provides the base URL.",
+    "Classification metrics and intervals condition on successfully assessed pages. Coverage is reported against all selected domains.",
+    "Wilson intervals describe sample uncertainty; they do not quantify shifts across time or data sources."
+  ]
+}

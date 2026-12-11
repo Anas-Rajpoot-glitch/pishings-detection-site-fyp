@@ -1,0 +1,3788 @@
+{
+  "source": "https://huggingface.co/datasets/phreshphish/phreshphish/resolve/eca603e0ecd4f698f8d4d226c088659e72681239/data/test-000.parquet",
+  "revision": "eca603e0ecd4f698f8d4d226c088659e72681239",
+  "file": "data/test-000.parquet",
+  "file_sha256": "9ae7908b64cc75669e4be4cbd0fec884ac2b3f4984211eacfbf013a2ada12851",
+  "historical_split_sha256": "e611fb394c51fc5e7cdce61ac0b000f55006fd4757ea62ccda52701915869471",
+  "selection": "Public HTTP(S) input accepted by the scanner. Exclude all primary historical domain groups. Drop mixed-label domains and mixed-label exact documents. Keep smallest archive ID per domain and document, then smallest equal count per class, capped at 300 per class, before applying the payload limit. No model predictions used.",
+  "counts": {
+    "input_benign": 547,
+    "input_phish": 453,
+    "historical_group_overlap_benign": 98,
+    "historical_group_overlap_phish": 35,
+    "invalid_address_benign": 7,
+    "invalid_address_phish": 5,
+    "repeat_domain_rows": 128,
+    "duplicate_document_rows": 34,
+    "eligible_distinct_benign_domains": 424,
+    "eligible_distinct_phish_domains": 269
+  },
+  "rows": [
+    {
+      "archive_id": "000f2efa7bc70102a3923fe4e2ceb24eeb01bfff0f27ffb130424038cca9cede",
+      "group_id": "5bca7546aa4a824705d61fbb46079e982a4b5f1bc46b06c4bb62e0a6eb31d46e",
+      "html_sha256": "0fd8b7db55da29d3f77579772e7fdefa6d08fbb39159cd71c6385cdda3725937",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "009efbece5b543770c40ac933a524d7386b473fc4500ea544a488444a62838ad",
+      "group_id": "31fd552127781024d53eee71124f154cf1497b0c6312775ff1e555523c644cd9",
+      "html_sha256": "d379b3ca3c8858d5ba2182684bb4c46a792dff10784d09fb88d9c1b22f0da075",
+      "label": 0,
+      "date": "2025-09-19"
+    },
+    {
+      "archive_id": "0222e23e16294fe3b17cc3827809f14dd8322920a392cfc1498d9005880cab76",
+      "group_id": "43ccf1032e3956418ab3e3cb7badb00cf61370659727ebb907bf152ac936bc45",
+      "html_sha256": "da6a9bb14c558f977d8b1afed1bf7faae497e0af44a17f4f20683889d8f76a32",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "039bcf326cd3e30b299e61434f2a343c035b1f6577381e50816b557272188da8",
+      "group_id": "76a73b6efbc0b39eff924cf99943037169aeb2189b4f8e95e4504e521cbadc03",
+      "html_sha256": "b61d0e186f0c33d54ede289ec015278d212a9be1ad49a62293b186e2de6df4fa",
+      "label": 0,
+      "date": "2025-10-03"
+    },
+    {
+      "archive_id": "0487bee5439d2b7a085bd3239011bfe11be55059e3c1712d3675bdb6eb850c15",
+      "group_id": "8b4b921e012dc69e39b70451173415ff0b7a31823219493ef3cb98412147a5ec",
+      "html_sha256": "c704f5bd588018dd0f55605537adc117d057b8b0262705fe050c59286a47a311",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "053181ee97550e7915a72a1e0f1f72441705638278f5065ba4eb50b5a78d087d",
+      "group_id": "382b3131eeef75fd79ca2d5de31c255514edd94454eeab1831c31211e7c97809",
+      "html_sha256": "d8eda757f44f61a641f0056340a52f59ba0558121b08b6b827766b15726c40f6",
+      "label": 0,
+      "date": "2025-10-14"
+    },
+    {
+      "archive_id": "059bf31431cc3121e3b5ff2fe0aef2684cbba03cc0da9479820c86611dcbdab2",
+      "group_id": "79f88321b273404a6232cf899802259d93cb58df97bc46ebe1dd6512fcd7eaf9",
+      "html_sha256": "6b15f63440963d6e7f0eebb61de22c336e5dd00c691a2d876d724a39525b4f9a",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "0601a993f0f5b8125d62264863a4a7759f56ff4544c4e231429f2dbbb0b01a46",
+      "group_id": "00f3f10e45c17acd237d0804ddf3d7aa511b002b0445034b0ab9f1d98a924854",
+      "html_sha256": "173183e4e681d0d84610843c2d8b3767d695aa97390237c1ebf9be9c190404c6",
+      "label": 0,
+      "date": "2025-10-05"
+    },
+    {
+      "archive_id": "0625a287ac47e493ef590adf8752e25930ac2b1688615896b0c1b397e454d740",
+      "group_id": "4bc06a633a4298951d56324d8d99f5de3143b065b9be9e5be5a2003bf0991c0d",
+      "html_sha256": "c4640df9e94f69b9b75903dbe7b420ddd912b0691b6412553296f498aeb23c51",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "06fe6bcee277fb0d10806052337b1a5a5b586677e6ec311a67cbfb0b85aa75c6",
+      "group_id": "6ca194259c03822c00ce85c8d9d19f2bd40526cfe8709bf7682d0c20027cf257",
+      "html_sha256": "6a29ca0093ded94edeab777dda87f389d2a72b36196ccdc372a1b7c281e50f83",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "0798fc78483b7704e6a345acd092e57cf35f0b42fc1abe2c2f494b0a4b6d76ad",
+      "group_id": "5153da53ff18629b59cbbb9f1071fe64933e7c1db5d58661afde15a3de2139cc",
+      "html_sha256": "12042322c0da54bb475a20f048f89db1d2beec2d61738cc89fbe3e28c9234544",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "07f94c06f5bedfff44cb76bdc9d0b1bf585ebe2f2fa72d563419025ebd957c09",
+      "group_id": "8fe3d03511e89360e2e34f7c9ba7be265bf4a2cdc4a0504102b730f73e27c21b",
+      "html_sha256": "20f73e44c69ccf5ea76827a11a7de2b9bc3a9209774847705f38494a3719424e",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "080be12cf42524a227bd99c05e4afc03a64c4a17ffb8893547b9c7d8ffd9d1c2",
+      "group_id": "aea963ceb60faeac6f8b66d6ee2a3e869a9d682ee4ebda4ff305823a6e4ddc4a",
+      "html_sha256": "18542becdd75ebf02b71131db30358aaf4a93e4823b6800d93278b9ef309baf0",
+      "label": 0,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "089d78f6729f24f0e4cff7a523a26dcb0509018e2aa8f07a581214051aed36f2",
+      "group_id": "cacff264281773e88f79d9c391a87fc946d030e0fa61a73be55c0ff3b4fdf136",
+      "html_sha256": "29b64e9972d649b40817fd355d48af1e5492920ea720bc7afcd3d18df4c11011",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "09304b5d1112abe8c77c5d53a819d50b5abe23183f0c6f52f27eb9a578555339",
+      "group_id": "6804ea71aae52082214945e3a43c451d398ec6c2b80be1665b9b4124ee78c7d7",
+      "html_sha256": "a203ff2215bfbcc402c9a1edd6d854e1a45d3947747ff4758857b44a87883358",
+      "label": 0,
+      "date": "2025-10-02"
+    },
+    {
+      "archive_id": "09a12eb913420543432d77851c06f1974b2edda5aaf249ae039aa425c24709f8",
+      "group_id": "56131a46ca2a3885a68299da686c0c8090b529a848bb8637f819ad06ffb8a13f",
+      "html_sha256": "6d4b3bb1f9b2b4f9a9d3efc14377614ec501353b795964a4b3faf6cdf484f2ad",
+      "label": 0,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "09bf851cc6836c9147d643d0569b1328f019140a90e23357862b69e6184697c8",
+      "group_id": "644d4f5dd5c9655543bbdd6fe013b5efa35be63e6dd9f5ef578d068ef9602a67",
+      "html_sha256": "fa80c32f2cc763262bfea14c48d339f727abe617ce16b25c14fa3f5b2a3a6ac9",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "09e5bfafef44e697f762e60fc31e5c86640fca135c58c2ed313ce6fffb5f8dcc",
+      "group_id": "9d863b58967aed507b79535f8c0b1c7fc7c1748394e0ae48c53e93cb9b01132e",
+      "html_sha256": "f28ad86e737224a0cb38603a7e92ab43e7c199756a2016f59f8199865ce15898",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "0ab2b4f0cce02da186c781fc25c2d63b5e03a997cea8525c5867a00a10ad04c6",
+      "group_id": "5932639b223f57b9cabbc3150e43f4f9f6b5a64dcee1bda85f925264030388f6",
+      "html_sha256": "7e26f41089122f1555550f1bf774eb4ee977d2964e4ce31112a9672b9f74adfd",
+      "label": 0,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "0be5060cdca7ad0969df3213635a147c4a49babe2416fdb076482cf2262bfe3c",
+      "group_id": "961b452fc33bce55d59d659acbf0861e582a6d6405f824a1524bb0a6ac051588",
+      "html_sha256": "280e1de18d1c229c42578549e87d5182a8c1700595316e97877c740e4e97027d",
+      "label": 0,
+      "date": "2025-10-02"
+    },
+    {
+      "archive_id": "0c0b7fd871e473498aa3e667149c408c59a6070923cd7a82a16aaae999a13cf8",
+      "group_id": "58503eba1016a5c1f21e3381de4c952ae58103017ac1d67b529790e65e3316a9",
+      "html_sha256": "149d28a702be9faf1bde2c4506aa46c7d33152ddad4165d8fcb88ae787d01511",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "0c54afbf96ea2f85ba37071fe826e7a38cb9030c1fee0ebd661f66dde762caa8",
+      "group_id": "2c4893f8dd72fa9129ceca4e76917b591503d3a08c4671a2220cbdbae26a2d04",
+      "html_sha256": "e1ad732bc66e5be030a76a5f298475e5a3b78ab215ef78fca1f866e19d220980",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "0d5eb868ed9bc20c407d815afbd4d1e594111ec873971e68e0afd7c493acb4bc",
+      "group_id": "2eba9e65e8688c5ee802af789e6e9f299eb0f4ba7897223483367148e310130e",
+      "html_sha256": "ffa9576234377f49fd3cd60a7282d0fe3e9ed409a533f7dc6eaaec11f988d894",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "0edc8236d769ecff35fc1bf35128211845d4d31522c90fdba2e4804f8841cade",
+      "group_id": "6a594211058ae491db366243c1c31d4ea9b3c89cbad67005a401bc7f3a5d9e09",
+      "html_sha256": "eefea4ad845735bf5305d4aa325e7b39bf4eeb7a225048be606ce363795eed63",
+      "label": 0,
+      "date": "2025-09-22"
+    },
+    {
+      "archive_id": "1062c448385396486601b5ac8d477e145f332b91daef96832b638964adee46d5",
+      "group_id": "f83c96b03a2c14b9bab076805e2c8a81dfc3952d59b5edc7ae9495a19f546224",
+      "html_sha256": "2822ef97d38c776ad678a9baa914a4b24a5dc8a47efe786bfdfa68f75d54884d",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "10bb2951b40c37e7ded7ff7dfb41a55e7073d19deb2310ec0592007dcb38d314",
+      "group_id": "db4c7d3514cc5ba65b1d3179e86c16d270c62430d1d25819ce5c07df15dcdede",
+      "html_sha256": "e0bb13192016ba29cbcc3b4dc02a9b327e79bcdeba5745756d273a20157c324c",
+      "label": 0,
+      "date": "2025-09-26"
+    },
+    {
+      "archive_id": "10bfefee498821248df8026582ea95745b07cdc08ed2e5b1b0843012b227a14f",
+      "group_id": "1497b11bab3863e2e262acac457e803876833fea39b1df775321868821338e10",
+      "html_sha256": "9422166e47275840d1a28098083bcadd9d13bdcb4606b6e06a47b3f0d253f068",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "10edf1efea6321f7a101f6ca774bc89855a729c3680522279494cd89b0de9e22",
+      "group_id": "154cf1b733d07814542f2600ae4706becc82918d947b6414d217a4101cf1ca21",
+      "html_sha256": "07431f357b45cd10c147c0ac02fa39cb2e9bafe3903a8d3a4c185f257e682122",
+      "label": 0,
+      "date": "2025-10-14"
+    },
+    {
+      "archive_id": "1125fd1719b41f0a3f9778b06d688b0629f8db5eed4538012fd08f23b8a22a6c",
+      "group_id": "2099436698836ec28f749ee1c4dd734e7184a78ccd3424686ee28b9fb7e7b9fe",
+      "html_sha256": "f69cddad57e778c9455f58fa788d78f0f53a81081f1bbb0f270dadba74554acd",
+      "label": 0,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "11f95cf8e53b8d6038d6d628dc6a2cc759f1b8917f4101a0cb4364505f671efd",
+      "group_id": "98cab6968c6acad6b89b7ab5f5b9ba6ca3fc8d67417694c2e81ddf2bbfdc6f3e",
+      "html_sha256": "d023f5e61d81bbe29c21c0ba8aef7eecae49d32876fd3d81bc5db1e5fe1cc159",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "11fdb40e5a437d3206b7495d5d9a459cb1119c805c367ee87710c267586cb977",
+      "group_id": "82f2787b2337ec252abf85f1e058b7ab2b95fa6e563857647302189abe3fbcd2",
+      "html_sha256": "0d69c561944a288f512183f6977660931b0fba0c1549d8403ce465a5f7d58a3b",
+      "label": 0,
+      "date": "2025-12-15"
+    },
+    {
+      "archive_id": "12144b0881d57d06e596db8fec74887769c6d1cf57677791af4a4b649d9e8ff7",
+      "group_id": "925da9f2a6beb7b366f3ddaed45a5bd97e2bb7cb13f7fd1aefc547c64d59ade4",
+      "html_sha256": "5fbf34a519abcd422e05ef5c2d78352d8ca9caeef4ed8e6048b18fdbf0d90da8",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "123beab6759be12d2ffae070301137cf665dca55c35d4860b8d5a9283535c968",
+      "group_id": "9d34d39baf76ea07f1e580eef7bb54d7b42ad3393ee154f0d549abdfd77145da",
+      "html_sha256": "a626c444f740d6d98303755efd403c22f157bbffb09b064647b21f1f961c407f",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "125e107807121c9c3b89eee71c6859fa0fc082f9e9a72e92b5e471091062c3d6",
+      "group_id": "cc0ba53369aed91c7778621295d48c3cf46236b78f63776ff52b34fea0fb7d7b",
+      "html_sha256": "0411cfe34fe32fecdab0915a08f0d575e1a86571f120015b6c0c844ab6439260",
+      "label": 0,
+      "date": "2025-09-22"
+    },
+    {
+      "archive_id": "127a5d7727c2a3a698dccc8d9b970ea0b0da2e72b9fada3cd9d1b0870b45d654",
+      "group_id": "dd4b617c0be66972e0b24d6e729822be52996c3b2b0eb800aebe511cb3117c3b",
+      "html_sha256": "c474049a95eca0a8bea8350dfa745e5ab48815039984d327bd17a0c1f397fba7",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1343f34195700c9535e0d9fe29dffbcaf4fad0eb2f435122d7efab480c0685d1",
+      "group_id": "edd8ca9b3cc27fa4be0726558fca0d9f3a6a59857d026bb31ea620ba33275e01",
+      "html_sha256": "f0a5cfb11de23ebaa7cd97aed90d3ba9dfd8af94a25e577f086d413e7ca52705",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "1397431635e281474bee2fad88631cc2dd6c58203012cdc2899ee664da7040f2",
+      "group_id": "7795a0faae5ae2c8e3459b0e1cdedd1e7f4be67ceb002ed0d93605b0a9fe427e",
+      "html_sha256": "8d8a1e2619dcd4eb1b42ccb43336b8ca34b05e162ecf95069c81467070d35f3b",
+      "label": 0,
+      "date": "2025-09-10"
+    },
+    {
+      "archive_id": "13b1326a4dbe2e6b3442e31e349d33095d798295164de7fd5344f61172e70d48",
+      "group_id": "8e814cb96802c1d79079347395ddf0f153c9c262a986120fc65ae78775ba7190",
+      "html_sha256": "640e62dc1880b2b6cd6555fb13c82609c71b5497eed3313982a24998f3509cf2",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "13bcac8dce6013170a753ed006e8ece1b258beec664f633ba42a3f880eec65ed",
+      "group_id": "864d8cbde5c95838d4387ad346e08e5f71b5a64961722006da8d7520ede53b04",
+      "html_sha256": "d156126acaa0dfe9a14af4a16e5e6cbd7908d774d3e2bec3e7a1c58b2401ae0f",
+      "label": 0,
+      "date": "2025-09-16"
+    },
+    {
+      "archive_id": "143a74012ef930fa8bfd55ce319a25134ee07be6bc3839469e22ca615cd0b470",
+      "group_id": "bbcf369f40f803f9a979b9376d6025f1c0cfe76ed680595e18650a81fa70ea0c",
+      "html_sha256": "3791a6cde142b3f93eb8b21afe57e068107b2dd3600a05c65d7a802ae7d8e3bd",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "14a5e01a69259a4bd82b61805db1c16d5bb37f5c4705aaa079eb0ae7d30a306e",
+      "group_id": "867996fed3d0ba49fb3412190115d1c9874cb695643e3477614e5b65f178d338",
+      "html_sha256": "20e748346becacdb0082fa6e3719638128adb6ff99d5015e49c8f376329fee40",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "150f1a07b2fc1a86404c46a86cd0ebb3db97d0eeadf1baa9e946177bb1b72fa7",
+      "group_id": "e6ee06eda023aa8e7089a586a90568c9cf2fcf43a4b51ed26e2ae55034117b6f",
+      "html_sha256": "4fc5ed517b576da35a72a45d29632a192b50ae59a74d5340b90d6cb7fc554feb",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "1564fc1a09adde95e4ae7928893afff7506c1766e06adf9ead1af99a835cd266",
+      "group_id": "a74fa3b24347af27ec62d1cb8c28ef44aaeb1e4bb7287edb6f816e96b27a4180",
+      "html_sha256": "30392d648c707f5bea56b87553629c5ebe720634eac12f46cbda3ec3b4e56ee9",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "15f6dbd773460265ae2be801332e1d0506ae882d1da45a566b911bdcb1a28087",
+      "group_id": "e1e2b49c80436444a1b9ee16d1a74cded53c94c2f1b063288eac6cc5a8d536e2",
+      "html_sha256": "da0e9270701dfab10f7021383fdfb1bf1eadd29879fd8ed56c2d4ed2c8f86d53",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "16000ff6d9828e76de93238b2910e52d7c30b59b3d4dbdff22d21a10959ed4e0",
+      "group_id": "7f0be6cb31e9a843d07ac779c76a81d1734791b02e2ff4a0490ea9c8aa81230c",
+      "html_sha256": "67c3d86b47bc62bc800aa424ae4ec8cd3d00e7b912041d4d5df81325bbe5d2b1",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "1665a9528bcd4eb65f501e73590b5cea6cad94d88e7fb2f6b678ffc5322e799b",
+      "group_id": "2fb984514399bbb3caeb5007dc6be972aba78726cffff424fcf712e10a64d9d0",
+      "html_sha256": "89d440e039e0c39d8d9441d6cef44e624a63e4f87c5b9488a14afc5832ea3ee4",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "167843045f129af0afc9632c1410cee4eaf0945bea9e8e3f5172fd3673bccae7",
+      "group_id": "858e564cfabc50df5eb2aa31f2107ec3c1df3bdb7760a3e7647c2589b0f7d13a",
+      "html_sha256": "c857b176d942a0066ad450ba2ff9b8e3d77dff9f6e68ab626c1a01a8fa459c41",
+      "label": 0,
+      "date": "2025-09-13"
+    },
+    {
+      "archive_id": "174a2531217ec4ec33ceeda848d04bad57d55542d9f85070030c5b3c2fcf2cfc",
+      "group_id": "ed10ed72d6a9c6b9d6b1e36276ee5ebe17ffeee4f80a69a7248c25f49d46a8bb",
+      "html_sha256": "75d372ffacc853d16dd3371607295d3ed7bce2084155c983ee6aa6507333a74a",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "17c95d44be12209fa26cc8eb2ad8ba73d13e139c969f69a2413940b8032611c2",
+      "group_id": "fc4d9f64acdf601ea1fa14e1b0db5140f6895254b1a29e574c6e1c7760b9ef40",
+      "html_sha256": "969e2ab3e41818537db58fd44d89c48765472a1eeba23fc930366b9f0f6f8200",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "18e225d4cbb48162e5d164e80ea985e9efacdf0e942bee6e00c949576e5e926f",
+      "group_id": "e74575cfc3200abb3d536a5679fad975824e91248492af555c9e5c4b6a3a5e4b",
+      "html_sha256": "cdc422e1292a43155079f7271ef7d41f65be25f9abff157c4f6b0c2fdc4a5529",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "18e8135b12086cd68ff0c5fb5b3e89c978770924c1fb1f67f0c9fb17f66d8cfd",
+      "group_id": "a2e5b4bd12cff06f6e3c758e41ca1dec0508cffea5fd4d86231fbbf9c54469ee",
+      "html_sha256": "6b007d74f1b6b355ccc97a28f711cd2d2730d9e6b54a17353f12265820413a94",
+      "label": 0,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "190636b1e19143eec496cdacceba093de86eb266d6fe527bc6bc37b440579116",
+      "group_id": "c97e919b74f01ecc9eb07e8d8828ea8b709a5e960e02cf97b650230ed0333b28",
+      "html_sha256": "c28efb244bcda8cd281a33643f60428712a0975e263959b9918cc6d150ea42d9",
+      "label": 0,
+      "date": "2025-09-19"
+    },
+    {
+      "archive_id": "190e9db1474dfbd60709e8fc2659482f4601903c2ef0c9c973d9f2c189d9c389",
+      "group_id": "6c0cec28e3b461ca03044be92e625555364c89d63fae8bda4cb04e3c939d104b",
+      "html_sha256": "f52bc3d332e0d0a579c2ba3754b550a7058f102e6df5dee4f84db1dfed341f6d",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "1ab09a2d509bd3cf966136fe55019efcdd62576d03b94b82d3dc276e3ed6d7da",
+      "group_id": "c0a57f26617e6c0aaf70e7c3b85117cf340eac7e0dbce4e657e71dc14ed1d82d",
+      "html_sha256": "183df110a33c50eb9d27a34630e20bba2780feabb76c7d978bd37218217c0586",
+      "label": 0,
+      "date": "2025-09-26"
+    },
+    {
+      "archive_id": "1b4362139d5b1c7ad9905eb11f3e9aeb131b672033c3d8772a032ad53dac4886",
+      "group_id": "03cc4d31d68ecd70ee52940a6f1b962bd3af630d10809ff323118ae6183234ab",
+      "html_sha256": "16157a688c1ea6922dc711415cc6dbaeb48fb83028aa388db331e36b62e9255e",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "1b7a8c41ee83eaccbed9b1cbeb1c96e035117cafa635f214d54d36bf35e2b284",
+      "group_id": "b90bdc2c02b500d09d6b7c2597ab78902e879f5ae8671422fae0d645e9256ee5",
+      "html_sha256": "ca7878e9a118c7c9bd90e295fc4648774da3e337e4b896a4b2819599070723f2",
+      "label": 0,
+      "date": "2025-09-28"
+    },
+    {
+      "archive_id": "1c062f0aa73df155a14fde86919902191bcc7c09ca6d534080f0391d8905fb06",
+      "group_id": "8bd74f165640ef5eeb596f253a4c5b52dc7bf550a6de43fa9d7364d13c2ed4c1",
+      "html_sha256": "578908ad1b78c673bc92682520e9b2554e415bcc56ad72bb68507461262c24c0",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "1cfa33929863e5da2aa8733225950d584cfecb5845b55b7e8eaf9063a93cfe92",
+      "group_id": "553b41c025a19838400cf7392a7bedfd6f5d2e82214fc07332bb2b1b6d3cb721",
+      "html_sha256": "1c1c4b11c21149f432e3d75b9b51f55a109bdc7e3c3a797199cb575392f0e513",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "1dd543eb9b919c4ba82e05dba76f3a37ba1277b26f77d1ef67868e84f8bba613",
+      "group_id": "702962ec26cb6add65eebab8e8ec9c1fa937ed45be43eaa066c2d344759259b2",
+      "html_sha256": "6adae56f72e3d88995ada7914e361e65992f72f0726415d86a07a4528ced9360",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1e43844512f3b7befd17a99a5448fa1bac4f787de0b4f54e1afde2cb39c0ed79",
+      "group_id": "d0050fd71858b9da1d55f84ed4ef8f1f3f42c3b65936ca5b69a964c8bac6090a",
+      "html_sha256": "bf48439f8549f4faaa181b7e5a09a554b617c70933f657bcbbc01ceca0460da0",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "1e9669ce0e5f9e411710ac254bb9a6b94b379c231b38f5fe2521627bbc80a009",
+      "group_id": "420ab428af8ad9c6402ee2e96d6cbca92b491eef261bf1a68c5b7d71f45228f7",
+      "html_sha256": "a9eb9d070a1750d9e61a36045bac01429ecf09759204ab3287d0dff70c570521",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "20095daa504af05136e97ed4bac798edf4c8abd5fcd901e528e4eaec9e3b9d96",
+      "group_id": "429bdad91c80a6ea656b8af58fc2069d5c0521cc0398c87c30c628bb9a57a2d4",
+      "html_sha256": "42fa1be6a8fd8c780d78c47d7573608307b809ad750001e7eb975a775d009726",
+      "label": 0,
+      "date": "2025-09-23"
+    },
+    {
+      "archive_id": "2061796b994f3de7334fb26ef1dedc5761c714d33d460fc44500b101abb82d42",
+      "group_id": "5910ebd198cdee502a3a0280bc1eb30489cafca6e88917766f8f1a4814ee6d7e",
+      "html_sha256": "6f131b7598cada91115ce3c76607ba04557fcce2508953655250ae7cc677576c",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "20b257cd4e74268aa7fd8575fa90034dcfb5b14b1de22322648f78c1614753fc",
+      "group_id": "1d96d4af28f279cdf26e30a8d0266aa14c3b4d40c7f8fa68b2e18906f3148a4b",
+      "html_sha256": "cbfb2987d4f59a4e547b2560bd9ca5a553a785df3616e13875ba93695ea7d5dc",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "20be7e7968e4841b15e2f281bd092068656baaad44aced37d8d3b8b3e5f859b8",
+      "group_id": "d0421c400d5ca45417dcf6e7cbe59638462cac4f2d5083a6022734583f0c5f34",
+      "html_sha256": "0d3a92e50479a16d44046f5963012c5da5a522decd57d13b621e0af9c411e533",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "20d26917625d503704e058e470739da73b1f876354eacb1674ca9acf9db536a2",
+      "group_id": "03fb31a5adbcdff83a13a09a17d6b6249f2ed4e3cc718d8bda4b37cb3898df8b",
+      "html_sha256": "f2b4539779361e376a440ada7b91e596c70acd24e2639e756c5f184fbae158c8",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "20d4ea28b9e3adaa3cdac4ebdcd789df92973bf06aa882f61e51dc73565230d3",
+      "group_id": "6e4ba13bda8f681abb37e19b03fcd092ea04127718edf652dec03bbe033a6811",
+      "html_sha256": "4651531364317123f1c2f597a219aa369de3f883257651364f241068730a06d4",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "213f9d30a185728da9d4aa5ca3a1c4e32813dcba3504214e8ca0a74ac98677b3",
+      "group_id": "5fb27db1cda78247ea2d6e2ec509d6d792be168a8a44ac74ae4eb3352ef3d733",
+      "html_sha256": "bbf3a0db1e5dcf89391236c33a0aab17d2c9d4ebe899580a906a05dc422572c7",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "215bc6e41be1b8242b5928737996441473fdc4e4182d4d42f4a096b154f6115b",
+      "group_id": "202b0c5003c85e3e5f14dcbe43a08ebe4707ec02d576c315b7391a438576a5f4",
+      "html_sha256": "7fedb99a49d083bff44c28bb2425b2ccc1cf3e9fffa7a43416eb60ab964c7253",
+      "label": 0,
+      "date": "2025-09-15"
+    },
+    {
+      "archive_id": "22b92e50dd5af5f6ed7dfe4833af702b3a5396e41fbd6e52fb8a6d24bbfca37a",
+      "group_id": "f948f8e41fe67d0a5b9fd7fc2311d2e7dcec73a805ce9b41070e86c337cebddc",
+      "html_sha256": "3a9738c4ee2666bfd11a4152c19df1e26c24f4b8c4f49e399cda74a0ffb03d12",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "22b9c4df87502efc3291761fbab6227283c5e04955466c907af7c26bd943c40a",
+      "group_id": "00381fad266219f7a58314ea3bea396b302e6d0950a28afcf11c2b9db03a30c8",
+      "html_sha256": "d10d226c9931a738286f76699d845b1491000ea294b05833128101ff0f7f7663",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "23f86e261031794b4cd88089bafcaa41f039cfe325e42f23d46a33359a956011",
+      "group_id": "0a4d99d2d7ff12db64ca6f1b5b61a87ccdf692fe172cb2f642395d8a0781ec07",
+      "html_sha256": "6ed41a6264136fc0a7afd9e22bf82ad1f41a237ae2a06b7c6ff90909aea3a8c5",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "256db1cfdc8523a29cf29dfadbcf27a417b0891404b5200d142e8bf120595b55",
+      "group_id": "06c4925a8bf7edba3345e1633e22c6a2366a308dbe7ac3bc50097e2c46afb122",
+      "html_sha256": "268a67ab796373c783372faf3f61a47898726b4317a01d31ed36da9f49f8e9f0",
+      "label": 0,
+      "date": "2025-09-14"
+    },
+    {
+      "archive_id": "25943a330074e0fb1aced39e3eea8238a71a628aec3efe6b3ef7f866bb1ade95",
+      "group_id": "1f4eefbbd334d063d72ced91509d291fbfd1d266d5c8bbe8644c4dfd2468a948",
+      "html_sha256": "641fe8fb813f131bb95bf6d6a2f351f51355295441c80528d95c25d0a7a084be",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "25c0e534c2c5e745087b75b8232aff56a4709b34a16354644ce524d5ed47acfa",
+      "group_id": "ac24da035007b5de9f17e0b2ff2596e700a9667311b601b16384facf4095c9e6",
+      "html_sha256": "6bc3dc3f6573d48bc7dc9a9c1352ca08dcc430d6c73b8a0bc6b6e94ccfa58beb",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "26509a085caf68868f30e93a4cd034c49153f1ca0b668086a8d9a137bb0ca3b9",
+      "group_id": "51ffcb0f107939c46e30ce3cf65f5180a71c4f7db1e849b2c0470a85dffa991b",
+      "html_sha256": "6c0c5864340d20011feaa85fc54012d44fae6e3afc99c125ddb31d468eda581e",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "2871e8c9e0928e75c32b4a1856eea7b4e0288f309ab2bdb4d779d3e2bdbbec2c",
+      "group_id": "c431e3db85bfc2e8ba64f95991dd2caebcc605cf823eaed9c7f30b474c0e7165",
+      "html_sha256": "134e50fa24c4846cf5d19caa5aa8964431a22e7e3c4213b26154798197f3e57f",
+      "label": 0,
+      "date": "2025-10-08"
+    },
+    {
+      "archive_id": "297a9e9993424e746a406db58f1a566f2a47502d305f34ab1670b196554a6c91",
+      "group_id": "ee200b1febebf77fba04528607c7bd179c3611c242d86034f3ab24b69d8be09a",
+      "html_sha256": "1c74ca0f4bb692db8b72996445f09e64f752358d80f6d18e58276678b794c205",
+      "label": 0,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "2a1cf9e98df49cc3f12068a763b420e54a9b67db351d924d90cd2a2a175189e4",
+      "group_id": "b1cd85e192592a8ebaaea0c5103f15be728e9f5181583cb975e3aa744b5ca1df",
+      "html_sha256": "db477d038e39dd4fd048e1e308a2d9bea56ffa23042a939a9c94561b86fd8cf5",
+      "label": 0,
+      "date": "2025-09-25"
+    },
+    {
+      "archive_id": "2aa72e119eaaa4d2d8c19ef324fcee6559ac28e0be029ed612cd3b26aeb52603",
+      "group_id": "d443f85f9a15a956d0bacc4ee5de32501c0e8959f9a4b4ea820f3b6bda34b610",
+      "html_sha256": "be9a6722ac2ceb9e1c45d262cf3f84f94b30c46ac3e46021e87b91a0542dd07a",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "2af43056c86cbd3039e13a90873b89b6fb3aa596f505f36a72cbacdef732fc08",
+      "group_id": "6ee2ce7599ab20dd7a50070b65c00ed2fc31941c674f55a4f10259f9ae6a7a98",
+      "html_sha256": "5d1007ce2dc6fbc2c53f691b1ae618399e0d1e45bae48aa8742f4c71fa79b5fe",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "2b40e97be5a76c94ce51a34c607d813a96c121f371d9cdd61ca45775239ad321",
+      "group_id": "c9d9adea59c62a3de865bcb40f32eb632639a492d137fc25a9ff179d273dbdd1",
+      "html_sha256": "c8700648b839fa5a375a2a4545cd6bb85179c887580a5779b2d823e804adf78b",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "2b5299c1d22f92108c54a95e75ae3685ee8b2829c590d9609d6f9d71e089a369",
+      "group_id": "a96f2123cf15fda01c6ffabd6f609a1997a73703124bec86703160703abedbc8",
+      "html_sha256": "7ee0b6161a39da8cf6775d0fab30d75a6e50bcbaf80d1ed6e8e8e0a8ff8d2c65",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "2cb83156d3fa590916917d333acbfa27e1551cac8933055b3c08c0db90cf8df0",
+      "group_id": "5748463424e247e38049d18bf8eae80b92e12e1f208a4f54fb2e0e5fc3a3dd7c",
+      "html_sha256": "882e2ddeaca7dfef2a35fc7cbda53b80c9dc56b43965901d9b3044a6f732b0a2",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "2d3d9816cea2f8ab21b20bd34c01246b310285e5d92b37a3e98363efba1c7576",
+      "group_id": "c66cdd141e7ce99f87fc0f19299abd35824e24fe7a45874a2433add5c2a98e6e",
+      "html_sha256": "0475d4e63364829d59c3512daf8f8946d885e1b7a44cc309a5356b22afa60a3d",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "2d5069766ccb1431c638e14f17eac6c83ea0cd18c49cb9b937506c8e7d2bf3de",
+      "group_id": "00a42ea16378fcf9def250de4120059da8dd788a6faba135d54acc3808414929",
+      "html_sha256": "ab233cc17c52474eab66dac94352247e98b126fa960d34b58d9387ed912cf3f1",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "2dfca721f970111955e7833256613d425cad5a16454d5b5be695b17fa02f74c7",
+      "group_id": "30a3360fb825406a1701885e36998ddedebf033a77eb40cdf6ff8733c096ea0e",
+      "html_sha256": "8a37dbbcbb4b94d18a93d23fc73130aae99cad198a8ceb15297c75f9eda07717",
+      "label": 0,
+      "date": "2025-09-14"
+    },
+    {
+      "archive_id": "2e19b16b80b5657dd48ed615c9ee02698d4b3f2b1600be2ffc0d551c88c498d6",
+      "group_id": "df65a427165ed77ae01ce5174d39242361f7a0d6f173871d3c634d31327f88dc",
+      "html_sha256": "7a7e39b90df060826e79b23c74db3b7f7b7b0b567c2cfaf5b9371c9229a60a44",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "2eefcaf7b1db290f29da3bef05084ce7a7556474179b2f76ec292eed161ef519",
+      "group_id": "5e285bf8ae602ea532306d887801e1981f780b1a90ae874d74f07a4e74b9791a",
+      "html_sha256": "712f9625668c61546a5045ae5d85c7db251ac842a5185843c788ed5e2526b1e5",
+      "label": 0,
+      "date": "2025-09-23"
+    },
+    {
+      "archive_id": "2f5253e4afa750966408a21f9dd4dd42ab76429e3ba27099f53115400185ca80",
+      "group_id": "95ed7c0e042dd1d3fb2a0446a7871cdf834b6bb4f6a29c73ee466d9d706dcd98",
+      "html_sha256": "804ae995cba8339071ffe8d12a8df0da8661d6d9a2fd0028fb7a898aa5ad90e9",
+      "label": 0,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "2f65c9de731602ff0092ab0918cf3282dd79b55612e94a26cb3cef9ac22a7a2c",
+      "group_id": "c847f9d4ea50472dfd338d396a966a8d17a65a5b843b1f364531723a138f3771",
+      "html_sha256": "a499ba67b14141aba33d2dadc0d023f5f02a80e8871ccd2a1ae622ac180e9fcf",
+      "label": 0,
+      "date": "2025-09-24"
+    },
+    {
+      "archive_id": "32baa4764628b38a4ba2ab61f913fa42cb3ecac17be4cbea671391047128cd3c",
+      "group_id": "0a0dbfce088f15cfb8ce65a5c6158a30cf6b6cb0153be7cff972a4d91168b8f0",
+      "html_sha256": "831bd2e44a60cb7e69e5806f1b8230d6d00b8d62e299af077fbe9e80d53e5b62",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "330aae105eaaa33d5f52db8af61689dd67eff78286684b0e37d89e10e0754aa0",
+      "group_id": "5763b0306b8cefbcf79e7831d5e630b6cef13d4dee405b181261426e34ab7abf",
+      "html_sha256": "7067a0ee6268f2380a1f4f8850269235221f92e3ecb7f40983f2dfa7d61e4ea3",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "3345744c1a651f7abcab429a0fbde69027fcebbc890c7e41e4ff2878a6adb1ec",
+      "group_id": "e85003f2bdcd858c12640edd80dbe88f979a4735a70943c7ce9c0646f179744c",
+      "html_sha256": "621801d18f79f16edde20759cbb63d15942ea2b96606e530433d3f83771439bb",
+      "label": 0,
+      "date": "2025-09-10"
+    },
+    {
+      "archive_id": "33a1f9f10edda2b40f81398664c32e68bf4b5a6afed586b9db22f20456b8a61c",
+      "group_id": "1411e994b70efbb47875c9e3174a2954e6f34d794b04708d9e22ff6061c31ef1",
+      "html_sha256": "e8dadf019f949aa87b58d32df61b451bc5de90cce79d5c5dff07acb657dc3cc7",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "348c11eb9fcea43cdb2a5acc255e017902e0f9a2f7a3e0f990db3c74670ad154",
+      "group_id": "a00e340150f6396f27c994a30d2480a1f14905d24f1f60f7d093ea3f81637c2b",
+      "html_sha256": "30d6f789508078c21a693a78036cbd606af94d9cc2309efac29683617559e11d",
+      "label": 0,
+      "date": "2025-10-08"
+    },
+    {
+      "archive_id": "3506fc89bd4ae907c47809d7af91ceee7db8dce66fa70ca4aa1ef4c8fec815e2",
+      "group_id": "bd59f7d4a5c3a7961407abe8b26ac605190942e42a6ba5910597e72ecf1a79b9",
+      "html_sha256": "dc97cf16c79dd2c0fdf2ddc80b70094b4b87dbf243efbb9e6f0f13c42e656601",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "35d66fa10bcdd178c7a135d186c1f4d9d1d34286b005b1c581187bf897f0339a",
+      "group_id": "7f7ed12dfe7af503db4f7d8cfa1a264a4f9610fd6677b8ae297eb9dfafab279d",
+      "html_sha256": "85d21c0537a95c3483d05894a49ac0365569716a0ee15097e5b15cb5bd5112b8",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "35e31776dbecf17aba69393510502b92715b823012f0e99a7724f09d56791bfe",
+      "group_id": "c595309d8f9c757a3332f51b3b7ecfdfe23b632b946757c84384fac138771eb9",
+      "html_sha256": "c3b6ef868f3bcdc1f7de55023ad917475dad53a37e3cc3d59897da9a96c8b73f",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "379a85b1636df3173f6af36d0cffd1e5038febc0570e51180f828c8364d28fae",
+      "group_id": "36d7b70089c3cfa55abdda3927db79261386964b45620157642b24245b5df9ab",
+      "html_sha256": "02011cdcbb15ef14baf80961913a7e462475ba668b5cf4bf8a09b6f7d92f61ab",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "37f6269934aaddc0956dba8c5560827798eeb2bd01ede10e36f4a14d4491ac6b",
+      "group_id": "2b7a1c30d7ca529d84bba95ff7d3d6f40c095b84b03e95b012e00064091afaa5",
+      "html_sha256": "2691742ab1f001736f5ab7f3f4c76bf356b7684b341703c493cb5ed7a8c7f9f8",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "3853bd992228e2f86b30f9c54d8f2f57fff330025a8817ebc4b3e2827fd3d5bd",
+      "group_id": "1aa7bd6701c961c2ac2a7be9ad9c48d4c8f487b64065284c345abbd0df2bc35a",
+      "html_sha256": "eae4fbb92fbf784a800679aca2e2dfc72f17c45952788ed7cea741423b56a74b",
+      "label": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "388258e14217629a672cf0d2875dea2bd7e45e6374e9e379bdbbd11cb8a687ff",
+      "group_id": "559aa8ba0917dcafd33b20987f56347dfccd3d0c506fd831b2333f1697f55f3b",
+      "html_sha256": "de06ac2841695ce4e7d5b4d2cf98946f9b286c203d191c1bcab7fbbfc73c0802",
+      "label": 0,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "397f3e2e28129fdfe157fe9f6a374bf8fd154db4ca5b21e61affd7f9b1fecbb3",
+      "group_id": "c83a51b29a423dfcba521e756aec54f323724aabf8ff98884d58c226369dcb2f",
+      "html_sha256": "089825085a94e05334ea7a52e918d298f01a26e10d1336c8fae3acd36492ab14",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "39e8c89d3b56cae73daaa61c9cd79c612abc999f1c08a78dbce609edebb74fb4",
+      "group_id": "86a08c3acd780b793c56e6651e2f49f25167747e6e748bc37d81b555de7f08c0",
+      "html_sha256": "4f7d47b5fe5c616393ae9e0ffcd2de3c598fc872e241afc640cec0d17e24d615",
+      "label": 0,
+      "date": "2025-09-28"
+    },
+    {
+      "archive_id": "3a2537eba348c54c15b3d90f8c7d7f9a47137c6c80d8322928fae94dc191ae51",
+      "group_id": "9c532d4d1dc7095278e5bda5e4570e11e645647f70eac4bd3483b726eb36f7c0",
+      "html_sha256": "621bf1312ac96bd5119b5eb64a0c91c076bfd63dfbdc101132d30f0dc088baaa",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "3a761cf817f1dd5e660fd2f49bcb1cb9d069db34368cd18a94c1f07132a97a47",
+      "group_id": "df8f1dc9d9c20c42ae4476ed3da880a1c5d2c82ae6c82bdbc7afafee45223b89",
+      "html_sha256": "593ccb60627b684a561cfaac1b2c48bfe422954c9f37527dbd20f0524510ea16",
+      "label": 0,
+      "date": "2025-09-21"
+    },
+    {
+      "archive_id": "3a98d393cf72b1cc4d0697a44d58ae96d85e2ca36e67fd20f84deb63328e038d",
+      "group_id": "5a9dbe98f5b650d216531d8ff26df658529b09d24c6c724f976906563f48686d",
+      "html_sha256": "34d84ebb4ed18f761c3fcbd2d998ad9ff6e9187f06c2143e3a3b53c59c2719e3",
+      "label": 0,
+      "date": "2025-09-14"
+    },
+    {
+      "archive_id": "3b1c21386ace7fde106e1066ef3a031a1965eb524ac0b365e5a08cb0f975249e",
+      "group_id": "509637e77cfcf4505f47b40be14245048c7ca7af927a0ba2c400e343a4f2ec8e",
+      "html_sha256": "4e7f9d565e55dc782af464d0a7dae0706073e7049167f8ce5f5060f40a72fc20",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "3b5eeb6fd66e4dbc18cb4a51d114efa2f6a1d53400e4fd675ed791c0fbc6abf2",
+      "group_id": "f841429dfe306a16594464ca0728f90f039fe01bb896b1d27397e38336bbc94f",
+      "html_sha256": "f2c464d9c0355ff5bb8f4b714c592c966095bd756cce7fe56247cd5b33361c69",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "3b73c750f9192d041d8dce3a0277d72dd8f3f718580f0b6fc6360bdcb86b80f3",
+      "group_id": "571b43fdad388278a23ed64f04f32aa41f45f8183e947509bbe0701fb6d294ab",
+      "html_sha256": "36b776ad086db32a8503f94fdfdce5c0805bfb7b5b33cc40c881dce1199b4951",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "3c125292494199a0aba9d50701252ed5db3fac736ecaac10b54f4bc4cea44a47",
+      "group_id": "7924054d1bcc3581371dfa23dab764baac4580a46fb72287de80c250106ecbd3",
+      "html_sha256": "77103965a34f83b15db8b59d2303b18d0be96d19a03389c849c3c5b4ecd9fab4",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "3c1ea914331db0acd437d0db28f8543d7b6b9a2838c67fb1b70999679abb825d",
+      "group_id": "ecc68010a62a7aed50d540c2ebdac242718d4b7e33c64f125c21c7cb11acba7c",
+      "html_sha256": "fbebe036751c03b3a201dc5ae89672964d7d9ab6ed7fdfa520391f4dbcb99697",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "3e80d1a41981970851bc6a1917a77daa2b3dda957009cb02ce20228013ffc108",
+      "group_id": "43a691fa4cc2734a4871ab7d14ebc15f09a38653883363e09473c6297d15f55a",
+      "html_sha256": "3c1771555edfa1b15f8a6f3ff6e26d114bab417b220f167e784908a477c9707e",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "3ec69934ce447b4b383a8a4aaa41f448ff8c2070a7e8ad6d1c27cfde2d97da38",
+      "group_id": "0464b6872264cc4c94c72e0015440385bc6bcf31e7b1dcb943b3c61dda4a2759",
+      "html_sha256": "8e0b5b3b83ee19cc88ebfa0b2bd4e4f7e325b47c718a8bf99a85f6797dd20647",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "3ef2917d00b7c52c8d423a585b79d27e2e504a283af24fb1c79bc9d2538b11b9",
+      "group_id": "a4a7163917fc8fd1bf41470ad2fe22fcd9c7b9285505195a5cb6e3e571f36afe",
+      "html_sha256": "09b4986ba776dfd6a2d408afbfc567b602c47b6dcb61f45430d5a6b71242c2d9",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "3fa89f00a26b6ebf6d7be9cc8a2f9c42428fdf052a3252cdff23b7eabe72a10b",
+      "group_id": "97c374016c4e13818de8d45bdf39252d5922dcb941c2bc03b60985ede58e4786",
+      "html_sha256": "dad05db0771292b782477a1dca623f464115be2bf53dc2c8e4765a2c9065b4c3",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "408bf494de1ee6133a8e1cbe8c945b3c2a63ff0aec3cc2290bae29f978279c89",
+      "group_id": "5f9ed5f7ddd667bcc8f116350514a2338c8259c85a80b9b6b4864f6f523f3aae",
+      "html_sha256": "3043b8feb22efd93db6ecbb5faf090d6fef78d97a0318fd9df02e608598026a6",
+      "label": 0,
+      "date": "2025-09-22"
+    },
+    {
+      "archive_id": "40cf6b176249835a8da3f33a2bd8d2a464be0dbc566567a57c5b019a5103b9db",
+      "group_id": "6114cb1da57f9f725e6fbcfe5c3333ae203ce370d181b1a6187fc087d3df07da",
+      "html_sha256": "d48396ef3569d91b31570a5ef93ecc22114c7229bb2e11685bc0d3611c4c22a3",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "40f0720817a70d73f6f8cba712ec6dcaa61da9a959694829f6529832eb814de3",
+      "group_id": "0e1a8d8f2ed12ba274fccb5caf04f95ad5c7dbba8ae673c790164d6862a196b7",
+      "html_sha256": "04e4db387d3579b9f121ec24c471bef69cc22951adc9525dcf5093277e58ef96",
+      "label": 0,
+      "date": "2025-09-25"
+    },
+    {
+      "archive_id": "424a7b0b1aec84eea2c01ed10ebeaf558f9fe6d24288cbd7027f4fc82209d137",
+      "group_id": "b08c65d7179fe7083f5fe462d3cf49252e862977c7b3f02f5fcf8ce070b788d0",
+      "html_sha256": "35788679dd51ec375cc6a71b548cccadc0c45fe77c589386eeaa8995058d6cb1",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "45a5e873362d530607f00f0699ca3de7c52e0043c0c85894ba97c589e0829984",
+      "group_id": "fa405ba5c9e769b2ae001a4c1e8eaf0f9e818b7cf97a01717de85b3595e4a515",
+      "html_sha256": "f672c62ad6098e1afaac2f4e87eac243fb4424e11972eaf4186e5a3892dd9d89",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "46031fe886034d93bf785b30a333126bc0f2779e167781ce4c16da2c2edb4246",
+      "group_id": "c2fd2c2d8af7b3a2110da12c34a72280c610111618fd299deaa111d3ec8d012c",
+      "html_sha256": "ccd3db3f80ee183655a3933987babdd22784b0d897238dae792761fd912b0a43",
+      "label": 0,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "4690d3a7d2ab9c72047a81cb53e9e17e82731d2ed165e57535d1cb870e9636c0",
+      "group_id": "ba3599f39957f1a964d65b05a918c3b0c9bd64e9bdfcb1f3b48b40322c781449",
+      "html_sha256": "72e9e7ade804cf954105c29475f19857c757149d15b313649a75142e77f29498",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "469fa4e80358c664521698bbf11f60e52316e9cb63b536f0c496c9746ef97928",
+      "group_id": "1ab8532ced8810f490b19b1bce09fc1c6c0d92c22cbb90376e19524abdebc742",
+      "html_sha256": "c0ca8b5c7b4eed3b2c072746a0c5d9cf91ffd79288a6a291594b56b042722e70",
+      "label": 0,
+      "date": "2025-09-22"
+    },
+    {
+      "archive_id": "485e2bb1a9d73208a793b3aed118e5a07a82b0155ad28b32ddc977f2c361df24",
+      "group_id": "6f4dec15be8cc5142deb103b253dd041da8c76eccd63a3d63493d1e7d21b1e8a",
+      "html_sha256": "9bf609663d8015083b86be0f83c3ff3526ec3097d0d93ed194bcb29c8f9701cf",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "48d39a2816e09382460a8177c28417cb3d3f6f1f250ebdeb79947e661e3c3f0c",
+      "group_id": "55d60d5aa38c360ee3233c1e5c34a2dc7a5b3a20ed6889da1b27f94033378cb4",
+      "html_sha256": "79889230f57500d7b0bcb056ff91693e719bb819a427771c322627da95fc5532",
+      "label": 0,
+      "date": "2025-09-22"
+    },
+    {
+      "archive_id": "48e2bcf9ab9f4c47e42a536a9f3bcf84fee13c3496bf61aa4ca856a7d8a5a708",
+      "group_id": "6a0a388cbf458361212cee2e0040cba5966cac2ddfb3df4c0f880a58d0bda7a0",
+      "html_sha256": "03d81b69dd3c866f9b9ecce561608f51d31bc8bb69ffb79f3daf3566bd27b4e7",
+      "label": 0,
+      "date": "2025-10-08"
+    },
+    {
+      "archive_id": "48fa1d681a814cd9ee8c5ceba2728210bd797272d3df65096ec2a2d14e4714de",
+      "group_id": "5e8378b33fb742a8f21df629878f483375c79d9541057aace3dced97c5295881",
+      "html_sha256": "9d7b84aa57f59a9a85a99ac3044c9d7a5a7083da5a7afd9fc91b348c0e6e6060",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "49ed2ff6b85ea47633f35a6a3e2a8e919b9dabd970417894c80ff3c3aa3d3d86",
+      "group_id": "964222da8b1b3f2eaa3dda8521f1c363ccde33b4a9b82b51a480316fb531a564",
+      "html_sha256": "5891f3fd71e57dff64d876cdcd4a95d254e2f23e3772a3092f69f1d4aaf81d22",
+      "label": 0,
+      "date": "2025-09-24"
+    },
+    {
+      "archive_id": "4a5e9ee9be21dec8b9a2c707b2ceeb830153fedce93b057f11fe1abcc134b2fb",
+      "group_id": "571f6dba66fc5d6f563a8b1f1a6036f3182af2d24acaa151346b1c3afa23bb66",
+      "html_sha256": "4063c90f349ee0e5ca869b8d073ffaedea6620d0bde845566b0bb94e2d0b32d2",
+      "label": 0,
+      "date": "2025-09-08"
+    },
+    {
+      "archive_id": "4a79a8e1234146c3ce6f0efe4459d1018d57c86692d28b3b2a36c5d4c1a73a07",
+      "group_id": "c435b921b2e211ff9eea9ac06cc4dcadf12c83f7bf8d9a0ab8d17f96f493503e",
+      "html_sha256": "22c4625170ec11dde06ce3e98fb5fc1b49727bbc872ed6ceb5565d453aca2ad1",
+      "label": 0,
+      "date": "2025-10-01"
+    },
+    {
+      "archive_id": "4bf63140e8b57b8a41086c66923117fd8b10d62c97d96a73728c3c4518b4525d",
+      "group_id": "6dd1ed0854a5879e965c6676ab97eb8e4a4c5f6729350db0e28392e5ed84f348",
+      "html_sha256": "104eb685d64c28845734c2e5e122573a8a89669cd34486eddb786f7c00c144a8",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "4d3fb63dde9cdf5d0998d014262502a56c06d89c4330e6a8f964aa6107661cc3",
+      "group_id": "ef0fcc77c72319d5d394400271dd68d424427d6c93f282bd26937786ce3b15f4",
+      "html_sha256": "2ff57eea4c255e5943f697ca70b2a9c3b3e4f23c87f22755e654da15d7ab52c4",
+      "label": 0,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "4fc2426d5169dc87f728cf933c80c1cd9fd1454733ba3e6629677f69ee5acaaf",
+      "group_id": "13c35d03d295f8d875bd6462878c77dfed6d976b6809e523705460b76c14e315",
+      "html_sha256": "c0992dbcb9cb1da1184777a681d72018ec5ebcc4a2391372f995ee1e599fe543",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "501a5bbb814cb2f5e4473460794cbe9efaa7b7ba1fe5ff1edf84e354d7ba1f44",
+      "group_id": "77c0304f68ebfaa5842227c2fa15c73a7008605182eae267fe31fe7ea78dddcb",
+      "html_sha256": "48e753d33b3aae1ee51e29b5294c8117f7ccd1ede2aacff8db8be37d58d94758",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "506583af061477484157e3b4a5f683e5a148701132104888dd231711ac96afcf",
+      "group_id": "21e0dc91a5b3034f3b8bb70cb054d630d9395f7dfaac9ef0a10213bc2833fdef",
+      "html_sha256": "15db0008afa9d0433a9ca904dff30c19f01a3baeabb1424df7f45c1cb1619a8e",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "506bb679b4111a90646dec563ba3e90124fbee0fc383926155708ffb70504bcd",
+      "group_id": "0f8ba392392e08254ced6ec1e141881d744bb86159e28d82c8d8fcec64bf4f77",
+      "html_sha256": "aa7bfd5d16eb4eb84f0a5aee5ef9ab6eaf4af34ff9769dd1578aaafce2e8d6c7",
+      "label": 0,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "51377e245c645934429b49ea2e085692f60968572ebddca132b0f92375a94e6e",
+      "group_id": "b5bb5504eb4d60e3275b5b4f01eaf4952b95b658877c4c7f458bc28141e6cd07",
+      "html_sha256": "3ed6086f301d637c6d0626541dffb06decded1f83310f679a5c3cbe2cf2d63ba",
+      "label": 0,
+      "date": "2025-09-13"
+    },
+    {
+      "archive_id": "521f28091c6d00213cb30977b9a03b665b05e286cebe501f2c0bdf26825586a3",
+      "group_id": "99ded008abdeead23898f8d178dd58a66aa958ea25f47f6e1e084e464b951a60",
+      "html_sha256": "254ef175cb4db07cd6ec24aefb83a17acea4c5e0efdec8fd6af2720ecbfc37a4",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "52f520ee567bb93927f09a79cfa343f7c83cc86605bdbeba57480bb161abed95",
+      "group_id": "d52ce2a7915d64a0cfc1a66e1cdbde8fb487bc665de9f77a50cb9655e9eb9d41",
+      "html_sha256": "593603bfcb2f2f2dfa29607908777a2cacf7a8550b980568024c94cbaf76350c",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "536cee875a4ab3e9a5622f6340218ea86359e4db46d054b147d7ca2bde525d46",
+      "group_id": "5becc46c81409dbd8831d46e7c58dc7753857714f8b0f342c3d09c8f2900fde4",
+      "html_sha256": "a27d88689920c470bbb15562424473df419ccf2dd1f7c06540b848e448927c91",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "549441e413775bc86164fc5468f2696e493255d52aef38eee50046750b8c216d",
+      "group_id": "5b99c22bab9a80ec4ecd23ad342de33759032c44adc5bef39cd0fb8badb7925a",
+      "html_sha256": "9d635027d9ad9cf7a5ed77a123d082a973357b2f25e7c488dcb0940d31314f28",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "54b5d67975f5cdd2082a6c5a38b415f44a876030782f5cf3ff1475bf80eb114b",
+      "group_id": "6e8f9d326a4bd2d487ee6b4fbc3f7608b624e0bd4a8a12e66619ebca652e6518",
+      "html_sha256": "0cb019d45b088c6304ae9605dd4b9e7d586832634c2c69028595545744f866d1",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "55288f5f844baac64d389f1147efb99d92e993088b5c58094bec0bc9e945233f",
+      "group_id": "03e1797b9bdb70452b1af9d22ac3b8100fc9364e21015823872ffc9939f0c44d",
+      "html_sha256": "ba7943cc7b7bc3fa6123fa44acf7f2700bfa44c2268817fe8ad0584e44dfbd10",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "5642590de570d5b195b0f2c74d6a81634d9812e141038505ab573e68815aed1d",
+      "group_id": "287b85b89e3002d21175cd5f0a8dd26e750f6f9aab052090a703e958af6e7c09",
+      "html_sha256": "6280b7a8c63cd2dfe18b900061956e01b5dfccdd3da6dc31980e6669d2450aa8",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "56b572e5d14219eabc7b96587be1d59958a457f22f9ecce943c85e18e0fb94b5",
+      "group_id": "081395bc5f4907b8388e6f3c79300c361c852195ebf60354dd5e8db1b02a6c15",
+      "html_sha256": "906ed253c325ada28de5a1fe20279c7346f6da89a4a934cb9dd0c8761710d647",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "56f33ce7e0dc194ff6330815db5fb9d2def92ecc93664f90801075950d0da4a2",
+      "group_id": "5b5aa7987133f8d4af67db8ba92c9c81c87ccb3906c3ed0b2580f065bc437321",
+      "html_sha256": "c9188f125dbf9a1f73001eb20b5114a2d729d53119f22254c1902a6cf39c61cb",
+      "label": 0,
+      "date": "2025-09-15"
+    },
+    {
+      "archive_id": "574ac6a3d8a701ad9578a8f6fce691c18f108296d8f83d484f5606e13ee6309a",
+      "group_id": "e7be5e4ede08c17d09cd56d03799f8bf939bb2d82fba58db61f4ec1f6e261a92",
+      "html_sha256": "39c4ded11f6313208614665430d0c23c9afe979e0e0b95bf1459f97b5ab4af47",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "5759ed81e41c8b30c62521597406b471e10c8c57eb47b94663918e76ffb84b89",
+      "group_id": "90ce957778d13b453b7416c943e1720b3379d7c77814c6b70028cbbf7aecb644",
+      "html_sha256": "efeba1fd58d68dfa87bc08120d34813668a5cf15b6c55853a299aec8bf7c3a2c",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "57d5c61862ad1ccfd996e41a256411bbc75487411bd6e30da2c6972340fc7c55",
+      "group_id": "f2714851714daae11fb2821033619ec4f64ec1ac38811472e53a0505ee9b6040",
+      "html_sha256": "257d037ae0de10ffb875fc2ddb21d2c5364774d9bdf21eb84a877ceef3ce6880",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "57f5f67bd3fd09159c80f3764d3fe7eb05cac3df211bed71fccdcfb0324e93d0",
+      "group_id": "c9ec63b3064a53c0b02503398e845ac67109e3532c796141d035f6ace77283fd",
+      "html_sha256": "7f3e423595a7737c6537c68dd99a896e27ef3de3ca8fac7c5bc5ff5e9d2e8e38",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "57fc743ab85220e926438bb3da74dbf49896ab9f7967054a4c64f2ddcbf595dc",
+      "group_id": "314e613d93e42a1e1a7a6eb18b404ed1f587ea26c6be490168875d21dce4f0b9",
+      "html_sha256": "94107918684154705695360b2e70f467d56c039eda822a3fd45ba00c70dc0ed3",
+      "label": 0,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "58027a8d7372214a04e91bfd854c05dd166018bd9341dafe901dbe163007e5bb",
+      "group_id": "042518e4dbf3281f479e5e9a62bd28571029935d54f79297321321b18a11c3c8",
+      "html_sha256": "02df13fb8a2d6a1ba05cb82abe6ac4d5ed08f5cf602cefe67bdc27791ef8abcc",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "5852a80cd82a603adc47ac1d3ee63191c02f1791143995057ae701497651616b",
+      "group_id": "2585134f2aa228480d003bee14712788f3ec2e57aec44e9bd8ff05b4542f606e",
+      "html_sha256": "56fb308030505219a5e10840ec173813a37aef92c20c1cae6233868604d53dca",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "5876627790447887e9120062a9d96aa6028db6443ed83c2cffdb42d48bbf39ac",
+      "group_id": "aa4020c51692b688742424f17bb3750e6de9991a2cc8e8043645ba4ae2638a48",
+      "html_sha256": "f26b3365fd20fb565b1364a547b4d902026cbb0478594675922b706ca9f04ee7",
+      "label": 0,
+      "date": "2025-10-02"
+    },
+    {
+      "archive_id": "5acb053ae0133c13d962897949d993c6aa8b4a9771a643f477a1e5eaa91a4d73",
+      "group_id": "f7c3d68eee2ca694521a80fe4152dd77b898502e1d2047cd53fc101097d4d43f",
+      "html_sha256": "b11c179a2fb461bba3ea34b0c89e301503356b30ef0bf0fb81f78123e51a16d4",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "5b84d86aba376a3127db0d58eeb6da5bf7dcad90dc0aba4f899ad3e32edd4402",
+      "group_id": "53f54e1740af0cb69a31d496f3d891025109e75845c7e4de0184538491fd1fd7",
+      "html_sha256": "918b67cff5653247efd10b6215388a91d621023a66ad2f61acb6bfb50363834f",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "5bed46e8cee86b4a28db7fa9406365e02fed34e0abc0a948da1e76fbf6180e9c",
+      "group_id": "e45c806c5366122ff7a15d673939e316cc1e5fe296f3c932f5b00b90479997c6",
+      "html_sha256": "286ab1bb5b2727f8874d39064a41ba2e4f0055e06da8c29835d446fd7ddccb35",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "5bf93bf16e0c3de91643f3bbda08fb292bffa4eca498d1029569f4eeb1d99974",
+      "group_id": "cae7be1543ea7be31271f6cb170c8841546d27eab4cf1226ae4f3fc1b8f25b72",
+      "html_sha256": "e0ff211d089483dad51a04c8d35839de14a6b31589d49d30d583007a0c755581",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "5bfaa8fa230d45599f56d29c8ed5d7e9afb13dbace184cd24c3abde99858fdde",
+      "group_id": "9296d695d26e4b2e77091dc22fc78dfab0d6a101e4bc727d656b5836a47f1f3c",
+      "html_sha256": "d5e91d3f70bb444f33ec769c2c9f6d6ca7d1e6d070864ca439ee109da4eea1b7",
+      "label": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "5ca9d557697f2a99696a063967a58296cb422b22b1bb986c026f1d440d7cc1b2",
+      "group_id": "e3794c7af8935806db71052ea4d50eb307df96be0de05715bf1e61d0e05adf06",
+      "html_sha256": "f866a2b965f43b7e3b2223126c524ae996185dde5c23e5daaa80531b8217ac3e",
+      "label": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "5ceeb21f190a82444f09ae4060e4690fd9b8a1a1e51822193b680bd2092aaca0",
+      "group_id": "1b13858bfa99812e8a77cfaa7f719152d3a3f956f4f6ddfe4945ed11a17a3bd7",
+      "html_sha256": "38c9da9aefb2679ba79bbfe675d3e5ecbaa97306f378aed99806267c8de084bc",
+      "label": 0,
+      "date": "2025-10-05"
+    },
+    {
+      "archive_id": "5e3235e174e2fcce9de2ef64e3849a7e0b8e2a8d719e53f055d5ce35c78ba34b",
+      "group_id": "31911923e20c0dbc55300278a03db7f32fafdffa549cc4a5cb65c6719f41c35f",
+      "html_sha256": "d9ae7cbd741ebf6658fe5b5752dc0100424c2ef06478135aab81b15da645151a",
+      "label": 0,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "5eb539cda080ef373773ca94dc7d5ce489882f2ca047fb5ee5f38cea84200a08",
+      "group_id": "c41a26c09f43df7969d696f9ab364ebf8244bc567ffe1fdf458c293aef1ae637",
+      "html_sha256": "68f740f18b99d9d9ae88e66db1cf733333d6882079f744ac8b27b7438da0f870",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "5f787d2bc22600885d7a14b0c65d42b0d40f24a518cda7d0f92ed483b773fd2c",
+      "group_id": "4d2a22b6ad25555c8e56f6067bef2128d134d38ea066086d2d0f528925a87d85",
+      "html_sha256": "6f25efc08267bce4e7096aec95828aa361bb910f4177363dd1624412aea37a89",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "5f7a3ca559695bd57a2a5c6904cfec8f8eb00a7b10c2e71d0790fc3f735d2099",
+      "group_id": "44adfd1692d739feb6d4ec5ab33bf5870b62805390ee0ed994a64d9e048fccf3",
+      "html_sha256": "ce4e0469a14772feb176866cd156182da33edae0e883fb2527c67230d353c79f",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "5f8d3c9dc8f5d677709af6a50d7917236659e0950b71a009e5565807a489b2cd",
+      "group_id": "7b4b8ce71e9907a91e757a65ca15336873e7f602911639a8165a74251b9cb8ec",
+      "html_sha256": "dc4d9f26a80f24339873e9ef0c2a48365562cd094eaa12515698eed2a3fbfaad",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "5fa328ca2642d0c9386a80b18fb71ed940858fb821fd34eef51820ebfa2a4496",
+      "group_id": "95ed5e63c3542dc579b053cbebddc3b8448dbdc78fd47809d2aaa7f5ca7a8638",
+      "html_sha256": "317917f827b06b2e9ee3fbb7f792823a4062ee7dd46ea57826d2e6f30ccb4670",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "5fe0059da6926bae66fad6c15ddf8bf26b4cbf7b567df7add570164d86e62337",
+      "group_id": "96a36e155c7de466b4b8f1a82ff5e4bb6e522b16ea4a2a963506f28a1484a800",
+      "html_sha256": "d542734d181f888961fbd3ea5ab8fbf34345d923c805c454afff90e9541f400f",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "60215d75838fcd1d264331b683aae61e33e0c6035913105166bb7a3e53d1b992",
+      "group_id": "5aa345a57be675e2cd177c31ac4ad607c1a95cf05eeff8fbc3c9560227caafd5",
+      "html_sha256": "238a85b3dd32d36900c88eefe8f14a5d3cdee6188a4778dc593a782fce124782",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "608f380d9dfbbf74c39b323c8aee5158f750c31abd55ec75334d45fe1c0053f6",
+      "group_id": "1f33a26a06b9a813f6f1cad33e24daf4e838ab73dcebf770d3118acddf4da5a8",
+      "html_sha256": "6d589e271fa231af6c01efd8012d005fbaae621c0731ed871869cd272d14fc93",
+      "label": 0,
+      "date": "2025-09-26"
+    },
+    {
+      "archive_id": "61170b65844497acd819b0733c2d472e638d8652c5c48ea2d33f5feebe32c5e1",
+      "group_id": "f4d5b464953cf4347a88ef2a6a52139507f51cb8cd71238c361db3a04262f834",
+      "html_sha256": "451a1545fa9178d3aed6a9ea6df63341ed781f50275276707b72def4278b9e5c",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "632d45bc99cb16ca468bbc9325cc45f45a7425791524f20bde90388e2383e60f",
+      "group_id": "63227f08ef949f558c2ea2c4b2566cbfc49eeddf07a61e6f65cd7c0ac64a2da8",
+      "html_sha256": "9963e1f0d3a910d2abc6deb80bf970aec4ba4bfff92cbb56d0da22bc9464ea58",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "63961c295f45f4946644955f7382cefc08a172ae438e59c10cf8a05f0283c0ed",
+      "group_id": "cae82311614eeb1bbe3be38b653a9de60389dcfa1ca8541a386b99b653871188",
+      "html_sha256": "a9bcda09d384dffdea4282b5a24a1c4fb2280452ba7d1b55179e4aa60c308ad0",
+      "label": 0,
+      "date": "2025-09-21"
+    },
+    {
+      "archive_id": "639fbbb39962c0bf0086580486f1cb4cadd24847d3919ac201101bc6707a4543",
+      "group_id": "c1fcaa05c9901b0d775f7483f94486640e89088f940f0788a57fddd2a73d18d6",
+      "html_sha256": "7ebc897ea5ec3a32ce7a64467ab2b47f6ceaa69f42de6214b5a1bc7095e240d8",
+      "label": 0,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "63c5f1544ab5de1cb05edc1ae9721479110b1077001b405a3657c4c14f8e7de8",
+      "group_id": "d479e6b98f36f4862168ee328c6e17da64fb1aa94df7e1e2f6f5472aed0e6fad",
+      "html_sha256": "0109e9396dbaccb1719f52ff6378654f14396b6fb1ea8bf9a204dc8d9edfe95d",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "64e4801d765d7cf06c3aed26fa49a8f4ef8ebfc311157a66b77c6e95f32728ba",
+      "group_id": "0fa3d40aff36fa2be290e9ca55b92715eea93952d6f658afdc2df607a8b3ce17",
+      "html_sha256": "aec25a2bdb433b12ddf301d7f921ecec3ecd05d0cd4c7647b5fabfc1f4ca033e",
+      "label": 0,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "66577f1acc3f4a47393f98b9838356785a2cdb45150eec4c1df21f8e4d215d05",
+      "group_id": "aee07f2cdf022504cad153132fef20be7b6baec6c8556435e7a31ed28a101280",
+      "html_sha256": "bb2bf1ad26ec9f75b65c4ad564e83fe5972484e545a674fa2b20ebc156a087b5",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "669780d9fd42cab297d82f9330a869ee824cce25def2048c804b4c896b927e98",
+      "group_id": "eed85b68757f813da1d6a05d7b5ce8e9cda59395c7f8e6409cdccd0441832d1e",
+      "html_sha256": "89540ab43bf98a4c63b65e54fe5956cf75f38d084c62fa0fabb6f70390e86dcc",
+      "label": 0,
+      "date": "2025-09-23"
+    },
+    {
+      "archive_id": "66ad080d60cd4ec8d0a1ace05ad01116b861f20ab171fea064b077668afb8856",
+      "group_id": "773e71b4c9c3227424627e2de1107c3390dbcc36d08e1c66099dc90c6b2514b3",
+      "html_sha256": "64f79e036c9f21f78c3ff418ed3259b5b6aa898bcdb6a0da7739e3c2ab92a534",
+      "label": 0,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "66f774241aa6f3a79a7f549109c9664e14fa979da382e4245c9e59d9c4e88fcf",
+      "group_id": "45975d5e6514bd4f42b1f7039e7f1fcf4e25c7c0ac87061ce3dd5b9c0901fa02",
+      "html_sha256": "0ec810bc79e88a5fa6c0525ba1295d0daf767bc3771f583e7a011fab14583845",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "676c3963f0483dbd7222123acc3682b769a97011308977d51c6404f9fbd51755",
+      "group_id": "28cea0e7bfb129f851e5b8a29d64848c49e6675aa904de91fc1deb9a92441889",
+      "html_sha256": "98e46852a6ed27b1d0611ecdb8bb6abe404737a8ae558a14db837dce915fe386",
+      "label": 0,
+      "date": "2025-09-09"
+    },
+    {
+      "archive_id": "68c64bc19ce6874c99a2fdef396a286cbe68fd9ee6f061bd04d1325f10fc17b5",
+      "group_id": "bf4867912c22b9a42ac486a6c015084a09ddd179bade76c58aacb1ddd42df211",
+      "html_sha256": "ca038ca620f8cd560a502606a8563b562d7e3d5fe1dccbc6fe650cc138001647",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "697f3019d075379d6ea08833d38ea05105127829baae847180c2fb41f558aede",
+      "group_id": "71dabce34fb49e5a28cb19cf048181cf476624b5d130915f4e8416695b56a9ae",
+      "html_sha256": "ef4f8c6d348028244fd793c783ab4edf30af44ac22788917cdc22c7c4a240044",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "6a2022530398e24618c5c50101f18c8c182d5422d00adf57e6447566f2798e96",
+      "group_id": "c72a6be5f6521f8dcdddb2dc66ae971b48b4aeda6ba80e6f3cd676c320c18739",
+      "html_sha256": "eaac9ee1aee00116f646d1060f6f4a153953f8f7fda23bd15da53aa078e8638e",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "6a33b6e4dba9d7c9c6a712aeef80e60ecd3bc61b5523ceb383d4611714e34f43",
+      "group_id": "6c60fa56f5cb2d2432b51ae6f95b3935375f2722c8f0c06255dcdf1f75854086",
+      "html_sha256": "124bbc04002f54d4055772fa2c69600ca6b3a406ac142e78fc17f68d7e1ebcf7",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "6a54492bb009beaf13abb3a2b1e0cacf2eecfc9e0f500aa53bee6d8825765868",
+      "group_id": "a22c5db8f3c9e00596070c2427e740387ac08ab0995f6bd5af87e97dd3e6ec04",
+      "html_sha256": "1b5a49b934bea1502fcd0618be0a2377b6bb9b6366bc6a7f4cfa5b0fa5fa66af",
+      "label": 0,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "6a9a9b786f178bd5e3232e394bda764ce7cad09da4c401587e76b16fa45fa21a",
+      "group_id": "80eaf31fcdb5518c5a6d4e52dc8d6a5c50dddf7dfe569fdd4874d7d2161c6fc8",
+      "html_sha256": "3740acbe885a9e9cef800f640b5c74780f6e9a6e6bfe4ac8adc9e23051da8501",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "6b8275813d5263e9240bf36ddbfe83efa9b516469519d1d87cde42090fcef248",
+      "group_id": "19bdcc73b6614fc5bb93f6bc98a7351ef0d8dc35b66ce2453b38133afea566fe",
+      "html_sha256": "6c462f069ac57ec92698e5dc11e0d63f3614337f7e2630171ccbbd3fc3403a32",
+      "label": 0,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "6b864f3b8a234699e4ce789ce2ec14e546cc9aa77c219b60af5f021b1a88d2b0",
+      "group_id": "fe0219ced3a6b41abf94721cf9c038cbcda45097001d3c737bf27141ffcc1890",
+      "html_sha256": "0eb4a55a5eba7a9e6c7e7c92ffd395870a2d8dc6a7efcdde6865b92fd7016fe5",
+      "label": 0,
+      "date": "2025-10-03"
+    },
+    {
+      "archive_id": "6bab7974c2c9710b3e2206a4ef5559cec97b7aee71dd506305fae42db85a08e0",
+      "group_id": "9ba7f314f04697e0a5b467bfab7016ffcd26268653ed70001756e7a1825134f0",
+      "html_sha256": "bac6bf23170e752bdd8eb6a5ee288719f729ac4237de1ec574a5ba389c2fa4cd",
+      "label": 0,
+      "date": "2025-12-15"
+    },
+    {
+      "archive_id": "6d948922c93e635524f11d3dd1b4e69457e1deae20f4bd0b7e11996515d0a5cf",
+      "group_id": "0e5a2cd22c1475ff2472cf166259e8c7a32f895ba2760e5980d741aa3ec9776a",
+      "html_sha256": "5ada7ab97b2fdf359961bf79af202fa6463faadab5480c5d566258bf35444bab",
+      "label": 0,
+      "date": "2025-09-14"
+    },
+    {
+      "archive_id": "6e7d0664c4f2584d7520786989a97e8a8ec25cee2ae314a15dc983e7471a4843",
+      "group_id": "959926facac22821f1ace9aad93f75e5eebc7e539507c7ae447930d8c7a58c15",
+      "html_sha256": "2b7b0397e10dc278a8fe2399ad686f7e898c2a45eaabb53e6a927b080051b903",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "6f10f4278aaabd83dad63b3fc2a303c5c31d44ea910ccfdb89f499556d022720",
+      "group_id": "38d624dcbe9742261b656e84d2642a10c6a06efc043133a0631b8a15f9d784c5",
+      "html_sha256": "3907f34b77cbd088c44d667343e462204e68d29d9a9acd4e5f3671dead9ba17a",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "6f70dd4bf5297b4d9eb99c9e043d78483e7fae1f7228426bdd251cf1837861df",
+      "group_id": "384c3dc253ba82f12bca9f95656c4848430d8ddc01759d90bfa6b07af6e25135",
+      "html_sha256": "790f794637860edc381d89fed3ea2443b253931535d769e5a794a178cfbc8661",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "6f80c2ce061be9ae2f849f823629beae53b187c033ea4d883acc869a09aade24",
+      "group_id": "89606eac029c43773067ee44f4bef542f2c0606f9c4ed426aaf4592b3d49a089",
+      "html_sha256": "6cd6f3305c13c8ce7bb49b6b28f51b7aed446f2a64abadb5467f949823b61eb0",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "705762adc2c339f21b27d703de6e68eb4c53bea7c1a5749c08b95a712ad23a05",
+      "group_id": "5ba4ddf1d62dc97638a63212de23a91aa32f96901104557ed5f05d7cd2f7a0ec",
+      "html_sha256": "b04c77e68849ce099416758e5f02e1d07e109405d21596019b4b2305cd69ec2b",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "70a827e322231b683627541db625065001c8179fe6efab86a6e182376759b924",
+      "group_id": "7632c3f58330ef3326899fd46637f10e054701a92fb4510de07e850a5eeb21a8",
+      "html_sha256": "d3a6b7ee7a12d308a2669111b99a83f244199683c34b7bcb1eb1770eb88b2f8d",
+      "label": 0,
+      "date": "2025-12-15"
+    },
+    {
+      "archive_id": "7191ec94f16ee5d2c77444779476930ea0336042cc208658f022c4d8069fcda4",
+      "group_id": "e5d5807b97d85955cb69e0931026344f30026a8d18489535c825017593c81996",
+      "html_sha256": "473921fc78faa97108ef5668955f0a7c5f01fa8ffeebe94611a55c7aa52f182e",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "7221442a535f70c893e3acbd312cb8e8d0fbe0cf2d835ac66119faabbe7af019",
+      "group_id": "a35171f693d0a85ea3b53f9e036337df6d2ca42b31d059812e3579131362d91a",
+      "html_sha256": "5b1ec03a8aa7233761a82abec55e3ba0cd63bf97bad5d7bc785a41c0421703df",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "7304b0e1c0859882f27201fc4f87671c77f4fa5ee3fb7bdfbb17c97db1de272b",
+      "group_id": "dec84edbe3480e5ba3ce57a268753155d5ba5c82daadbd237cd55afdce4c20c8",
+      "html_sha256": "3367b1404284ef18b7653c7b4bf738ccebb8cd272af062069921a580e0718a3f",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "73193191c001a1b10e3318ab469545da65aba03a78af4e4cb0d01c924d2dfd5b",
+      "group_id": "a87d73debbed384adfbf4646daa2471a6e444e8ceed438fff1aaaa4ce51a44be",
+      "html_sha256": "78adc461230b416e82983ca2dc40293a45d9fde0471ba7241a48d6dff7c25b0f",
+      "label": 0,
+      "date": "2025-09-26"
+    },
+    {
+      "archive_id": "7417881a4681a75236d8631cad1a59b6a9c4553d0fb349256523cfba3fa91b9a",
+      "group_id": "c555cd67510b6442f678ab8c521ca44a9dcc6dfe34e48d34a0004596067210d3",
+      "html_sha256": "71fdcf568e0bc32fa7437e5c722d910d416c2e88c16a9181db2897334164c54f",
+      "label": 0,
+      "date": "2025-10-05"
+    },
+    {
+      "archive_id": "7432abddcfa5966753917b5adf52652d3da44f2725b9132da6859d667ce247f6",
+      "group_id": "6307f16d037038f23dd6fca016694aaaae21626810f3796a71022a56b6747e3d",
+      "html_sha256": "8564205c9e534c2f270ce7a9eb1a266299e22aafe1a6249cdf58c917cd23f414",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "744ec833568c0b8e77b7d954aba27a60910933d2e5d24540d4ee846982e412a0",
+      "group_id": "acb2150ab9eb754a746aef750b4e6677e46b90c909d85bd1086d414dd10ce88d",
+      "html_sha256": "7c59b1ff26f052c05b7782484e17f1949efc7f1b856d70cbef83ae97570273ba",
+      "label": 0,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "75610db69aabb9d3ff58f9823e1706267230c97202195055b02f8fa30485f64c",
+      "group_id": "bb438e1309fd5686c78f3282ad4de532d71227599a63f1cbd5494338e83e5f45",
+      "html_sha256": "7843c95ca42c009052cb9a03d68a24958fa2c89ddc5ecd379d85c9371173d0ee",
+      "label": 0,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "75a2571ad228f7c4f41906099f3974ded6d8bc6f44f57c99f7ccd3fbed6cf1aa",
+      "group_id": "fd2fe743e8dd33dfbada3ede650e517bde6c37568cae8b0d6cac7418ecea5018",
+      "html_sha256": "45f995d4f6aaa45cf0f6660d6e39afeca8af92c7812b399bcee0e0bbf87f130a",
+      "label": 0,
+      "date": "2025-09-13"
+    },
+    {
+      "archive_id": "76b6b948f76c20f340531ca27f8ab830d8b9e0aae045ecc3b41988ea5b0b2189",
+      "group_id": "6477fccb89c4d53826d5f40585d8fc40672586618908b54fffce07bd994f9e8a",
+      "html_sha256": "411c22e12fc5335d49c52d7714c93bdd60467d2226340ba436f9b9c7924e6fa8",
+      "label": 0,
+      "date": "2025-10-14"
+    },
+    {
+      "archive_id": "76e3a454e0441916a588eb22d10a26b9299621250bf1023114eebc957bbf79df",
+      "group_id": "a17a2ae6cab0b95a57982306488a9f5326d7a46fc2ce38109044b9f9ca3a563d",
+      "html_sha256": "b1de8107d2baa7c2af98f210a39d0a7dd37dc3badf8a423992e57f5e3075c5dc",
+      "label": 0,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "7737259d5eb423dbd871a877a9e3ae4e256d36b66af31a8abfdb8b85a5ceac95",
+      "group_id": "dadc4cd83be51d386a4a026bd48a9ff4c9ec62488d00fd6fdc4bb2105d034b07",
+      "html_sha256": "d31110e248557119ea559e92647e3b9b5ecc443300b33168840abd95201aa4ed",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "777d7282935c43df3bd1cb6ad43d5bcaca59a3bb6a3aebf163978f6d4e0a8ea2",
+      "group_id": "d0d6f45f61ad504e9a5d99a6b09a9d13ade52ae15be22a7ae480b9e044511cd2",
+      "html_sha256": "3f4aabd1c49ca5f96b52f0882779943b0cc1bdab5c79ea462d68c711acd821bf",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "77e3f0afb25419af2ab3b08a0edd9331c3b6a18cd37d4f5e24c9103a3dba4f9b",
+      "group_id": "007354e9c4b296d2ec321f208cc0a40e9829c9a638277fcfd6e2a939ee7fea35",
+      "html_sha256": "34f9cece752f73f1bd88e2c55389ff2884e8804a2fbafa6cb58a012d47268f4d",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "7a7097bfa9aea6a0f7d60f976efcea6686a057fece58e2093802a5ea2d2465d2",
+      "group_id": "cd96c5d2b6d43584e596cc6ef2df0fc8c2100138ff513b22d74c58454f98dfd0",
+      "html_sha256": "8a004d4a1193e33b0cea7d2cf5bec3362b9c457e485db111ffb3f7332f15eda4",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "7ab9d46f81b20bf8994898fe2447b5b2503ef7adb0d993f2fd15853a26179db6",
+      "group_id": "4028679af37a7f053db48264fa78c2ded794cc69256cb9b9b5e7011567cd29a3",
+      "html_sha256": "0cf1ae7767359ed0e9b2d0ca5ec3cf3ab1bcb75eac96e7126d090a28c8a79671",
+      "label": 0,
+      "date": "2025-10-03"
+    },
+    {
+      "archive_id": "7b3fb996faa83b323845dd560a09a737eca3c00f190e79d22cddd8b3286088be",
+      "group_id": "f97dd12b4453e75cf3c9f4127f333e4d7fa26c691203563bff899a1267a87445",
+      "html_sha256": "bc3eedb0ebb7c8cbcf941e5515d4e7ad704b253474a2c877dcc1a67a5e2ae6d3",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "7ba56c33f6820ec0901fc42afa02a3538820e07de153fa635d66b9e4acb523df",
+      "group_id": "d20e8b7aa6e96a18e6c35595360de720fa58b7bfbd289f66605c4c32758bddfe",
+      "html_sha256": "cdeadeadc76f5b48bc41bc9b12c3cd5f7f884aad46103b4b432048dbece24eab",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "7c02c09ee126523c447726cfec62df6b76aa78573a7eb29fe2d84ea760232656",
+      "group_id": "c22cfa842338a6a38b612b7e816bb209002e20150aabc74067195bdd938f1795",
+      "html_sha256": "1aa7988c47d91d8ecf755bb7e3d1ff90b6e2b5ac6be9ea1a48fada5d02f9e1d7",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "7c7aad5dcd3d94ecef870e400810ad936b695c7b47685a4aa46338b15f6fe2e5",
+      "group_id": "596bf96897e0141a1b83208b2843d399e2cc4c5481bae69ee6d43c516328dfb0",
+      "html_sha256": "a653d94da8a31a28303b77f39f21d447920527bd6686f49148be63364b6d1b61",
+      "label": 0,
+      "date": "2025-09-18"
+    },
+    {
+      "archive_id": "7e0d44b2318e279936f67e79cad4e9b61fdd592b9e122e9f15877bb20f0d4451",
+      "group_id": "2575e83734a92a2902573c8282694d32ec352d2ab3e0bb1928fce980955ce7e3",
+      "html_sha256": "3cc22e8aa32e28b10b59a4ac93444b4cfe9cf0780e56c894269261400e9476c2",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "7e455f2770341c3cc81ff3b29dee1592754b2f4bd144a33625f8a647ac191734",
+      "group_id": "7f943a8f2e4051df5800a1860ef28fb25d7e0e9fdf56e60be272295f2f9fb0a0",
+      "html_sha256": "75610dbe02a570f122ef131340ad39dc5d9a6fd2dfd6ac284b55638e421a0188",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "7f5ea0fc8dd714864e5384e27cdd26056e103812ab8f83e34390aa5d864a0c09",
+      "group_id": "3c696a2d5e50ec7ede65780f2896618ae8cfd78ec04950997b9eec3ff700c5bb",
+      "html_sha256": "7f36842273f397fdc842794c7a2c2fa8b24c882f3d834d5fc54ce6b31716cac6",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "80bd0aa81cb264923f73a572b4dc1941e8d8d02c7666c2d46830ed268c4cbe8b",
+      "group_id": "e1678e6ac5c0d29e069f6a30e981cf0ae51627caa45d2fa43ab99af4c0e3d211",
+      "html_sha256": "60fb76988c8df5819c5208ef9e517e4c5d47f0a65af2f2b826bd6c2850c4c9e1",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "81bad03d76e861efd9bce67e8492b3badd6ba7f692c53c174962d6bdd3080067",
+      "group_id": "e0e037172ea4be6524cf21d443a8b5de4f391ed02ff519a672ee98728c4551cb",
+      "html_sha256": "8a7c93c1e7e8f5ff6da642729833e85c3f91d68bb7e846562ee7b6fb0d442e46",
+      "label": 0,
+      "date": "2025-09-24"
+    },
+    {
+      "archive_id": "821263da920535fd6b1c6351a6b73419901810e8dd64365a78c66a8190db92b9",
+      "group_id": "d0ebad1cfe54829456bc6f62bf7e9bb6cc9b056bf9bc029a2066bac3fed1fd9b",
+      "html_sha256": "41b43377ec83de847be8c3c158f34b57de5740235c836d5cda005693827ea32e",
+      "label": 0,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "82c070c51acb9bd4e93f866d05bdf208adf6ccd566dfed2f4837258298e3f1f7",
+      "group_id": "687235777202b7f38cfec341b67980cd1e558413c8ab6e98c320240f6816e18a",
+      "html_sha256": "c76c2934a8d8481bfbc11b20da81f15d5c8743b0c974a18f9feffc416e8edfef",
+      "label": 0,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "8314017e1c38284d3f32ceb8780e1c5dac7c3146b2b4867b0ad5d04f49ccde78",
+      "group_id": "e984f9ceb78a436e91f02217b7a37e407798b0360d07bdd0d2d96eef6681e2d3",
+      "html_sha256": "b2abcc95f43c06a8a800b2909eab820d1a23d6a9d73c978f121fe12f45cfb939",
+      "label": 0,
+      "date": "2025-10-10"
+    },
+    {
+      "archive_id": "833a91caa0cbd46303ddb47ac2ce79fdb470625a73d8942091a8fbd1aa53cf54",
+      "group_id": "f24203c3dc2fcb94c7736ca6280906bcda0294727021d9d1f085638ae150d058",
+      "html_sha256": "50e040ca23c558e21d083f6551be2fbbe3fe33e3e7b1034cd3c150dd2ac41dd3",
+      "label": 0,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "83e69ed5d64de931df3bbed162481c986d75d495e20b41335017fe4e66fc60a8",
+      "group_id": "d448bc3825c3dfcd19db31b04b46f8334c80b85617f23c42910051e8babdd8bd",
+      "html_sha256": "a4d1fec350862964be0f8424ef89c8015fab8213423a305a9c0c118ef08c8c4c",
+      "label": 0,
+      "date": "2025-10-01"
+    },
+    {
+      "archive_id": "8525f5f2aad9671bf5ce4878db63599ecf177f14a4c89ec3f876e98deebe5386",
+      "group_id": "d19e6c913fa76a68551637551eb5133c82a6f8304a367031bf58d0278d6afaed",
+      "html_sha256": "3ffc6c418a341cce3d6cefe8712ed4b7e1e6cf7fcfd58be27e3bee5dec544ca4",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "85bbc5af4d58f0e7324095aa1a8a33c5ee5be00a36cca38037c5cdc329ce49f5",
+      "group_id": "78d771802e915613db213c77baeebc0c4cb3ab01d4120bd197780b80976f7243",
+      "html_sha256": "8f97713126a342e3ea21bdea6fedd5bf58eee962aeefec7a6b6f97fa0f3fd128",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "8655b0f041adc31c45e52542adcc4af29558d3cc227386c6aae4daf8df92d61a",
+      "group_id": "ffab0de5957effbe10a85bd140563c878e9396c582c681a84af1ecb46639b033",
+      "html_sha256": "b148ce60508463730d4c38e3f222e4368af2afcd86ffb947cb0dd324b03e7903",
+      "label": 0,
+      "date": "2025-09-26"
+    },
+    {
+      "archive_id": "86b47ca5957fd3b6499adc161bfe1ccf5827605264f485ad99c2c59ccbe43752",
+      "group_id": "2c56d52616ae5c8e377f41c894bda2ceac134709572e3776152b8284abcf57e7",
+      "html_sha256": "68862493771c4e05d95bef347b017f8c1216d814580f983731311fa053051afb",
+      "label": 0,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "879711265d8a42618645622f5ff81f8e3552517c19d27905ac498bbe51d76293",
+      "group_id": "ef151d58d5629c32d65b95e4ebbf6f3ae3806dce23b4b3fc046b11e03f0b4230",
+      "html_sha256": "4f3aeae4d9b186eb67e0e14e1e15fba71f94b9bffce75d52c087727d4ca32b94",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "87d2f01d659f31ffadc1e37e72f3a7c165b00475b93cbbf7b691a9884a12f440",
+      "group_id": "a927f2efe49cb4d2ddcc56e2e1168a89ef07779de43aac786260cf9727c00baa",
+      "html_sha256": "49603088ad6ede949aa89df87ecde374ff9d437a3fff3958a3d68933aa140ec8",
+      "label": 0,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "89261c088d55f29432b189893428db7d5455235d52660da769d014536f62dde5",
+      "group_id": "bc7f7d7f5d77bb5c6100368aa62f7effd5c01adf18c7873e0d3a5d0e74c4d694",
+      "html_sha256": "6e59de16129e493de6ae4149321fbefdbf8f9ff5a83f2f1b908119fc6c099403",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "89f5032c9b256897e7e6abc7437d5ab383c82d7d6fc95c900131d2e75cf9c67b",
+      "group_id": "b6ccf70a1d6b11ba67f835d1f6e13ec71f9f2bf6f6fcb53e2b7053f0e5123f8c",
+      "html_sha256": "89e5b734955f792083012e433ff24c9c3f31bb2b610a977ff979de95b6b5ce21",
+      "label": 0,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "8ac1b7768e5b2147d07b7e3857455ce3baf02448565b061c0898e542afe1962b",
+      "group_id": "bfa10b128bd9c5670b5187df0a3b04eb9febd9dc7a5b4472d5779c8a38c47999",
+      "html_sha256": "8543d734ed8d5caf3bee39c81b0f25ddd48dc64e942ba4b0289ac1810d37b87a",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "8b00812517239a5881aa89cba83d3dc35cbce83d6a3cb8911354faf57dc90307",
+      "group_id": "4df4ca4ba378264b93d13f67ccca4a6c6aae15ba25bd8ce5a056a11750678473",
+      "html_sha256": "2d59a5a035ca18178ab25ec6d75654c43a61c9c5bc728dad9dce82b4e0f6079d",
+      "label": 0,
+      "date": "2025-09-09"
+    },
+    {
+      "archive_id": "8bf03ce93819097bee4ad64702344538cd6efa1d130ffe6e0357103574ff59d8",
+      "group_id": "043949633f11f6c44f2f730248b129d0f3e12b7ea6e1b4283854d570ccc409a5",
+      "html_sha256": "9657d9d61f25667ca30af00a8447312e5ab825222b7ba42660e6a58ea32892fe",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "8d047b941417098a2939219f77bba09c8a4087ba0955f505b1fc070f2a2eaedd",
+      "group_id": "e5890faa797a52d5b34eac3a403eca22d1ff7966d3d6e7d3a6b1d1b97b93102b",
+      "html_sha256": "325a295fa1e7922cec9be1131041d44468577d8861df459df94f7850bf83cb34",
+      "label": 0,
+      "date": "2025-09-19"
+    },
+    {
+      "archive_id": "8d7585f490eeafe1f0e2df0efc454da9fd2dd0d7e71baea9f0dd2506bebc1fa2",
+      "group_id": "8a4a0b6b380aa039c91e05e863e83a5482c4158b8f6a442b99e16876f83f064f",
+      "html_sha256": "b466116b50509ae9738bd0f071dc74effcf5c28c054d69b972ccc8e4dff80876",
+      "label": 0,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "8e4fd222aad48c461e65e62f66a616f6df1546ac958dd28ec2912a82ee1c3379",
+      "group_id": "ab11114d55689ba881bb012ff307bab00905b1aa32d0c18802e7a01602fb5ddc",
+      "html_sha256": "3279b874254b932507b57bcfcbf0c430c56d8a8650915e95cbacb44ea4dcc53f",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "8e55603758a159ce692479041ebe38a785e1b3316ebdf78e1ad25ea5592a0a28",
+      "group_id": "83ecd3a9b7d5c74fbf854adf32e00ea84f2db705d3c18ca4d0032189bdf01b6d",
+      "html_sha256": "2d76c541ea34e66d35bef7995505cad63958df6b3087eba1224fe039eaa2bd46",
+      "label": 0,
+      "date": "2025-10-01"
+    },
+    {
+      "archive_id": "8f291c8898ca14512357c6dbff6622777332974421f2c072b6502b833b7be2e3",
+      "group_id": "884fc9069cabaf84bf163b1c09c2d74789944e494a50a0330ca417c6cda4d20d",
+      "html_sha256": "52f79837bb7f53d58b0f3ad84e48d7471c5cff786a79653033db7fe56257ef83",
+      "label": 0,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "8f7ffe46d18fb8494fffce09dc5e893d6534c92c802a4710f3143982ac860dd3",
+      "group_id": "bd492535a14ba1891b43a22c655faafbd0e56ff2bd9d159a23991bbe80adb16b",
+      "html_sha256": "e1eb8ad5b890ba03535c36b1075d3630fdc4c05cb9d76ec8e531b81a7e5b4a44",
+      "label": 0,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "90f5d283ce178507d388d83762f53532bfd79b7272501a01bbbe7ee01b8c9032",
+      "group_id": "81f70eabc98841e1220e7f632432549f31d667435856ab1ce02db3a61089e4d3",
+      "html_sha256": "cb38a9eb6bacc70e18e27b5c2a974626a39a29c504ea61ecf0ce1865f4cb1471",
+      "label": 0,
+      "date": "2025-09-19"
+    },
+    {
+      "archive_id": "919558f7e61c9c0e7246e7fd1d32e1c2a858b3c46578740686fb5ca5266bb46d",
+      "group_id": "b03fe63fbf8ed5f9af83b094eeecfd964dd3a9c0e4d3716e87e17d76b5667579",
+      "html_sha256": "3da444576593e645b3094d1789f86ae170c1076cf72dd4956cafc13b0c27682f",
+      "label": 0,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "93651ce8c34cd8ab5a132fd1ce117b5c68c221622f541bd8bc5c8af2028fe1a8",
+      "group_id": "60d8c2752bd0390b5ca7c8197d2500baaf14fe60f3f5ae6539c38d0cc0296861",
+      "html_sha256": "6392f6ca5c56ad0c3ab8a3edc48a45a42a89494c0e2ae907d284dee174266f60",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "93e5716da2e3b39a406773a3894f14eec5824338f4651fa2a6bb6cdda72a7e5e",
+      "group_id": "466fc7d03f0d845fe5a64896dd2ee5c3358b56650c8d2018488f0fa2e5b9bffe",
+      "html_sha256": "0d94b0c71871dc116239f4ee5f3ac71eaa056b8e712d755a388f09f9848d3b05",
+      "label": 0,
+      "date": "2025-09-12"
+    },
+    {
+      "archive_id": "93ea8358bac1864f8c05db6b97da4e6a8d3979e4727ab4a868ae63a45107138b",
+      "group_id": "141e0cdd0a65df123b6632fcf49f177bf9f5e7549b3786331129177614449f6b",
+      "html_sha256": "8ec9bf7b9e18701c685875aee675742e658f15a05b73a618cd18a8427ed9e973",
+      "label": 0,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "93f1c596fdf259cce209d86641abadc442ce17f9cb76528a9495ee04ce20f2ca",
+      "group_id": "47b797bbccb71cece69972748a47ec8ecdaf704073762e173a8b5b1367e36612",
+      "html_sha256": "2ac4ef9785394783be828d1e8e04c349b54380407004fd636cdf53a420320e30",
+      "label": 0,
+      "date": "2025-09-24"
+    },
+    {
+      "archive_id": "9462f84ca404041c4aac1352dfbcca294b66e032573b373e8c636a3570429171",
+      "group_id": "6dc264bc5d8687816f23a3517dd5512f039874203650b6225e5eb45536e63be1",
+      "html_sha256": "207fb6896073cd716f0f4a71144307c1ac89accfda689a3ac6a28ccd045db5fc",
+      "label": 0,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "95691d01ee0ce3f4cbe0ea9dafcd629097f2d901d77d5cc3f3803822f1a56cb2",
+      "group_id": "1006b0143e2b6542c20c0f1730fadd0acc221ee5ad0c46b0f19e1e4eab56f6f5",
+      "html_sha256": "0fb51506298b63db9bc2fdfa96d9c0130ec00496fda6fba278ddcd3fea817988",
+      "label": 0,
+      "date": "2025-10-18"
+    },
+    {
+      "archive_id": "95954da27090e67a4b1d6dd92215e388bcc86452dc6c0b59339d42668497da97",
+      "group_id": "3e629cdc50ba707a9b5a8acf296aa8228ffcc14b286bb90817b204116dc53b2f",
+      "html_sha256": "35568defc6f9d69ed952aa8880325cfb7ae0fa34f2f5a5192f48176df2c8ab65",
+      "label": 0,
+      "date": "2025-10-07"
+    },
+    {
+      "archive_id": "95dcf2244223c23aef3307ce6166ec20c74e1b9542a0e744a4a56d7e0df485ca",
+      "group_id": "16867727babed87decc1bd49be381b06c60c83f54e76c1c3acc0981f74d9af5e",
+      "html_sha256": "a70b463930e43f98d1cc4fa97a21ada8e7b80fa9fef2466a9c5ddafeaf6d5c3b",
+      "label": 0,
+      "date": "2025-10-16"
+    },
+    {
+      "archive_id": "96208b84cdd675a1cf8f39c6561c64e05152ff9b427602a797cf864c999c9b6f",
+      "group_id": "964ac0e898e9855b22905b09cc1fd17645a3664a8fd42a1bf82bc694482dc972",
+      "html_sha256": "6ca9eea28d409ed26fe2d3229cbbb61a6b4b425269a382cbcc46fe2a2e25bc26",
+      "label": 0,
+      "date": "2025-09-14"
+    },
+    {
+      "archive_id": "96da696e45b4926ded00231b9840b2a063d5638f755e90ec3d2638ea91f0f629",
+      "group_id": "8db810fcb84de9716d9d8ac05abec9afe1e4ce3ea1197f009f495d4e1d8de606",
+      "html_sha256": "6532fbcf99a1dd978b7225fcf909e75e2a3064ff3ece5ffeac5a659525dbb699",
+      "label": 0,
+      "date": "2025-09-08"
+    },
+    {
+      "archive_id": "970fc85239efda5717218f8d5edd07744b5f9dc09697e72404c7fd922a92b967",
+      "group_id": "732fb7da2f3618d37e4bbec57293a136e00f58e613ecc85904d6575767ea7559",
+      "html_sha256": "b0ce7ac6a2bbf3b6e8e52ea544f0bddc6d40956339cb7eaadc881c91a66c4d8e",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "98d6b4c18a3089a65dcbcc217723ad52bacad23ec081448695373bf1ee515d48",
+      "group_id": "e8fcf20f4ac15a90f10c322ec9484bb884dca649418cf84197db54eabc29960f",
+      "html_sha256": "9e72782d09cf9c772b8556644f17d83d19a7b1d2d07b3b86b09c0ec81578e1f2",
+      "label": 0,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "99825bbde51d2dd13caaad087e841cc3539c40ffd349da07a0c2618596fe120b",
+      "group_id": "4eba5f749f46dde3628df3c446697dd77fc86c12f75b0b2cc42abbae55090b07",
+      "html_sha256": "6ec38b8045c356e63d50ba923f1604e39adb258c117ede436ffccf06b6a6e498",
+      "label": 0,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "9a776282bdcbac3460e48cd964cbc2f0c774b47cd76000249f12ab72afbf4e01",
+      "group_id": "618e25f09f475a6f11898776901305802633fb6da5a25308741f295dc33a7e8d",
+      "html_sha256": "e0c2bba7b7af3945014a94b7237351be54d27dc72e0841dcdf430b064857248a",
+      "label": 0,
+      "date": "2025-10-17"
+    },
+    {
+      "archive_id": "9ab8564bc2ee59bb3ad070edb13b65550fe08cf466eee53085b14421a8b9d58a",
+      "group_id": "77cebc2b5bfab458056b375384761a243c661bae617fcf71b29dfe2860c7918b",
+      "html_sha256": "6743ba5e8b10a7440c97cb2c4b05587f9c7766a77e95f868e1810cfb5a041eaa",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "9b597e523344611d21789adfda3c4f09b8d28740241f448a44c1fd3b7e226a38",
+      "group_id": "0e5e4b62e81cd569090032b912d98b11b318ea8c050f806f5b042b2ff9187855",
+      "html_sha256": "b91fbb13e534f37fea41e15cd7b44ecc1d7ad9d38df9b67eb22f53eed8fdb410",
+      "label": 0,
+      "date": "2025-10-08"
+    },
+    {
+      "archive_id": "9cd1f23c8774dd38ad0b8062063a3fd05e9046edb17f1deb73ee040ac00f122a",
+      "group_id": "f81286658ea7533bd0785c4720b709d13be5e59f959ceca6282c52bf82e17983",
+      "html_sha256": "f98990af1b4250f04ffa645f843246df02ad48383cbc62e14e38e6bf88531aed",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "9d53fd17fb0adba78e4b2e862f640c3a20dbe649c8e5910790a1d6f0d2cee5ec",
+      "group_id": "d0e89033db66563b0ce0471b908e0a8ee1ca6f01366d3cf246a48ad5739653f2",
+      "html_sha256": "736998494333d67f5c403a1ee855151cc3f2b3e7bc785c685655cdf2c169d82d",
+      "label": 0,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "9e69900bf03afa01d98da1da24ef1ae2818f25bcc063aaef09c134f58e397502",
+      "group_id": "dd646182844426d706b4b641bb5d268f6db57f5caa34b200a2f104eda3845bb9",
+      "html_sha256": "ac55b1a26741eed270262afdc9c80939339c6e9b7724fdd899958432e8222618",
+      "label": 0,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "9f1be25439c29b4f4bce3fbe0cc1b6cdcb5278133eef8c53856a9070793beb4b",
+      "group_id": "5d93f3d382a8acca4cf5901aeae77d0a39e3a82946d0b0379299abbeecdb8257",
+      "html_sha256": "c0214a3f06edb89c4deaa96e873b3b306e2b7b1a5dcd069fe331ac52088a33ce",
+      "label": 0,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "9f3b93da4312fea6819bc2f40a2bdd5d172056ed44a618f8889908a1e743cd71",
+      "group_id": "6967d571958dfe2481d34b62a7d5efaa17bae86a5992b96403c38701bee9acdd",
+      "html_sha256": "1977faf02774fdc269abd133feae114dab21ce818fd94f2d586c64a001002167",
+      "label": 0,
+      "date": "2025-09-27"
+    },
+    {
+      "archive_id": "0026a135ea66e84875901b3463a7132acb0bbff37510515ae4f3c04137184528",
+      "group_id": "f7ef378edbdea0bfe9e08055e298b30e38e8a1ca485cb5b50aabf016d3bdaf9f",
+      "html_sha256": "180f273629554f61ec4adca44897e269273acf1e166bccfa01d8b9f86beb5104",
+      "label": 1,
+      "date": "2025-09-28"
+    },
+    {
+      "archive_id": "00821e1d6c775e4e5b618a8c447ec1e01ce434aa25d56074dcbe6836af5d45ac",
+      "group_id": "2c47c5da0bb954170c47cde837efdd51e9f6d8ba545570ed7935c6aeaf513404",
+      "html_sha256": "e24c375e1ca9e7366e560e949e4b92052e4596634a1bd8f3d47bf3a6c30398e4",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "01dfc28a53b893d7eb531ef12397d85bd36dca6bcca92b82efce571e208859dd",
+      "group_id": "eaee97403f699e081f208e5fc88fa63480b1f242284c3664380be4cc67c6262a",
+      "html_sha256": "4a7c03b769e0c9a969585f144506798cfd6e282ffdbc1ecc0a504a504b39e8e9",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "01f6a258c007cb132cfce06a84e2a31db5f3b5d4f2379b68f36cf79ef6e70160",
+      "group_id": "0adeb8148bbbc93701266341b7277928769b46456371e659085b19f787fc813f",
+      "html_sha256": "d315f71435dc2a05e1c4944452fce09634b2712787ef183871f5d62d8d92261f",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "021daf29bd2217f4fe68b72e0123062316a21e4576d3f4140fbac6a652cb04de",
+      "group_id": "c26d415cf2f8a094a1c6e4167c9652cfd5ec19f96311110c359ec8dee577b0fc",
+      "html_sha256": "81e7040621233171dd59e143d50e87365b80c0d868889aa403523f2dcc494b8c",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "028531f029cad86890b8e2dfb70ca5ed03697f626a220fa8545c29c68fa629f1",
+      "group_id": "1bfec3db1f277ec52ea4e8da12853a61e03381688117ed8d4b735b91c7aac09d",
+      "html_sha256": "c99f698f134969f805146bf5ad6357e05f361511d6c81a7d8bcd391835656fb6",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "0381c93c11805fb5ef4088bd773d90784537dbd8d1b580dbb8124131de63be39",
+      "group_id": "9bba376840419b902b860866c611b22f29c97a39386db34b27bc0df81a3dbb15",
+      "html_sha256": "e6f4430e6600cdd192d2a7cd4d5b375005eba25b1771d4836200e09ad64dea31",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "04b581329cf9d5ac108cbde9e907a3f106d6d6f1d171e28b67abead5ae720808",
+      "group_id": "52ad3ca58645f0a1d72428420b2e6a07680b865db8bd15c9bf6ac8b537151ef3",
+      "html_sha256": "fbdcefb09f9124c67759acd2a6d583536b1fd4be2ed1a367bee31ebd7b5b038f",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "04c2713873a242f5715546e30566faef8ead977df9ffa8b0eae9b4a26ebe2940",
+      "group_id": "4aaa525bc0e4d67df964e30ad39b599ead3a6c22c58db36f683728015c91bc2d",
+      "html_sha256": "d24d6e7eee4cebcfba3545ef2c6a9d01732cdb5bfd68f424144bbad8bb550897",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "051137f261f48e67e4c2ae531d0d590eb2c110361fef7134dcdb78c1e4a7a0e4",
+      "group_id": "45493f69316ee922e83cd3177dd008702cce056bac697b43cd608a204e17f106",
+      "html_sha256": "642e6fede4591c25ef072db7b380ad58ff5133571be62c100b490927be07fdb6",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "054be1a9ee4fe001be6c50115a607fc7076ead6ae407f3b49d747d1aeb29c781",
+      "group_id": "7f8c888659e66f0192f257f31d8c656e4888de2747fe3faf4fd98144e8bc71ce",
+      "html_sha256": "661bd69870bba49c77de3c98e3f688385dab33f441b184865583338e5d54d985",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "058604c2fe35435e4ace13eb8eaaf8f6ba427b21c72b1102cb04d4eaeebd390d",
+      "group_id": "208b05bc0f2651c2d6e0f0c051657c967b7951bd91fcc29e1eb3b76c47ccd08d",
+      "html_sha256": "5f53a9a50bfff72d89f65fa54f6b8d2d87aec33813e0975f7ccd3d4f20b43ebd",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "06651d3fe74822f0700876d69dde3f21563d8a2f00eb3054dd27c7a58ce92fed",
+      "group_id": "9b9e77f4b9135463a6d495a23c266a877f58926fe196623aab8bf916753339b7",
+      "html_sha256": "24c311fe0962d5fb6df9b4bddd65f6aa1d1d656a4a980549f25b2b66ea1ca2ba",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "06e0e1f79f58d2d40b5947f3d21a1753bde9651fa5cb52355815d96349e610cc",
+      "group_id": "4f667eaa16cfa5ff4cb6005ed638ecd51b651435c6cc6725f623ffbbe3d6247d",
+      "html_sha256": "bb643a67c50e70f1595d31638ce084bdb2d1a9f14d0dfc1f7188c153a9aac69b",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "07028f1bfd8c0b4a3cc3858e656b04460b5cec5e820090cf19fbf54609a4648a",
+      "group_id": "405a76225a56714aad632ccb669bd08a6c4ae945d1d93568acba7467b5cbf85a",
+      "html_sha256": "67c04c708ca29f28eb6ae02aeaafdc7f58a2fbe269a873f6f86a7ef1cc56eb19",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "070e94dcd8a1c573d0c32ba3e029a3a3eb2cdd7a8a2a675d507ffe6394854e41",
+      "group_id": "069e36d88ed7cc467297cd105a85dc32f8358f0bb756b7804ba88988d70a42dd",
+      "html_sha256": "978abade560b8c438f50211524053fc7e00225d6aee4199ce266ea621dfaa759",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "0892178efce9b609d13dcfed4cab7ee5993307fbfe76cbea429f235c37acef7f",
+      "group_id": "e099a773dfdcb372e5873dfe124516ca2cafce248891d3a806503b2982a7b189",
+      "html_sha256": "861ed5d0df7a3bc8a643ddeaea4740d7cd3cb9249fa8a3d7eaf32c90b02c1802",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "0afb7e5d5cb2e49b14cca376c9f6b8e4820d68aa398058393b3d33338619c424",
+      "group_id": "902ec583da4ad50be45ed969cee84ed9a7ec1194b14d240a6719113b42569c51",
+      "html_sha256": "488926dc1d7a5544cd7fab6c013ee4097d708ae7ac1797b22536eb1e7fd4cd06",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "0b12f3163397996d1ea5076e1b3624a0f8c629e2ef425f9fc7f570e9353f5e29",
+      "group_id": "7ae5fbf95f734cfaacad5f819b083e6b43d6a6ab7215b3bce80c416f3d159ad2",
+      "html_sha256": "193f805ee4d978e89d45aa96b355d6904ea2e610048964d97bc03a9ce22e62bd",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "0baa9045bf64912c65e4db0787506b5fd285fc1b6e0bac9eaf389f3b02b1b211",
+      "group_id": "6d14e08034a8d0c1152c2dd6044631d54c4230de99b598ad6ce375b2fca44757",
+      "html_sha256": "927491268dbd51eef604fe5bac0d4c1a6c09a67efebb7a85a30e339faa460be7",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "0d73a6b7110f7e94b93c349e5c3a777a3e318466ecd41b884f038843efe2649f",
+      "group_id": "4ffb60a8c03186c12ff7bd9add2c12902a4f59abf3e1bf2b8929701f0243c396",
+      "html_sha256": "c547e8953f4ecd7159b0f91cf723db59e810ca94682c270bf45ec64d24430b07",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "0e97577f738ee04bfe539388d7beb43041a73bc2f231559c6e3bc57782d95b1b",
+      "group_id": "dac444cebc62c49fd1ca435f9796321b4d65d43b7db86d5c555cefedcf7ed2d8",
+      "html_sha256": "a110291388a0ec3b7323810787a45af9724951edafe09c80bf82d73f6719941d",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "0f4bb9c4d496dac9113e17a84e8bcd0e67fb3e21c9d05c61915bafc335a42dc4",
+      "group_id": "3faee9663af4d20c085719cc195b93058dd520a1a3075c9d803aff9f3b339c00",
+      "html_sha256": "29083b4a62dd504a5f3fb9b9604c06063f54b10a81fbc25a51e8860b4549b184",
+      "label": 1,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "0f656dd0f3a32d043ae6ce9a769c94b2fc288d9a8eedb002fa5e98ddeea64303",
+      "group_id": "f9ffcd51d3183621208c9a251add9a5055c03e214f8a9bc495eecad8ee9a5969",
+      "html_sha256": "727dd020b56db2e37aff8a39b45f9ab717e1695b9d19f2bbfdd46e99db18844c",
+      "label": 1,
+      "date": "2025-09-09"
+    },
+    {
+      "archive_id": "10d63fa7d1039a905492e46c068e35b9ee9cf227a1568ab3d22825540fd9f3dd",
+      "group_id": "ecddb809d101c727460cda6ee2ef9b2bf874113a7e7b124fbf098687fb88c4ec",
+      "html_sha256": "abf60151e89e21c034d80c79fa76db309eed0c8a41f06424830ecbb6f43ba397",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "111907c2e5604268f542a8d6f0b531663692a985a63d55d86f7ad88a52a42875",
+      "group_id": "f40a28b906b7425be686f8126c9bc38590b9266e7f999090e7c70ee9401a0735",
+      "html_sha256": "9346ed99185177a1cc3d46b20c8f5f5fbb03e136ea20c987b9d737035c25b890",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1290edd21a552c203f98201771abeadb01bf9a4eb7ee20af817ffe05a91aa39a",
+      "group_id": "1f07a7b3def7089a823eae3697df2ed6ed697fd280d2947b7d1438cb7191cee5",
+      "html_sha256": "d3da998c26bb57bc32752f7b3c0d7b5b8b844b446b8b9de0b5ae797cc1e662fc",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "12b99a52f9bafd63ad744ad6d5e90e6d21593f26d60aa339eb908822c3e9537f",
+      "group_id": "d4664f1f5e824516b3af287a6431177b41a5d3329f8f124471deea1095a42b10",
+      "html_sha256": "40dcc41230265678767fe3cfcc8711039aaa24fdae5e93d9a7e49a2977228b66",
+      "label": 1,
+      "date": "2025-09-23"
+    },
+    {
+      "archive_id": "136f2e133e451e743fb0b88044301f127e3c144a40ae42fb9170fa5c5a3dafa6",
+      "group_id": "915066701746e76a592b7ffbbecce9093cce0f55d3191c7c0ec0acd7cbc9d9f7",
+      "html_sha256": "2d59bcf7930ff642088aab820fe530073f6dd95bb153bddff388036fc418d6b7",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "13df8e59cfd021bf9e3e7935da4c6c70da8f8799def79165586cd5decf41c3ea",
+      "group_id": "c2f0c78af2966c391bfb973d4aaeff3542d03d79d3b0ae0dfaae000e7d5b8c35",
+      "html_sha256": "d086df2d9f5a37e0f1f603de6ac3773e0accb1db8d9f0d07ab4335281081676e",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "14e576a3dc8c149c91644603017b9ea7f41644896e97de5e03b6aa25245d40f7",
+      "group_id": "5563dcbf798717c9944d23ce7d8a60c35787cce779215c2e152c9b403b967359",
+      "html_sha256": "291c32fb695980c4bb2fd557b28b68ad514653f16cd182edef03ed8ba3cd7c2d",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "1534718ab29ea793ddc866d6095c143895841797828bee5b4c6a1b885bab44ae",
+      "group_id": "d8153a9e80b0b2dd483bdf51024281671c75dac46870f12de6d8d1f2df113791",
+      "html_sha256": "93969c2f52c499b2397ee34d9a0ff1202483d78661a9c62fc63c6596133680fe",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "158dcf7b1953d0e1fb15bf3f6a39d7b392832d7fea3aad33ff3733a61b6178e2",
+      "group_id": "232a002cd664c6428f8fdb85300da3af168caeaae2e68174c16e9179ee7c8d6b",
+      "html_sha256": "7e845c6112710ee4d71e33f2f39277ae626121f4c96d86e85bbfa32f10aa3fd3",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "15fbfc758d2382418c3457070a5dc689cd40c7d8d2f7e90ef15687333b8e41d1",
+      "group_id": "8917630e52fab187e14d9da261e43678ec7d5124c7e629e50893ceb30419bcee",
+      "html_sha256": "020559fa8e8da0de2907c767a1e3c8dd1c28fa22a7c7a82c94f39ca6176a3923",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "164acfae655369b26a618420374f1f46e0d4b96cb4d4c189e5d5825b9cac8a4c",
+      "group_id": "6e4b11e8f6a580f78b60ec9609427238c1adf8a5d552bc2d4c0422b28da49e55",
+      "html_sha256": "783201f67d6af3ae13543acf761a767a27be6590c172a6fa278659b69c637ac9",
+      "label": 1,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "164e701076a44d92c34c5f492b64de3e81210cdc7872aced1830b2aad139928c",
+      "group_id": "9ee9985d02a23e642438c0ec0606ed8a1d51dd2117c1c5851ce87187f76caa66",
+      "html_sha256": "bce75429f8014bfc6ea45d820dbf4fab5a8db2baa54895995b7da3679965ab06",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "168cb7d9b4da6a74a8aeb83733958e84fd55e4eaedc1ecd457b31934e50f9738",
+      "group_id": "688fc7c1fcf8ae525571f57fb0ca8c607bbaccad9c38a51173fc1aea0078a3d9",
+      "html_sha256": "5616cdf3146de635b7dc3c87b16d94618c663c766f41cc4e84fbac79e7048aca",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "17142ffe03254c6626eb6d882511d0d412d8512e5b5a317bf00a843ea0a030b3",
+      "group_id": "a7f802d03d65f3699a0114e21541005f43d4774029ccc4bdab572fdd080d287e",
+      "html_sha256": "f9a99be29543a439e3efb869790eba266780de5df2b4601de85a9bd81fd694c2",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "173d7508d01fd1afc9a9f50623230f3713c94a126cb5a0726ad09938ce0935d0",
+      "group_id": "f9ef338a1cbce7acf851e629140f22079e06efcd1cfad87141b98a7b7876ca7a",
+      "html_sha256": "9582f7759bb084a3f6b5e0b187805adc33a1e6a53b665b66965ecd05efdf9b43",
+      "label": 1,
+      "date": "2025-09-11"
+    },
+    {
+      "archive_id": "18158ed0ffd4b05ba07ea649f2e3c25754de18085c153e4832d54ad93e4a4a6b",
+      "group_id": "36ee179ded99206b2d323de813dcf6b5371f00f5bd5cc5254ef9f7088bf47747",
+      "html_sha256": "ad308e8be313569b5bc7760ce31bd4b73ace6be207c834e1a22d3b0625e764d3",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "182944b8f710f1d83cf0b73bf322774a5fc39f1b8978c1107b2f4c3b01c3a372",
+      "group_id": "e0905389e8b3fab14dd3ea891a9ef9cd8bcb94987d8d9f98f6752bb7da617961",
+      "html_sha256": "b446c494fb8a69268f201e10adfbd3ea7601e8bcc6d358ed4c869b869a4b2b65",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "19b882b36bfabd03f39f203e52c91256b766a59207b73c526812fc7c86d43e3f",
+      "group_id": "1644bc1be6a4084c9426393238619f4ba3b8eced5731dcf46eeb6857d35eb689",
+      "html_sha256": "4cb44625279a2c0943a3f6b667cf6a77587c1537b75579bb1aa7cbd9fd501954",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "19ea789de5978d0763656db18f613d130fd8687027aadc32bb46820c0e524066",
+      "group_id": "cb8c1a2aae9588341cc0e93fb3c590cb85e7c887789ccf0e9ca6024f810cb4f3",
+      "html_sha256": "72a9f0e4047f3ac4a97dd24e0125b43f9305b707d8931c4bb4cb79b6d4504a15",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "1a53328b65dc712fe4c464a2e5e401c291fbf837bf98dc0549b75915220cfd29",
+      "group_id": "11594db9e6cdaa81366759d43242f25d884475f141d9ee8f0f23a316c81ccf6f",
+      "html_sha256": "8b1e55e2e07cb19d36bd686602f8833e249e0a9b6b1e3610994aaa9a2c268fdc",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "1a5cfa3874aeba7005617bb8c1e168a0a857196350c54b4caddf717971819f42",
+      "group_id": "e25ee4869fec5838ff498e0101dc661c55dcd772cb940107b4e4299af59f4b40",
+      "html_sha256": "83a73f1b656dd9dd4941b34c7c587e72dc0fc1ea965bb1837da1df9f59952fd7",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "1baf03863cd8c32bbadaea6ff4cf7be86a37f9a8da0d208db0ef32f8619ae55b",
+      "group_id": "53e88ea1c61e8088aca902125bb89b1cb9fd26a73bf82acc9ff3450f30af6ee9",
+      "html_sha256": "deead7f660b999d7c476461cacaef8af159c3312c2134b2be4f46c1ea405a6e6",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "1cd9a289344d5fb62a7d5d4c25c22fa2e6fa00784f9429d61f25ec7b309f2ce0",
+      "group_id": "9898bc8071a6aa2aed133b14af265ca4ac4bd27a4ad09ef770f1d21c13c174b4",
+      "html_sha256": "1e12794c5551420d5fef6aad93ae2f4bae2e35fa8778c75540d4e2b0f776f0cb",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1d693556a0635ad2252b24ecda4abb0d084e6cd291b01b50359eb5f265fefad0",
+      "group_id": "4de7ff9f17f73dcaa6bd8cb622711f481d4a748f569b160d1fbf8113110c6886",
+      "html_sha256": "29a9376133a8dc99163e4550cd861230906e8b5e537ab167241cabbb589e1691",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "1d99b4c0c01a37a80f56f431ceb33894aad565bf4c1ef2a3dcad5a0e7fb31dcd",
+      "group_id": "b0331bcb97e9fe14797ca0126449c12b8eb149eed03f3012678cdde57e3bb225",
+      "html_sha256": "073e28b63fbbad0acfedf7ffd9cbc66e103d079f696d0455025bfc359eff6972",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1e347b6c544cc00d4b9b20e12719158da918106bd710c47207947c8695cf5e06",
+      "group_id": "0ce67e4a69454271daf1a3c4e64a11393bbd5423151e645396258a7efb96b0ef",
+      "html_sha256": "9f65740bd1239a83415d84ecbc05a8c20b592103d5acd184a584dcd32b1fcdfd",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "1fcb1c9b5aca4a5de9424f0f01b67a64c70334725b8cb4df2c5169ca30526474",
+      "group_id": "0c6ef759e0f03f648a2246668e1b8da2ed9b39bf69f036882eac39e4b5992600",
+      "html_sha256": "05aa86986d28e3b376fd2e38383899e99233ceade718ac48beb887b6efb4a37c",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "211afc0a143a5e2654ad1aefa566e2476e9f1d11bc9a8470542ea6ba03fcc2c6",
+      "group_id": "6574011a680d2f80093bac02c1f10cd689e5140f5556de74a8c62671f76a115a",
+      "html_sha256": "8c25834ce2b57d425c1639f55df334453392b34e2fe5edfe560e868f2f44a699",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "224a453f804585a065bbe1874b1d2c3ab51b3f7cc705bfcbaf4db352912f61fe",
+      "group_id": "8aeca67ab2c509a9b9c9d113f7c00fe2a6107702b8b521400ca42793ac7611a0",
+      "html_sha256": "b151f96e5f8af2293eaf42c19cce3f828526028bd99ded4296fbdb2d17ca4c7d",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "228028d9ab5f018d3a349242409cfbb6c4e7e37606488eab5d1e1583d69a6028",
+      "group_id": "1308f41284e4ca9383447b051066df66fcd8dd527ebff912d264fc43fbede094",
+      "html_sha256": "aae24124364c9c643f6842aa6057bb1c33f3b8005f29f9e4c95adb2f9539b10e",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "22d3d80a4ecd0c1d4cc968c7f2a95648162b8431979813985e15b81ee84a37b0",
+      "group_id": "dc143bd3edfe6162b17bd6bfdee985e07c620730c4bf1145c0ce9f96d661e0cc",
+      "html_sha256": "93bd70ac7b35164e13a7d395fa382c7e8bc95f527b3acc9a2c1b8f55e36623b8",
+      "label": 1,
+      "date": "2025-09-23"
+    },
+    {
+      "archive_id": "24376b32d0ef1e7570074d99ce56d7affe42fa668bb4dc2fc2ab63bc751d216f",
+      "group_id": "fb2d53c3bfe0d1ef4778a6699022591637ef71472f3818265b7d9cf21172d498",
+      "html_sha256": "d06ed1882b376d116ff33d9fb45c6a4ce9a6d56a89359cf3ce83adbfcdb9bfa0",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "24fa0fbf9011c043fefb8d67df5373b305237fed224195fd2c4c18856d1e78bb",
+      "group_id": "2ab7ba6c2b275a3190b875231188dfd446b45e61fcdc1efb273ba34df43942fd",
+      "html_sha256": "6a11a2ae3726581a643135b997872a23f5f094b5e8ffacec4c97181db89553da",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "2697df0b202dd47c62a5b4515bdce5513b5abca3ed599726e931dfc32568e9aa",
+      "group_id": "01edf24aab76fbc820ea9394c88bedc31e290f17d09d6aa77c9af4eb0effeea1",
+      "html_sha256": "f0bc2de98d869a39d7357041a330141f7809adf102b09725edc7f6caf01c24bb",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "27ad3eebda52fbb3ce1a81c9e0cf39a9d4b3359e118ab694f216910e14d7fe38",
+      "group_id": "296284345ec02df12b092b2790bcce532a987e4b7ef04a982e43ab2860448b46",
+      "html_sha256": "1359a8d470b391f1c0f075ba4ef4a26b041d7e2ebd4781c9ee625d2bc59fb50b",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "2a3e815122e27af9fbdb82af551ea24c92691aab1896b1187b0418eb41b7cb2b",
+      "group_id": "faab5012b59fc0af712c74e865fad9bbd1eb7b9f0840697d65b43c44ec6d5420",
+      "html_sha256": "87c2937f9ef8662dd881a8ebf79dd9d293543f8ca50944c3f3980a2672b1a276",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "2b7237c7272266f303f830f5879a69545fe54aaf299d74bc7ba71edc6fdd6b69",
+      "group_id": "5b230896ffe74df5b3ec2c4bc274d6cb856e7936764ee7f5c1163e3115303bef",
+      "html_sha256": "7f2a0fb6ad6b7719afd4c973096dce67be1a060174fba70c97b419917f053831",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "2c4e695bbe298e198cc2ad654295922443fcaa11137d913a64cdf42039e41cec",
+      "group_id": "27c84d2520d1afb56a8b660519a30f97fb64e610e33d82a57761c30fcf6f9c73",
+      "html_sha256": "55fd5ca9c8db5b00e22dcd2614ab2e5c771e37031a27f0cb70d4acba89757120",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "2dd6e4fb42c636eeee8e36a181a6e0cf7f4a1ae68d90b46c1698cd50e35f0fca",
+      "group_id": "08a52e3ddaedb5a394a01e1550d94cb04bed942cf644e9b51780140abf2003a0",
+      "html_sha256": "4e8d3fb079c52e68d79e4c71237e296e7d6cf19707d84942b417408a6bcaad5b",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "2e68ff0b152c847099c8b57ab06c2bc49c64e8bd701a2b33ade59b71d389a8ca",
+      "group_id": "a3bc7c23e48bc3ed7a028c77b0752dbaf8951b83c674d938bf4e29f9a5ccda73",
+      "html_sha256": "e4d6a31d642f53c60610b6c9e12b96f751c3c275a1090f8b732b0592557f7519",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "2ee236891697c5c69151315b6de77ed1844e57dcb6fee9c3cb57de31772c4da0",
+      "group_id": "ab552c28d78aefbe892574e763a59396f13d1127921e5ef6807c0dcf7ac82f33",
+      "html_sha256": "46c0deba1c5779befa625486cdb3096338c47528934639510b2c64a3d4ea7671",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "2f668016ded82cd6d63f7327bdd0bf81b93e676a94a97c8e6c684455d8dc6fbd",
+      "group_id": "f65b327bc4862649d0b84e70895fe3bbea3981c41bae7271ca6806d36ce9cc61",
+      "html_sha256": "5b4d9a13d757221ff98a59f48437f865e989eba5c06b3620c84498ff6e9c1eba",
+      "label": 1,
+      "date": "2025-09-10"
+    },
+    {
+      "archive_id": "2fbbbd6ffb132cc1f9ed165a225381d57078e8f805486657919859165d6a2d74",
+      "group_id": "d537055fdfdaf4167277c58a93e64d32898838b6734bde9e7efdf27ef5ead8e4",
+      "html_sha256": "5958c7b8532fb97e84976059de2f86f6e65c34bc4f8c1648d6376eac79758ff4",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "2fe0a017776e80f7e24da8ffaceb6de59d52812426e1b285bcea44fb96443bf2",
+      "group_id": "bab4d9dc2efd482ebdae458e1eda431569d0c60dedb976240cf47859ed515ba1",
+      "html_sha256": "77ba0182e95b5e15b49a5791e61212028fdf7972bf5e8c7048fe047a7f59c4f6",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "304b5356159321f8a1f136c9f52a311d2dee9ec4eea7bc8ecf07dfbc0becd836",
+      "group_id": "9d651e88f0f69370f8e14d981bac83eed81c4ee8fb937256033e9100fa7b09d6",
+      "html_sha256": "8825805d570bb1c1b84affc77d733fbb667fedd24a0a0b1c737f7ed0183778fb",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "31518e507d9a82a16a4bed5fa6c19182508eba35157a0506c2b91291a5902870",
+      "group_id": "05b2ddbe1c1c8b9c180784b9e0fb03bfcc7ec2cf30fe0999e75f9776740a1e09",
+      "html_sha256": "86d1007081bf17cb911715de0865865d005116e771360a54d9f7f0a303dd4d9a",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "322cfca4e2063ac7f6d0b214ec40765b202b3ed3668f551778fd0f5acd810883",
+      "group_id": "0872bb20b87faf31c071895c3d778261aa9e36e17c59b1abf54be98a6cea952f",
+      "html_sha256": "8b8ac997b87640221f8b49b1d53c5928be8ec4a06fbd0b42be954877316873ed",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "322eeeea7c2f074b443bc03296958b766ca098ff9d77ece12234976c992626d2",
+      "group_id": "b6bcd160ada127338605d75664e290bc676e1c1341a4c8770f76f501418621ec",
+      "html_sha256": "0a4b1311394a154402fc55b20770089bccf2fe511dd27e1da95dd61d7195e5b9",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "32b96822be697c5fa0f42428610094fbe7662cf521081ccfc4007975690c9a2b",
+      "group_id": "c25530f62468c62c3475e2d1b365ed4e2535ae0b4f93e5ce96c6b2a998069af1",
+      "html_sha256": "90de82d3bb91d6f725845c2f4fa5b504ab408daa73b01bb2c62f91f8a0e0272e",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "32e6480885b7b6fdc90f62daf9a2d0111c017d24f2dfaa65563bdd3e071ea5ef",
+      "group_id": "e36ed92584ea99da4814161fcd9e91aefd5be7c946166c72e0621853712ee2c3",
+      "html_sha256": "e521fde560efd1eb94380f764802bfa14875f6e149db5ce0daaea9e2963d6a57",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "336947d923a7968b4b1c6515a0a9cbc6b637f5e9346794e01a06868bf6521b08",
+      "group_id": "6af40ba44273e1ae816f72cda1e3a3dbc5a9ff1a4fa4472e45f0b428abaae4ef",
+      "html_sha256": "9a582a2336a5e8492b58ebbeb855662af913a805c99771d72a2d4733856aa51c",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "34c8d870511fed5fc2febb9ba158753d97e39e5b830ccff096cd19364e42c19f",
+      "group_id": "84c062b48fdf8e99ccc5e7f85c68cf7abf387036e4043db00bee8d28b0be65e8",
+      "html_sha256": "3d22d73d2f0900fa8d046d467abffdf2b03733635385468389786dc090899cda",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "34e42421be2fbf23609312edd20215689de0b8e3f691cd1c48b9ee35fda3b67a",
+      "group_id": "65e1efef4414e781ceac8699177e44b70873ec6ef7a4ed5ab85ac06d670f1a79",
+      "html_sha256": "4deb34a70c68618596159dccb70bac55d34c5e84b5d8cd7a764edff5c11cfa64",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "34e8a142e82d031ef25546098f99650fe7ce47bd62231edea32ed5e1351aeee7",
+      "group_id": "b83a7f6b08e13acc793704ad823eaacd624d55606b920ad18710cb815928b4bd",
+      "html_sha256": "0f6373bf4cb024a0b58ad5cdbfbd48af50497b62765fbc1bdb8fd2157b578de8",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "35ac79287d3abd2c88c1ca5e0bf75d8bf6d75bfc63aadfbb16cbeb071c8b19c0",
+      "group_id": "b37f5649538940fc987c0140568c242b2f95a40ad0f3767282551fc2125b1146",
+      "html_sha256": "de5dbc4e66de689cb1e16a49d8b5bd6ab0651b96e513047c634edf7e9c33ffd9",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "35c619021466d6ef84fa09bbbef15896b958145f0349b6caf0c4a46c64098358",
+      "group_id": "4dd3b931fbd701aaaea8daa4e9a95ed710d46d7fd742ec2128e1bb53fb15d6ff",
+      "html_sha256": "6c64f745dd0457a07c6dc1aed6e992476af65bb6ab7120de1b46faf09c731169",
+      "label": 1,
+      "date": "2025-09-11"
+    },
+    {
+      "archive_id": "36ce89b887d91a0f15b902205d7ed0eed024298567f6128aaf4dc3950845fdfb",
+      "group_id": "b711af2231dd51a4b437e1ca0d6e75b387ebcc896421291719f0e92090494e49",
+      "html_sha256": "c385c429949048037365b799a66bf149b6643cad5ba7b5235c8831e0882eb119",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "36ebbaf3d36dd83522ad0aa3a9ef1d1268daafea8d12e1c0d48b3bbf4b091b62",
+      "group_id": "2bdecdb314e83fec00441fa7f23df3503276c9df94ebac80daef5980d2161c4c",
+      "html_sha256": "7cfddc63d38aba0da44eb47081541877ceed0d52948dd700f583d226c6f5a3f7",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "37bd03d4d81e10f0649ad808eddd40d0272aa1889aaf1887eced2d626ff1cecc",
+      "group_id": "4cf1478249a8c3d4dae31daedc29ab394afac67be007b1b8407a1fe388848fa5",
+      "html_sha256": "231ba552ae4e8a212ec7aa3e5870cb2307b2c14aca56aa576bfea8d4b96ab81d",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "39de03a7985ad97766ef062de0fd20d65c0854b7f839eeb99d45f97b8c23e076",
+      "group_id": "89a0c0ecc6e9830fcd1fdc58ee6bd27e68acd75785c1f63cdfa65efd7206ed01",
+      "html_sha256": "2ed03959fa55a05ea20039c7fb67cd6adee6011571a565a2dd9699eedbadbb31",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "3a00f12a0beaa2a6d7ed2786b528d6f34ac79fb22f0935cf26051a7d5723286c",
+      "group_id": "4f41d20f4c8e0d0c0daad3dcaf3ecd97ac5614ba1a468cff1858d0facbe22888",
+      "html_sha256": "f3f16dd5a13076790c3c17726dc2abc623c0f73942d143c3a107b30b82d8ade2",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "3ac789c98ea9b913d3128376210efa85428799550d53ffc89dac58e94f926db8",
+      "group_id": "58f0418f53b72e41eb3afb0633bad8502021362b0923ca9f2bb154a4d4003bbd",
+      "html_sha256": "06e364f2bc41c5dfa6ad5a224006993c0a6804492d6f7481dbe8573747fc174c",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "3b119b15693b467c277389ddf8a39890a036092d0defdcf215b27df2e9c4a6b6",
+      "group_id": "2f6bea707f178a4304690da3a46218f74b1f1f2cdf73664356179fa6dcefcf13",
+      "html_sha256": "b45fb9b3fc8782f90a5f80248a940da0106077aa812cd62a3805ef6cd722fa7e",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "3baec1af9c7d79ed9fa8244179d8d5b7935dc5686de9179280a2b1198a92fb00",
+      "group_id": "499bebc84dd6dcd54ee72710126249dbaa5573c384e3c0a287c0b6ce39c1e5fc",
+      "html_sha256": "b7571bcf9c094f68aa316f76881a138c9a9ead8c7bae98abc0cfd2345dce59de",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "3c0db37d76f24487abb19929c38a8951b2969f62276837e5dd0c5bf62e217b4f",
+      "group_id": "55c2ea931cbf1dcb09e942353e69e039334e131e0588903ee4382ce2b370e0e3",
+      "html_sha256": "29bf338b6bdc245f05b6d386d80a072e699330adba1d169dc7e6c680515fef41",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "3d5096decba00a313adeaa239ec1c10e9b4ef36c1d48e7a8a959840100bdd76c",
+      "group_id": "a866fbcf0dc3f74645c7a86a4246777420f9d5b9da2c0cdb112502e1b2fed98a",
+      "html_sha256": "fb3d0da5c6fcc6a061aa5fe4d2ad5e2354ce642981edce64c6b897718dc7405a",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "3e49e49e7e3fb5193ed2d5c76241ee0acec9bf5fa971c7b90aab512b3b4962ff",
+      "group_id": "26a05f28eee41764764202777154403c5e26559a3778665446608e11d9e7f256",
+      "html_sha256": "62a2cbc1370d065e2f34abe508d6f9208a1e54ce9d09ced7be55232f50b05df0",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "3e54c5dae57ff22fdbc86acff18064a548c00da3ccabefff13b3a1d82273c5aa",
+      "group_id": "5797421651c1f7079afda88a289427dbecad4bd96c6008c0a03dbba0abaf54d4",
+      "html_sha256": "1860733fbcd993c6c931eff1d976bca1202c643bf513f03591c56f572bb4e65d",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "3f635cef8bf533822d41ab1ee71e53c3c2815fea72445ee0e7f19b9b0b92048d",
+      "group_id": "9fbc0e7d1681f0282a1cc054070860134549335675f82b2143300817fe1c25cb",
+      "html_sha256": "32c966a15be131ca5a67db73f7d2b3f6cf58cfde06efcadbf75e0517ba6d1506",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "40b9b0532613f3500531431a5e13f99c8d53418de2d16f6223c71a8d5535c16f",
+      "group_id": "16a1248f78687b69f8a41f7bbf950cf17d5d2906d1bb6648fe8427c1d11c356a",
+      "html_sha256": "14861eca332b8317efed4be0d711923108a2ccad9d52aef2a978e3f10c9b119b",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "413a79b8b1abd74d3ba6a4db15f76f4fab8f60f8e7f0dec178309231fbcad220",
+      "group_id": "7c1b5d103c4764c51f447719a2693649c3f8d22dd8ff7ed2f3d17a2f60779dce",
+      "html_sha256": "e9d2c563b2c02f556c2af265ae1b1d289e25bda7cf777507580cd8cd36216f4f",
+      "label": 1,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "425f977178fcd9152dfe39f0011bb83fd4541d9c56d03b2ed3cbe98945a422b7",
+      "group_id": "641346faa3945870ca9b757ed97c63c88d85ba321d6c1f70b4a8b68bb7d4bca3",
+      "html_sha256": "2cf33d8963bb9bf714b6e7b2eac2eda88ca750621ede34343508a21c80c0c9e4",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "428e876df04972111fb674c06061806d8efaaac0b37401341553b98d8d203966",
+      "group_id": "469e06ad4e822881fe29feff8f9f421a651dbb3699852db4492d81d3366755c4",
+      "html_sha256": "3d1a2e84eacb9dcbf95ec5688498845f46b2fa75befebf4452e968228ddee6da",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "42948a2023defc738497cb5eb62a1f5bc0041fa2bb413ab0d275047670aaca08",
+      "group_id": "8eb07a0aaac412339b732d367e22f46464db9c46dc965c24ff948171dfddc451",
+      "html_sha256": "ba2dc64113a315128caca0ebcb1a8c12ecd613eb5572b9c832a8df9ad86ac986",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "42e51373f6220376f6d659c158f6b49c9c25907befbbe0eafd11c0cd3634aca4",
+      "group_id": "2540ee74e11c9c3becef4af7edef3414f6927de8959e877fd68d42de9b8617c9",
+      "html_sha256": "dedef6603212f4106fe6198316dad2eef2e83a6dd73761b4d8ba286b05267ab9",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "435718681d9a7840c7425aae8fc41b29dd5881915e83c27005ffe2dde723060e",
+      "group_id": "2aecbcd2d8428a548cc0a674dbb7f94ce28b9bc9903bb959b5573c2b6a3e5621",
+      "html_sha256": "9b8eb518b38d2baca9e961d3928fcffb2a99ae06a691a59f9aa06d2ad9cd5b53",
+      "label": 1,
+      "date": "2025-10-11"
+    },
+    {
+      "archive_id": "44a18ef91af388f219e5b535489d4cbbb61dfc2b86ae9c8a3ee701c3ffcafaa2",
+      "group_id": "227dc99f413246f86e0497484efec16ed0ef047c938b07de5128dee5a94e24a0",
+      "html_sha256": "4a512e333c811f0203b5b66e2977a6ab0f9b9d2a96286818e49a07b3925730d3",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "4557daabce8ff18a849e0303140e648c99cf18c7a652eb39a2647707b6fdbaa2",
+      "group_id": "2a8846b2d8bc98238e9fe2e5c04daec43d4f9856fdf4523045e64c20d7a74bbf",
+      "html_sha256": "80a889cfb7c813c0421c271ad017df442f33daa5e73b5e74c35dbd356a527fc0",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "45a244f58a8a62c73d16634a88e5f2cef56df53135a9a23108ca2598bca547d7",
+      "group_id": "6201d28d582d12b3c926573eb4dd201d30731501003dd5e7b16cd06043b43596",
+      "html_sha256": "7c67c890e1d3464df482adeb299fe181192e1bd6661b91aa003a7e6181f91331",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "48d57931cd0d371c1b5969d35fcf229711012cf154ab4e4f6aeb87592db37686",
+      "group_id": "bfc4d7dcc52c718e14fcad006e80aa8a5c49d7ace8beaf97293306b1caa9850f",
+      "html_sha256": "8ef952d559f0ffdf15340a3e955b7838c4b2e5e8352b71f4bce50e798f7e32d3",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "49211b8fae901574c1e7e0a7fff307c86779ac8c7ab34a08c280dc4de8141cfe",
+      "group_id": "fb29871d80a5e66cacf36a0186dcf20588d9f16a99e7fa8a0ee92ab0860ed8de",
+      "html_sha256": "6d1b9cf6e476de34db112870d1605a8c2900ae801ce40e073c9ca6c655ffc2de",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "4b4dae05e601b4012d0643a22b039f85525ba271f9a749d0791f73f17bbfc059",
+      "group_id": "17f61df01755eef3c09e74ab9e46b26afd853ec762a9aca2051f035f3d2fa1c0",
+      "html_sha256": "24439f1a68cabfec3066395e501c28768a9f7791a8185db87c6d41f529886224",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "4df8f7d2a68ea1c73480acf7cc779281a7245fdcc455ff5a9865f832cfaa80e1",
+      "group_id": "49bb7008f47ecda27a5584a56f18c4566457cf34f9bd18f591c42729300023cc",
+      "html_sha256": "8f191486f7e18cac4f3d646f09f344476d8536f5534c2cf70a56b02a0f5b177d",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "4f021757a686687634a9c1a8ca8c99760a01b4e88d9d2207ef1e077525c13fec",
+      "group_id": "4ea1efeaf947ba79b75b4e70c84bf29e3f2715c1ad59761e229ac193a3daf1ba",
+      "html_sha256": "bedde564ad5ba32367e3b576275b07f1c2af4b8f71e58e2dbeac64ad45e310b5",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "4f2c25d3671227a079bc6719f74b7ab1e78d383f4b341f3b2825e495302317db",
+      "group_id": "759e394a352948209d47ff92cbf0b692fb07757e99b4e8d0684e8d84f98ec20d",
+      "html_sha256": "8d123371ac49b510b47aee3d586a97a7b007e6f9e5ab2671487198848191c5e1",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "4f460c961a7304f6d089e5d6c14ae95cbe74b2cca21f2a0a125b4a2cb2731e85",
+      "group_id": "addeaa5f2f516a8f1fe46ef8baf57ca1dcd61bde5978c9d4c9d84d8a8c43debe",
+      "html_sha256": "03790ef1fb5e86abec52db4394b4853b7eed0a23d060ee1dde319c842c822221",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "50338a4ec23123fdd250ca791902bc8110c96a148d81ec0a8c105c6bb2486e82",
+      "group_id": "3424bdab1839666df171e796bc9b0560ee5a6ca3a55fc6a09d1ab339deff385e",
+      "html_sha256": "d147f6d7949459b2973effa4dffba28a004ab60bde03ab97db6a84e899a94422",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "505652197c97f15f4c7a8233c70fdcabaee1ed8985588144fe2566da41c26240",
+      "group_id": "a03579d1e8e85bb4f8e45d4a92e9619496ef505da371c04ac370c76b931ba715",
+      "html_sha256": "13bf3e0ff298b02fe16c7e010be90701eb93b591e109de7002e4cd53f4b8b326",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "513f40799cf0e19ddc1259ab5b341053e1124d1922a4f99d335b2339645c8564",
+      "group_id": "de25dc16527cda9c57fc49356e58bb893a0d8d1cec97fdb88b0de8bb5d3c10fa",
+      "html_sha256": "c3909539234dfba39350c509fb197674957c0a1bc42789f932636f2f9431bc3f",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "516864137b56ed5a46cc63f905f01baf315cd516e9782433b98db30f3bbe23fa",
+      "group_id": "321d6c9a69b2fcb1426eda79b0a6133c5fcb21afe32ba664abfefd2183876ab2",
+      "html_sha256": "6bd72e5b7e936b850a20c78030f10cf570e079e9e3b8427e342de2abbdfae625",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "52e32af61e63a167b4e4fee4fe20b444c0f19ce8f283106651ee04b0f080a6b9",
+      "group_id": "5b6cc4097d2b0636b9b788a024bc8902ddfa1a75e421acf56816ed235be01796",
+      "html_sha256": "12dc36b4f0f9416dbac370db923287e4d61d8f823b703ca17e0f5135673815b7",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "53fd4f64b6b10f51965de85c9e5ce75b0c45d19f998b9433eda76fdf72f387cc",
+      "group_id": "5e347d9d02e690406766a84be5a144a7b6635bdc709cb892c026417c12bacc8c",
+      "html_sha256": "920177e8de8326d3dc851e4f4a26434bc56ba151c6af97dd3487ed644ced8e92",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "54eef22a4ea330b6670e6139fe43491ef3659ca61f8caccc9d9f33a4bd43a42e",
+      "group_id": "3424e2c69c7e2a77f1f91eac98484f8bd4452fd6efcbfc98f89a20280b9892ae",
+      "html_sha256": "cfdf798515d5d6377f728b24802001de0642e8638bcd62a675968c292f860a9f",
+      "label": 1,
+      "date": "2025-09-11"
+    },
+    {
+      "archive_id": "55c0e7ff87ead276099dddd7407e2efd12939bfa0e2341c85511643283541dd7",
+      "group_id": "c537d3be9d6991f4da0323820844570b567349ef56fe4e8d89f0bb66a0e11aff",
+      "html_sha256": "05ffe92ba2aec6ccd5ccad82d882e19ccdd4472c3c694d49d854a4468731f0f9",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "55cd9076a06434742f05512c518d0cc4ad4aa2eab0d2d7c3e3e143faf6d16dce",
+      "group_id": "9ca7e641573f0da72e7d422651af52b0ed6ae746f344e602a49bf0b1b8bcfbae",
+      "html_sha256": "601128adeafae1c87fda941718ddfa73b107cf4295078d635cc7539810721952",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "56057a1c5be26e9e0aeada93e4cac7f165ab1e8b8c3bbf88b796bd13a5c1f445",
+      "group_id": "2a38ace89b6e282d7600ff2d13fbc89a364a7d87ae6738662641902f566d572d",
+      "html_sha256": "b7f361588ad27de0e01a256b554a7db529a92b52879df861984189839eb51fef",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "57291c2bfec38cca6183cbd914accc0fdd6d6842ead41532c81307acf125487f",
+      "group_id": "cedea99be8b92524ee2143471589cabde04f358d672a2b31da775889f035d23a",
+      "html_sha256": "8e2f38d47e1b683003eff34c27a4d0a1a034a00402221d3d6ecd46570de223d9",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "592094efcd2ae2b3954cfe2eb0f7e124d72a20de8b0692baeaeec8bdaaf96491",
+      "group_id": "c07fa66f600511202d0e439c20ebacbe715c9a96ca1adc3d1f0d642207d12335",
+      "html_sha256": "890f5e0c154a534b0cfdb7cbeecbbe76eaead8b487f413c7fd4e94eca70fd91d",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "5a2e275e5f6f73c702cc087ff12ad39d96e32fd7bfeaad8a7b59ccf3fb6f3b2a",
+      "group_id": "0c2ecb23a1f3afd2719ee9dc83b90516639ea7bd975723b5130c798c1be354d4",
+      "html_sha256": "59f76e55c18f37a6c14af4bd2c1735108c788390875dc2ef808d94c1423049d7",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "5b8378a14a5d7fa4aca0a09894eed9ec01a52cf6da2292b0f373d29c45d2ef2a",
+      "group_id": "b890e150bdd956c389a67d22139f121cc80e5ea992911918f9e9be4a5d590ae8",
+      "html_sha256": "ca75196e307a2ebc4d368ffc1154c7f34e2b712163fbd0543208a59adc556ee8",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "5ed91df791c8c20229c77b0719ae00d4207b9594082ed8b2f64c7581c046d577",
+      "group_id": "2c9946008bc0841aafab2c84f6f8951eaeb478991253ddf1ed062040c898e3a3",
+      "html_sha256": "c582be6140017f443726a665decac517badf89b83e79fe80fa0227839e644177",
+      "label": 1,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "5f1901b4f812e057fe5fd23b46eda6039893da06e171bc426144c84263e4b865",
+      "group_id": "2af2172645cfb867bcb6fbceffed2ed1c49be9478e804afb6a684b335e9964e7",
+      "html_sha256": "fd943ed0c09035abbae8331c98e8a09ba739ee769b67d2a76fdc7fd8af42cf82",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "5f28bea58918646a78fad42ebd1edb0167e52a57b6bc1d9c1c08c3ad15d5c873",
+      "group_id": "8ea7ae02288e7e7c5684ae3e289d3bcf4565805bdd5d90775520ffc7b486db14",
+      "html_sha256": "ffc183d4387d39c2504e2e4513655a7206fbe2d4829aaa59b2cf41170d2fecd3",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "5fb4cf45a3d8c61f57a6f2cc5e462d6d67dffef5bcb1e8cf23f959bc9b07f9f0",
+      "group_id": "89c254d0d3d43bfbca4729efb5bec3b66054e3e7ecaacf90c793c335d0120938",
+      "html_sha256": "bb119c2cb9df8b6fed1c3d061b23b63c1eb0f98867439a5744dde360a5afea45",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "6063b79ff9045af14d331bb836ac6fb18e022d8612f47b618bb5a9d3ff92fe98",
+      "group_id": "46b2c5889b9a8589d08590eef707d1aad6de9ef0ac0b4c978b742486c6641eba",
+      "html_sha256": "18d070a8f884582f29c6d7cc8dd5cf9b48bf7212a5a55e2fa6f410ef4c0e2f19",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "61d6b72e11a8a285e90a20bd5dea1fb7942aaa85a3a2c1c985fa2a9ab717c9d6",
+      "group_id": "81422c44d62618e749d67d672e27920e6f7bd6a466e524dbfeddc9709148457b",
+      "html_sha256": "f3673d2b585242f7889de9edc4bea53087938a6380b60421a058af116ddc691d",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "62289e69915eb948acf531f280bc61e354a755de71ecafe13c579efc70a77846",
+      "group_id": "e44cda2cdfb8a7b09018cc54b9f8d33a20b709acb17c4a969fc40dba2a114ffc",
+      "html_sha256": "0959fe1df500d89cc6d8a3b886692fabb74a50b0ca6014edcee6ae0b101f60a6",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "63337e7e5e6fb0cfe744e2cc224ba70243f07763bf75baba0b680868bf129f42",
+      "group_id": "334b0fcf676b645eb9d21f37334abe53cb7b8a725bd3150118ea3e28ec7186e3",
+      "html_sha256": "2f5f9da8c4a260e3387927898939ef0a23c7db6eb30a83efc9936f7d4f65335a",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "637f5748a3dac78ae2547c31adbd330b538f68d2121aa4f42add4c9945348b2a",
+      "group_id": "df49f30b9f7b3bc6adafb58251c9aca56f481a6579e9a0c435a6c0f14e403a35",
+      "html_sha256": "ba89433592aa6680e2c9fa3cb1e11017253cbcfaac7aceb4d0ef5fd182d7320d",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "63da1238af86245c4292ee6fa836d5577043582b6361d103cd90f27074d46234",
+      "group_id": "f754bddaead8877bd41f4eb12231ffc2ae840bb6b1b7e24396e651e181935fb9",
+      "html_sha256": "3630217367aaf14522fe2dcac6a9c68c4f0bbb8c7c5006ccbdc6c0507c7f6734",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "63e17276c3ee38e5f4946f545ecd6159e8b0a4e99c8c70977a36de7126aa21a4",
+      "group_id": "b2e05051eb722bd99e4fdca19f80a2d28ad3d6f57154cca0d79f0009dfc0dd20",
+      "html_sha256": "192473458334025442c7f54604d40cc16a7a1544e0800a4db0f20ba185aae0c4",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "649b77b22778f78f6a592fa8528cd51dd542918f620e506677691d752475a476",
+      "group_id": "98fc0244a4273499b1f91feabe4dc12191725e6872118e7cbeae7728c70d21b3",
+      "html_sha256": "a7b37c787e06cd935ec24d5c414790e4f7cede04a382a6d9d551ffdf85627bd8",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "64f4b39b3ce26783dc14eb65f23252748016c6b2dcf41383b59ba0f8df63c5c4",
+      "group_id": "d9df0b2b8e2831ff0b7006f36049785d6a64b7dcd7bd00d4d94a8e3ba36a3e06",
+      "html_sha256": "f68c0555332117ba9dae28d7e3f47b162c6e47cefbd741fc78c599df1f0c5099",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "652c72d199321747ca8fcb9e37cbdcbd5bef16972928622c50fc58c3651a91dc",
+      "group_id": "1aca233577f77ac543000e00ae348a789b4b0d4a3b97beb9ba8a405c3a611243",
+      "html_sha256": "eb290947cd98b3d94c61763cdca21c9c0735d9053380c189bf04522d6d29f713",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "67192f49268966e2d71ee826f637bdb3f4d2c0f0168f426790e3e000b776211d",
+      "group_id": "b9338ea0d3ccfd6cac7ba7f9dd6f810062eee4230c1cea18e17a63d42b05f394",
+      "html_sha256": "7b9e554e40596cd660616d9609d75ac9e76b782ce3f7be7e17012eb31a4cec63",
+      "label": 1,
+      "date": "2025-09-21"
+    },
+    {
+      "archive_id": "6818fb011265b1a8b39b2f3254f67d54a10271f4dea55244b367efa7d2181350",
+      "group_id": "e15263f66b5b8356911de874f7952deb8350a8a8c123d3452183b4e33ac6ef7e",
+      "html_sha256": "a4bc33886d84624f8d48058599de1de54ad3ed61fdd1d0aceb1da5142316e799",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "696a366660259255101f357017c4f31e810e1a452c6b8771e44a37fc91ae9fca",
+      "group_id": "5533993e7a27aab86d6b7a64ab2a9829f21f7286f4d689b3836a14152a5bca39",
+      "html_sha256": "644210e17409e6ab1f2ff316dad09e4aba020ca4d89b5931c45e37a7be25f04a",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "696c4b9ef3f96ecd9f500460d4baf08e1b5714c99d0a04b7217058169ee4267b",
+      "group_id": "0e9cffaf95ec835315adfed93f2a7811ab74eb1c354c7d600f685f7b58114378",
+      "html_sha256": "7ac6c037d6e6c540d32127d327c85c96e7bfaf424809afeba3a34eb4ce64d7f6",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "69ad1c7f726cb00a9e03671619bfbe466e3c3bb9fd15978afffd5a322cc385e1",
+      "group_id": "9adee710082283f5c655d943a8ed7400e7584adce47c91d932edbda7b428c131",
+      "html_sha256": "afee3a7668464ed605d5879434e9845d4c32297e3beaf779002f15d3849d82af",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "69d72df73d38bbcb120d22e6251deead220a64ff3b54c218a35c4ff53c28770b",
+      "group_id": "025759363106e80eb873e73a7c6f5eabc520a11142d465a7045c3d9bb4616802",
+      "html_sha256": "b986e5f12450839e0630eca5ac5517ca254f66702ef6f6f82d63560968785ce6",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "6a4a84188e30a00184a1a4c09546a2ada1347b009daf1cc7a0c39f42159722ef",
+      "group_id": "df33e6658c3e7aad6f0add4e7fd039e351339949bea3560e1ec2d28b20cffec0",
+      "html_sha256": "8d138f6bb0213d9a122b9b5ad2fa02d4e1426923e2dbf32034fe6646a382c496",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "6abc24be9b4c76fe0356e9ea683dec66ee7afe098bd2c769c83c8a5144b6e6a8",
+      "group_id": "478e903734d0777572cdd2294c3511cba7da61549948c0fe5989a4acbbf1b3c2",
+      "html_sha256": "945f2588fe43008af4412c521b6288910b3b0644d1dcc56142f9bb5cd6a7bf21",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "6b761dcc8148c3816cad031abcd4ce1bf8a75f5ef84d3fd91e54a0c7a93172a0",
+      "group_id": "13707db126a0ab2c4f962d3f089e1b70751c581886cf383d35e0fcca4d7b76e7",
+      "html_sha256": "bfe6496e0e28e3a3891f9b4a38aee77a81896fe58f271ecc2ed59326ac72491f",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "6cb5babcc5a7d3eefc0a456d8baaa646ccf9af77cb6cb2f186272c35184fd34f",
+      "group_id": "23116db99896088017da4d168fb6cf072adcde29d764cbd41fa6ba2f7e22ddc9",
+      "html_sha256": "c0a8de16128f7f92827f90caf4b57c5e6e0c96f4d1cfa1130935acc8e2c1ba13",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "6e346dd128d91bbf75a71a56e278a7195b4e6c7afaeb2f69f39dfe5c42e552a7",
+      "group_id": "cd5565471d318d1a3c175024fc730fc608b3b599a5dbf83e1cf5b222b425bbd6",
+      "html_sha256": "f32cf8c4a1f0a02db5559bb27c2d785bc23b1b96f32846fb3ba052a2212f511b",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "6ec7691e5077b21d330f54a9ee5daa4c65456977945bfe3b62b5a1e93bcade2d",
+      "group_id": "6282eca63d0dbb98e975bb6060b60c70278db08b84b7ac27591fe21d69a446eb",
+      "html_sha256": "fc42fac95e4897ae392bb285f81e5cb47a404879f6cfc0bba83756fe04491473",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "6f4601271820304ccffb84f7271193cc5b456a5a36518614624f69a602637ece",
+      "group_id": "845a20bc3bc576bde78c1ca99ef31c723070352a9258ea3a1f55bdf4e98515fe",
+      "html_sha256": "87b7f4e9eea1d58a6a2d375986abd83c6a8be212d7160e77935f8b4f842a2215",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "70ced709ad636c1a94b269c440058872b1f32921f43465eed6c0b779193363cc",
+      "group_id": "5647937034e6e7e398cc9df415187205937589aca82c5044bf5054a3d8ae35d5",
+      "html_sha256": "5f71ef71575948407e1dd26aed09bd568e193e571726969516ecc06356182df3",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "723b3fcc306f84969d6bbef451593f00bc58f73849f2cd5a2a1d8e0f43429eee",
+      "group_id": "db37324efec2cda89d2327beafdac4e9b741f772a7fa90b5a265b41547ee23da",
+      "html_sha256": "44c8efad569eed165df42074f52392bcfabbc2ee56ff16b4c7c2ee29f6db40ef",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "7273a5ff7b7ece452af65ccafcba2e355bf4405212e136311d56b64ee0599e6f",
+      "group_id": "dbd507ae9e18896ff15da11fa31c4a5ed23070c54302a832f6e735a5d4b93d0f",
+      "html_sha256": "076db7aa5801e4fa59ce30e0e8f190049d6bb86c9cf774c8545d60ed24bd9fba",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "72d7563ed8e493cfbfb4b052ff6c5b1ae7bad48663f1daf7d425c4fe78ed8004",
+      "group_id": "c62c7335addf51a8b0f41bcc2c9bda280f935a5fe7fb3f5847749430d1c816c4",
+      "html_sha256": "fc95f9d38dccb2f4600d41f40942bcde7f840b8a7196d59cd8049a627cce260f",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "72e7fb1f59baf2f49953abf5b7a37b53c29bb01b71f9b708fe64198eb5045deb",
+      "group_id": "aec4e71dd7376d8539b2cc9c4fc75aa277afd62be690868e432fba51b05d655b",
+      "html_sha256": "1c9468645da3381aea1ffb00458296e67278a2cccdcb20143329f077eb4121ab",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "743ef89708875cdf7d9775b786d62d77ce447fe1481eebaf97ca529d36cd66fd",
+      "group_id": "7d96f991bc63b8db447338e0e629b0242964996e37f0bce161c73f46e9e28cb3",
+      "html_sha256": "4a33eed3fa9dc06a7711f6ab6115cf4f9e19378a176d4b45cbbfda4c8d6c3594",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "74a1b6cfb17e432276f5b1e8696533675677b008166596dd9b4898ad6e728081",
+      "group_id": "78ee05eaf774506edfb8c69744032aac728efe8a07406543ff51f3cf20f8cca0",
+      "html_sha256": "8e161f6e7d8f922b91107fd33b1bfb15683bd2163d41e0e6e914992187c6ae8e",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "74fed73486f60c61fd1bf4c02e9aed424e65685d8f0484c72d7432c4aaab295a",
+      "group_id": "bb589dc9bda8c612a92293e5b12799fe9f1edc88b21757110de5a52698a3d52a",
+      "html_sha256": "a843ebf452b5b0c8ef41d73636be426bf6cb3217efd3e0b9a082ec1051a4f660",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "753b679a8ff5e6f6d489b99b6c6731594afbdc643c92edf9cf93d6156c2b27ac",
+      "group_id": "6e69c0a4ff8d52c9f0da78e073df3b7dc50895ecd387f86882e183909d9f7d42",
+      "html_sha256": "184a4f1d9d7c8bb1da7f71be710b5c237d118bbb5c25a44db7b64ba4cca425bc",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "7584dde345055421d08e106f3b9ac2082a89e3c1e20ddffcafefb01cbedc1a04",
+      "group_id": "07437698f4a40ebfc5b57f7a2e2b097545b5b52edd581b9dbc61c370bf943595",
+      "html_sha256": "1fbe3260a8d11e1f8604cd7ca526c4cf4688d9b9f5197a31c54f44b9d5cc6daf",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "76d58e68a54bf227b6198b25b1057ef805a27a9718c9eb8941a46633a1304a2f",
+      "group_id": "3b9e3f94daafc62f6991b78b1cee219da7d91273797f687382cb8c0166d658ef",
+      "html_sha256": "26230fea258d9f5c74b3c8f6c320710422c9a9898dc09091177216c34b4d43c7",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "788086eb634b2b2d778306ee8de4559846e7ce46828034097178aceb6fffd4e6",
+      "group_id": "25ba8967739edda5a2f6d212d0de9b21a5923699519969c4131ef6067eb0b03d",
+      "html_sha256": "ce30ec9a03349ce3fc21129e5f402e148cc04d09be9b794d23ca77a840aac870",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "7bc64a4b7ff61fd8c0995624030a8cdc4932ee5ef87be1216f3a2b33c3f7f04d",
+      "group_id": "e53f596d761f2e7ca2ffe5025aa6715c6d2192afe70b58f99ba552ac76d56150",
+      "html_sha256": "bb6868994a07d016593c4c4b0db1b68b67698eff9d30ccce61917313382b18aa",
+      "label": 1,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "7cb5e4c01384ab1443059434235c946bcbc88e426a109850f4ddabb7c3f93fa5",
+      "group_id": "df9ba8c57b8c27950e198c6adda0f1874ba23a038e45b8a0c0a7c66e63e1e992",
+      "html_sha256": "06306dbbf78419cb40ccc8686a978d904a01e5af6857774632a99b900dfa4877",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "7d323ff189d2688b85b80a3fa4b20453d62e93dab19393bc47f59b6b123a4f65",
+      "group_id": "47137df786acaee2b37f3592004f96b3350186bab629b22a3a50e78b524f989f",
+      "html_sha256": "f8cdde975f1ecef362159c39f3532324c67edc6c9a7fd572adcdea0510d8ac98",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "7d32c209a255fdbf46c3bab511a346ae6f79263242d7d620ce67482a916d353a",
+      "group_id": "a51975577b01eaaa8c35d6ba09f8a741a4b6e2925a7bbf96922332ac633599c5",
+      "html_sha256": "4d26a87902c16c23c5ce1c90da975571989c0d1d0e2ecede74639cf5fa7b1249",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "7d6353b037178250b3b69ab397a672056bf51b70759391584c356605ca279d9b",
+      "group_id": "64f75c38615c491167f769206c127c8790d28ad6ac3e103c5bfe7a8230d93765",
+      "html_sha256": "6625534a7ab075e4df4974c1384ea24dcb3ac0dc19861626df39bbb24aaeafbe",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "7dc0da413910c346fc9b1dbee74e819fac168b4fb00765b2c45108736e41a766",
+      "group_id": "ec4dc64fdfa08fa247c36b84ef537fd2be3737c5847452e00dea9f848d184991",
+      "html_sha256": "7651ccc724a781fe9a85ab4bf6276e5d34a75287d4e35f27a57053399e7c3805",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "7e8256bc4221319a990d684996646b06ed10406f801b8d21255e91c310e62fd5",
+      "group_id": "7ee3710d8dbfeba78608800377e61ee11c56d7d36d9ee4baf353452f8d6150c8",
+      "html_sha256": "5be2beb24323024950aade0d3f54967bacfd9b0b4ac6d36f339c717a54787521",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "7f235e31a04c25df9fea34156342581db7f1b32391f90d119557851089e551e9",
+      "group_id": "ce8d2f71bc0f9b2384a40f5bcf643ac72372df22cbcaca557584462d413831e3",
+      "html_sha256": "d38116f832193687967eda33fd439fae47d0170018970de969a22d27d06bd8ae",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "7f3c1a2f4414844b17209aa947701af732c24be3eed7ed3ef052c8f014c72b56",
+      "group_id": "db00b1375db6f018f518700088dbb7b7cb5eb2c4e76d1185ddf1f9931db7bf6b",
+      "html_sha256": "3da80522bb9b8544abccfdec1b2a1e9f6721dcb3523c2402df28d49691bdba0f",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "7fa39e41319b2204ffd49bcc72bb2145fc52427eba49b7aad3a8647ff9bd810e",
+      "group_id": "296a8a333a54489c03055b5800df152ebfdb46def1b34e58bad10c5f523dd611",
+      "html_sha256": "a30e6984b7ddcec1d012a6b745dfba3323793435e836f662a6291130a121e672",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "8126a19a38dfc6d5c18c28ca6cf4aef0e4dc011afd4d092b51f88d845b4aeeb8",
+      "group_id": "50c8ae29f989ee6d3891f7d48f2183f9ee12ad589e5702210c1a59798c651d75",
+      "html_sha256": "8dd73e4db8341941fb92f3a32c7df2f6e42cd8f9b8cadd1782b9e34a2829422d",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "817d4df674820727732c1c34796918779fee5dcf3b37b8d698646f88aea66fe3",
+      "group_id": "63e1e0a66683404f33f1a91abcd19e81d99736142b7c7b26d48b2a7d279ee674",
+      "html_sha256": "7441077824c33a69e245618176fe91bd7810318769bbb5bbf73bd4eead03773b",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "854298f9ef80250cfd2e3036f3fc55cee49d8c059949ea4067635508a4e90b83",
+      "group_id": "545baf5cb62a9f5ae10bd4e386d32b290afb0ec83277bfca24ff5639970faf73",
+      "html_sha256": "0cb10b78ff9b9dae99601632497f2c4e323d9cc05b3c8c1c8eb312042e67934e",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "8593ad488fbcb6cf52af7c5b7132b34768af3d0653a4c064673cd4037b66eaa4",
+      "group_id": "bbbe0802a694fe78eb84d5c939cdf2bcd57da2d65d914f3075f0b71df6324980",
+      "html_sha256": "04cb727fdd4d88334962077686e1d965e393622249888b82e8ffb1e6e0df5b35",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "8595cf60337285cf09fa7a5f16e01497df51038ed5d9434a87c16756f53fc094",
+      "group_id": "2cfbbb87f8311c8800fe9c92b3a7222567dabbe519d892dd7e31ccbd2d42f6e5",
+      "html_sha256": "1d08b90def4497d390bfb8b36f06119204674b121b5f2e830925e537080b3a19",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "87f51d31f0f324bacad6b038a4b1abea845af06f38d0fbd91180d54278c1d755",
+      "group_id": "b73f6724d36c6552c8d61052ee49489c1b02afc10d7aa3be047f37673221a4a7",
+      "html_sha256": "c7a85fdc4399ca0217aabb06553f03376c9749d1fbea40f1cfc25050d887ff52",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "8a7fbb3e459109a85b7dd814ff29db5751a302806d850d05c8c38eb839883dd6",
+      "group_id": "31b8205adefc0c2f16515a999d9aee20f2fb973d7424d1234d9f1de0a73ccbe7",
+      "html_sha256": "15c96beb8e0c5b077e31a0017519b890f14290aa1abfd36a47c79d5b5dfaf7a0",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "8c568bab58bd78a6826b1f6b5814ad98702a829385ac0e9f6fdc965457a0ba3d",
+      "group_id": "346168e1e49a5037bdad7a2a886017beec4f4bd7543c1702117b38779ae4b2b6",
+      "html_sha256": "bedaae5db629bbf1a6df73c4e050232629988cccacf756d80fa3cbe5a99e896f",
+      "label": 1,
+      "date": "2025-09-29"
+    },
+    {
+      "archive_id": "8d0d479d69ab278c200d7a41318821b57cb8eb4878e054d12f61ec52d556f701",
+      "group_id": "c65bf4d4d9d12029a688804a780267f7e115be2e856eff377ded9f3f07df8f2e",
+      "html_sha256": "111390c7da55557fe73bf3ff4f9f94b8d9d749e1ffea9eceaadf63c5a3085de4",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "8f7d0c5848e97bde4f41258e14b75dba06f1da1322f866460637a214eb149835",
+      "group_id": "71f7802062e800df96694f49c04a0514cf9221d1015704bcb70bc28f00021143",
+      "html_sha256": "9cb4e2989a357894bf740eb25cfe3283d1a6ef1fdb5464bedf642f18962a8783",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "906530d40b929878d98345c89204df5c12c0381bc921539cd2045f158994a7f6",
+      "group_id": "534667cb84feeccee58456f9c317a93d6600ba74169748cb2695a644706e3830",
+      "html_sha256": "e0ebe04d10240beb0e1e4c915a515c0984d3f5f29bd7e2fb95c58363c8dda32e",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "911d54d3e7562656ada23d82509e37b9f97c69b94e5a7a3f945a6de08b281add",
+      "group_id": "50a98b4eadeb3c631ca7f35fc528dd59e0668a3131aaa48a04f29eb18588c792",
+      "html_sha256": "75d4ae50a6a5a7f2b4cf3c9cf3aa3baccba4cf1d3884eb436b74b00710a95002",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "92e7ae0466645f66baf866192c7109e492ac39a69af1863e568574a43881f4a2",
+      "group_id": "0231819b67956d94a21eeb823c6a4fa32eca6000b7b0131f610a723bf7745794",
+      "html_sha256": "23d529c8c45c967fde60128fc44cacb747ee8ce1271804a0f7d3a5e54b91179d",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "962e49ff17268c117744dba794d38aff53b57f945d5fda2fdaff1cbf0bc7af0f",
+      "group_id": "81500c5f3bfe7889160965d0e98060cd15dce268b0eea235a55f474bc2286f53",
+      "html_sha256": "0a890d811a1b957211853565a933c9945c66b2fd69900cfbca3b76f1afc920d8",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "9924d5c9352fa7a6475bb894f982f4414b81c190566b00a522df5eb629e92436",
+      "group_id": "9f9d90999e0d64eb4ccd02d2039cc769b1a1de993d6b5e7bef081eb52be61996",
+      "html_sha256": "8d52690c3ea675dfbb47bd552757282b3f7922c13db5b95a5439d73af81b8a97",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "9a59a63b5ace23866e4eaa5c803d599630830c2ce072e290ae9ab1febd90c8e5",
+      "group_id": "fb84a3290b3f32de18e4e2d40d9121132ae99c37fc015f1b9ba3db69c611de19",
+      "html_sha256": "c15d8988a1b773f6be2d54a8d717b827b8b4fb996a2e9d7b4df4e6a8acce7abc",
+      "label": 1,
+      "date": "2025-09-30"
+    },
+    {
+      "archive_id": "9afe9fa8be778d7014bd131804c8aa1e2a6e821f478781bc2a474ea55e84be83",
+      "group_id": "29da0d9663993a4e27eef18b79725dd7177751be92d2c4ed2c743af9b0e0bcc3",
+      "html_sha256": "19ac37051dd81ad34ac964afdf12823ae2001289be002c33fcde3adb2237314c",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "9d11b8b146f2365fe261732b100b4002240def433b21dab423ae6a491cec8e61",
+      "group_id": "1b15ced855abab4799f13f7f96a4278cdc1ab359b5f6eba82af446a91652824c",
+      "html_sha256": "c484c344a54cfe369c1726d6c60b499bdf8774ab451f52a881f5292f372a07d2",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "9d2ad7b92c79032d87da13cbe8874a80057c1d7a3c154bee1510f4f8d7027e5d",
+      "group_id": "8e917d800f284fc9ec454e9fdb10dd501b11b3fb6eefd4a90cf40018d9f7c12d",
+      "html_sha256": "3a15734ee5122ea02d30b15d67ea25031a14b344d69266051388becc7cf7ae31",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "9dc02752e81364cc9f70c59f570dca99d884b471a19e2670a6ea3869763c9c02",
+      "group_id": "b43f81dcc64ac34596f42cfc2bfa28ee503c7a2028768b3f5dc8ddebaad535cd",
+      "html_sha256": "b2a086cf58e10d10d0cc69d3a148e235a9e6d3c751e87cd1fd1f1e8a497c2cd8",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "9dd74d2a27aaa88545ff44ea19910d9e529cc8623ce92ba221dcc5e69fb540f2",
+      "group_id": "14628f4153db116c7fb197c37394ff5077faa6241f96cb5097d6c17ca6e33733",
+      "html_sha256": "fe9715f5a3a57fc242179a126fa72fed020b492464cba018d69378cbca611c09",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "9df6ae62a9b418fd73369025fc5dbae971b25a9c187b816d57933bd170dcec23",
+      "group_id": "4d8d77400984a42911d102f78d71fd8a024b1ee01ca38fa3636eebf65d321a75",
+      "html_sha256": "7c28bda295a9b9f204be1f317cb750953308ec8df84538264a58bd726b7b10bd",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "a1e09a4b98c30f1cf5859ff0464831b30f820ee906952b3f4a5ed5e96e162944",
+      "group_id": "f818b768728c50f6d4579ac93f595d7093575d405f875a26dd02b798c9e4e046",
+      "html_sha256": "7128ef25037bfd37ddd4103aeb0596ba8fe96958658b78ea66051b1bea8d5235",
+      "label": 1,
+      "date": "2025-10-06"
+    },
+    {
+      "archive_id": "a2fd4990cdba78191fb866260d6650f473333443eeca41e973ddfdc521cbfa02",
+      "group_id": "a88379f525801d97cbd54aad430505ca3ebb414bfec427a21782efae90739001",
+      "html_sha256": "cd5f6bc8aaafb87b3e32b933f8f2d7f42c78a02df6b17b0ed675ce5ca25abebc",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "a51075843ce01cdb65cb0e08cf1c8ddc0d8136aa2116212518b79a9970f75820",
+      "group_id": "a14ac47ccc622af11c579625766a30090c88dcb3480f0428c599e88706dad1c8",
+      "html_sha256": "5b34e431db39c876c6dc2bfd0b4dd7d856a2308db1aa22d6d32a1480cc81076c",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "a7c2b7ff18b656aafb1eb51ce1317bc3580b0985f8a91fa23352dbf6ba45a950",
+      "group_id": "ea841cdc916ede51bc50b6d0b72b95febbf3a715e69b90098b0b52708539a473",
+      "html_sha256": "c1d133af6b61d3e4fb70da1ccccc1b035ba8c63416bd1427d176b5cf6f87bcb3",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "a7e981a7ed9d04d21d0137ccb7640281d76e1c9444873e4b9f5d31709c05b65d",
+      "group_id": "a271f338d070442596a76b06d4283be3fd463babd4ac997cc9b17486e24f7a47",
+      "html_sha256": "b51efd9f15a78caa064f1afeaefb0abb6462aa1a843d7c21e621344338a2aee6",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "a7ff07c4398e3c113beba24766bf97ca0d310dd79884b6e591f4ae51aaccc15b",
+      "group_id": "c225ad939e20b7af12e588251e0b166bd27e160472e33c569f76f145cedfe48a",
+      "html_sha256": "4c4da9d6b9b1196eb32f861f7e58a8639b072243a7228f9f57f8be4aa6180512",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "aa7b24ed2d7a82b3b2fda4ae67b295f9e489dda784665bcc97fd4811a96379e2",
+      "group_id": "5d74aa73c73ad1c4aa68a093a11408e1af15b5ba4f2594aefab72168fcb27318",
+      "html_sha256": "13b74b195a784ad3bea0832236963495ea3ba48a7aadf24b5d682e1a752914e5",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "ab03c30bacc49086a30653154b02daeba3cc51956171c58629e78b6478f2d984",
+      "group_id": "ae1ecb75593a55829ead2621e762f88060d8b728a520684e96d953c9b3e5a764",
+      "html_sha256": "e580ded06fbd04068f03647ed6854bb4acd22244d7e41dbab5cf608ce46628e5",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "ace750ac7368f240b290add18b084d144bdc2183965b0a2bbd20f7955af3d95d",
+      "group_id": "98700c29c53bcd0e033c6059c8cdba862e0fdf8d2dceffe7a696c58338a108f7",
+      "html_sha256": "2ecde63eda63832e85f12dc7feb6184c3f21dee06e649b8fc4059855fcac5683",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "ae23cf6804066e5d8f3c67d734a94e6ed21fe370dfa897ddec1d2d2bb0b7d1ad",
+      "group_id": "e70dd32596de63d395996ac33dd65352ccdb6bc921558166c0dc7d0db7f79627",
+      "html_sha256": "214265ac0c1fd5551bf25b4a855fb13d65e4809a26071e4e6a7b9e5c7b2bcdb4",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "b0d8a29ec302b8a96577ab2601a4cd7dc5cd4f47d768c6a09bb01bb8896a2a89",
+      "group_id": "e3dc116ca577f9d1a9b49399eb95533837caa48e678ae29d84edd4bacb29a920",
+      "html_sha256": "1ee39beefeb7d9b63da3e09b1a75a05d7af7ebd00b5070fbe79d772c2fb33d9b",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "b7745c4c5e606efa44c83e1cf9e4ceef9f122fd59e164b4ea7e20089a7f5b364",
+      "group_id": "3710a7f0e86a8ff24bd9fa50610980dfd2d3a47ffbbf5e3fa45e8c51abbd8545",
+      "html_sha256": "2f654bf743142a860118c7935a77017428b1f7b2a09388fa52909ac073c02632",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "b79a73535ea9bfb6b494494efbf7fcb8a9477c7078e34e7a78be6a120c76b9d7",
+      "group_id": "0319a005372c7c29a416b9d48502e78bb52f0916b8d06e64440dc0ecfdff474d",
+      "html_sha256": "526991d4ad59cae83a9bb9b61b53cc48024c9df0741d1fa464966f2d527892b9",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "b7e85fc7d872a279e37e379e9f106370fbb70a0f72359f390c66eef888580128",
+      "group_id": "ce1bc85c5447c2f050fb1429432d6a5e229e95b89afe37fbfdeffa1657997015",
+      "html_sha256": "14f584d9f3893c4974d2b1006b489c89fa4ba68cc359f7d3ec408800de8b842c",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "b893fca75ca8f573fda9681ffb1e85ef362bc95b432d5779a020b4f42c7fb613",
+      "group_id": "eeedc7d58b7fe92794e776d0619f5c203cc5abc78b385639000b9b70c84eda86",
+      "html_sha256": "478b9acdf62ae126b1a216045f8ed5cd1cd7c7c225ff5ebab780402ebde9dd57",
+      "label": 1,
+      "date": "2025-10-30"
+    },
+    {
+      "archive_id": "b9f79cecccb20a6ba66edb5f5674e1fe857c13421e62bf5a94cac9021030ccdf",
+      "group_id": "2a17926f9bc4dbaa610d932cc4228346ae6b89fd0ebb8cefca81ecfff28e5a27",
+      "html_sha256": "be8a41ab1bc8d677bfde40046c9e8f5ef7c1f36a95974b5a54221ffa3dc9d274",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "ba4da2aecec33125775d365bd8770674e1f307ff4a19b85d384c9a4416523923",
+      "group_id": "2a37ad44786f6cdd7847a2224bb3c4d444219b107fedecb0d60b7e6a96bb35a3",
+      "html_sha256": "f8958478e7dddc9f28b8b82bec0cbb407381d9461f614f201995c49b63da2ce8",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "ba64c86b954452e6024b9ae29de89ee4170d6dc7a9b767da86975afba487c4c5",
+      "group_id": "41ac978a33e84e4eeb0e99a07ed261b9c9d1b33564a75935d1dc78b745ac1c2a",
+      "html_sha256": "d8ffceab2676b5ba8b33db447c6e587176aee9d54657c1ea6ce45596e5c05cb9",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "baa289ae6809089b4755b98305a87f386a0ddbc304d93e817fa67c2ac080786c",
+      "group_id": "bf20bc46bcc6f5b4e6012ef5752820194a088e3efdfab12691ee321037f25572",
+      "html_sha256": "75002fc85a6a6d8cabbe0e62def2fbf660620df308f3f543a9b2ddc29bf07c6a",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "bb3335a1818804ffdad50a1368e5fc3cb9ed0b757f79caefe0040309bd908a04",
+      "group_id": "de1e2b27c5a059bdfa5456df3254ca4fb4155bc4d2edcc2c0223dc768c1697df",
+      "html_sha256": "9878315c3cb931fa5f791bb8cd81ef08a172e620fc6eb4cfeaa3f1245b56eaaf",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "bd5a1c56b37608d5954a5a6d3ff0841a0ad126ec4c530616958c05da9b6ebd6d",
+      "group_id": "f970d6b502b409fb0266f1bea34dddca4d06ac20a298938cd9dde2f525142b15",
+      "html_sha256": "692ee1297ec523e2dfe351763b34f20a3718652c57ef5ef0f21b5ae3aa8c7a43",
+      "label": 1,
+      "date": "2025-10-13"
+    },
+    {
+      "archive_id": "bdc0ba75ad65ef43f1836166347e4e5477ede67237df84f683683ce0f028582e",
+      "group_id": "118b95fdef535959234cd6156ef260481a5f047f7107b60ff2ea58a7162e6b3c",
+      "html_sha256": "b328f24e20d062bedf9486694c2900419daf92632f88b42adb687b13831176ea",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "bfa33fa1b74d5feda41b318bdd80860e1ecfee5bbe3b979415098d4645383d37",
+      "group_id": "e792040383990a7e1758f5ff050217255d8fc3646bbe85220dd23e0e1c0bffd6",
+      "html_sha256": "f9cfaaaf84e99ef58953cc77cdcb7b479e9b6ee14b84542ce369ac006185b071",
+      "label": 1,
+      "date": "2025-11-04"
+    },
+    {
+      "archive_id": "bfbdb539c59dc223c16889db795245934982a54c5b9190c37f61eeba4951be10",
+      "group_id": "907867bb203aacd7d86221510c65a38832d921e3fb653414a38cac0bdbcc2bc1",
+      "html_sha256": "1a6778ad17b09c042961f4d4a807f09cfdf87f93d73cd5a5c0615c6bbbf4dbca",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "c01fc0fba315132c58a37b99c1625631af9a19b3563357b05e8703b71f66919d",
+      "group_id": "b1ad9cd0e995a4eae9fc0afa5be6c38a2bc8426d08fb7e5afaf3ed384c6ed735",
+      "html_sha256": "a8f2d7295a0bd5e962df16725fc3dcefa67036acd1d9f27ba0e5eadd7c013940",
+      "label": 1,
+      "date": "2025-10-09"
+    },
+    {
+      "archive_id": "c11992efc7f296de80ac82a6a23c1c1ebbc3a42a546d9aab2903d9e782f7f1a7",
+      "group_id": "98f46e86d4b7a54920c3721775987f84bc2b54c35829067bac00a37b9fa54bba",
+      "html_sha256": "f9f556e3b0ea4d1e9776ecc2ef2434ac92ff70e36d7f13a2398eb77d236b8c69",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "c1dcb588e0b086d49c367676d1adafcd76c3dc54090c814032d2fe6013d731f8",
+      "group_id": "524d5d527f6c6c54da807d54c2da0a7eec0cc28e5c3cdd9cf8dcded06ff21425",
+      "html_sha256": "cc0772acedcd20b229e47fbf5964579c551faac59df2e2b9a9191ec5f9a9e898",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "c3f1adb3643d81d38028995fb5e95b0db8f39584c3a2ac9bf56dd698f63fb09a",
+      "group_id": "e4c1efe646289bc8c740bcd3e0b8b986dadebe3743fff3ac510c6b31bc003070",
+      "html_sha256": "763c00ea96f743fd6dcde6671f12885aa3882b93e742d90b9ea82571da51e3c7",
+      "label": 1,
+      "date": "2025-11-01"
+    },
+    {
+      "archive_id": "c4cdd0259b4018344417b424862c8bba77e15fc021de51fdb49758bd9a5f34b6",
+      "group_id": "f610b7a204c111a782a324e932ffbaf84ed291ecad5b7e6621893bc8bf53346e",
+      "html_sha256": "999eb1ba04832969f05538434dbf2e9cd56465ba432595ab95a1fc7bfc690ae0",
+      "label": 1,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "c5d8fef18345c8edc51ebb6c326700912c029d9abe93174337a81b503c70f8e9",
+      "group_id": "c9428cd4216787073a26c1229c47a3aee6128c7295e0d594026e2ed6ead03758",
+      "html_sha256": "c88142e72b1e57d8608b91d6d292905e2bfd34dbaec13b8c2e6eeb52be084ad8",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "c6d2fa4e119a9aefa9a74b73fcf1bffd4486f4608e4d6cd9be3e508a12a4b9aa",
+      "group_id": "9d433b928204035b50a3273410a44ddde708b24dc88981af5f4083d6e3817038",
+      "html_sha256": "8928c857b72f0fe0e342654259e91068232691287ff96618605edb3bcd8e3b2e",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "c735e33c140c3b5adaa0641487c0cc0686dc92d1b281e5023a2c0a8a5f58d29e",
+      "group_id": "6d1bed9c190bfb86c6b389272c18ceb9076f88785e63bbc89eacfab74f00f2b9",
+      "html_sha256": "071b55eeae3e1f91e5da4f9b4b21cb903e3d394a99731fdf69629c1ec1b90927",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "c87dc98cbfcb0682325426228d3c2aa5a23bec946edd4ed087be68649123176a",
+      "group_id": "1290db638170975aa9a363fb18144f1e175dc021ae3063ef4a983beeaf3bd067",
+      "html_sha256": "81c2df9eaeb279c3250cb5a15e2e0cb4e8936db17629b45763e17b84d8f3ccb8",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "caa21e0686a8614b5e50290a8e7fe4a9f387138fe0e9e79bd28bec313a742ed9",
+      "group_id": "d3c1ccc6b880495eb6e849dc6fb3f42e6d04a5f5cf9f384baff64d0dea72746b",
+      "html_sha256": "8eb736e070aa3ee1f5c84ef01da5bdd9c8ea98120b7c5d79b3279f97533fe47d",
+      "label": 1,
+      "date": "2025-09-17"
+    },
+    {
+      "archive_id": "cc8e9ac8c91d88d7df8b828d1649cbc79a1cdc3d152d672b99e20753b7c6556a",
+      "group_id": "7a392165b95458308379f2643c8cab1d7ba69626a3baaf5c7e5001ee4c6bee1e",
+      "html_sha256": "b4b58a9396b317d7fb37390032e1bfb5c1a2cbdaa96013bf5c8ab684262db0c5",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "cdd918f262dd795720e89c155b43e0eb351b8f9cd7f602ab55e57477b07b75ed",
+      "group_id": "cb618406f69c712ad2a04294f4e9d67f66b0426bf944eaf8e251714c9329b566",
+      "html_sha256": "8f5d289ef583b50662e2115f81bd006876a3594285bd782e476d9823a035c71d",
+      "label": 1,
+      "date": "2025-10-12"
+    },
+    {
+      "archive_id": "cfe632a0ad3a0517c00a812c327716a434e041b0ef92650c939af65948636515",
+      "group_id": "b20df6d03812edf294108c77a8a37320ff53ea7a87d7a287a439d1b39ef305f7",
+      "html_sha256": "fd68dc317371ff9476268c055059826d6e9618536314ce6ed90b3477d5fc5534",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "d2c74c28896082ec29b677ad5284c9524f13554694ff2890e9f31158fdfef39b",
+      "group_id": "0bc5135055dc97c5f6e20009be54529fd522e4f4b3318f7f4c34068fea89eae2",
+      "html_sha256": "58fb47b9550e02a8e3d052d3eb7629e97a7bf0a4b8da9382523b48212ae60c61",
+      "label": 1,
+      "date": "2025-09-21"
+    },
+    {
+      "archive_id": "d4a222acc2f8c101297285ae507db706e2986a227b9a03c2331997b5ea87cf9b",
+      "group_id": "545807981f18ea59f7c983520b55b4fab2f3049aa3c604ae08d03f78e55260a3",
+      "html_sha256": "b963b0deb0792f98f657697647e4284235c6ae132b6950c0011950abea428f46",
+      "label": 1,
+      "date": "2025-10-22"
+    },
+    {
+      "archive_id": "d4cb9a8cfda195e92883c016f5a604a413da2d9e50b71a82507f03ac58c22a4f",
+      "group_id": "dcb7374f3ba7364c0ebbe618c4acc900df954565ef159f3e773594933eec98a5",
+      "html_sha256": "ea5b0f52e6b8bc46cee13684012abe07e083ce90b74a372fcbef77681bd70bab",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "d4eabc9945c18dc1e75520eff6f9fdd97009a39ca9d8327957fbf96890f80705",
+      "group_id": "698d5f1a176c1ff462566dc49c8bac64eefb6f5eea439a1a450089c9106578da",
+      "html_sha256": "44976ec3f6acde00e7a6e6cb7743486b4958ec057085acc80df0db5e01ffabeb",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "d51e0bb44613c0088d9a50fc4dca8b6f6f62f77dcc2b65ee999b6d1090a07458",
+      "group_id": "cce0fe1db499a3bd6a8930885ac94970e6d439f61e5a39245e1e40f5ea4ba0b6",
+      "html_sha256": "7b8dc4dc541347fb74e4933dd718adb981e124bae2cded37d903791df90aafb3",
+      "label": 1,
+      "date": "2025-10-25"
+    },
+    {
+      "archive_id": "d6f76258c9fd33264eb0fb1247bb29ac3a043e06f8b46c2a87398861211079f2",
+      "group_id": "02afb8090a1d7ca79749ee2ab2c68a251dc8699e53229396a33389a45ed82ab7",
+      "html_sha256": "712bdbe84d5baf73d3aced1da5708aef39029317f980af2fac2e7036857bbdf0",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "d8386c57cb4381aa06f12d0beb38e3067cf1e17521e2bcf4ac0b2780767691d2",
+      "group_id": "e4ad1bed22f260bba8ee4c44e06cf3a7d0236dad6ee8aed6e7b153308cef4bee",
+      "html_sha256": "51e18583862833ba2ca70931934a1a193e62faa807f7868a0db27fa75a7e2fac",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "d8548bacdfd23919b1bf8aa7890704187674a20043490aba7ccd005f6f39052d",
+      "group_id": "0a0998fbac2b33928d5cb4057e510fe91c6fb12678aea6d4eef4ba14d4d70e5d",
+      "html_sha256": "c3c5ed91a6eb45bc2485b891e7a8a01aa8cc5427ce46c2d7c55844694ecb6895",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "da1f76d52fe6480c567ca32b89971c61cb6f9c206eb4a9d3c0664cca1353d80c",
+      "group_id": "782cdd0eae76234592fbc060df0434b7d4388243b5015a4338e8381ccb6f029d",
+      "html_sha256": "722ea547bafb88888e14877cc714aa77686d5d01a2c778514ab17ccf98d3617c",
+      "label": 1,
+      "date": "2025-10-23"
+    },
+    {
+      "archive_id": "da6459f157d71a8911c5d9e27cbc170cb17d129d7e42d004e590951d924bc812",
+      "group_id": "9d96c82c6cc4f4f170c17b6832cf240b9fc83a48e254e2c8125d0d47459a3cb4",
+      "html_sha256": "9bcfd042abb128533a04f4e8cad9d38516ced3cdf23995ce2b74b7a45c03b608",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "db1ae23caf41ca905dcdfd7654d850a07d020698a461eb65dd8fa79da0400753",
+      "group_id": "bde29aeeaa3bb40e6c6c9dd8e4c7633f10f66dc3941d97503c4de1121e2733ee",
+      "html_sha256": "4a9595048bfae3f151258100951658a315e45865c8846b24d1b33e679be3e580",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "de87804ac41b04256d963ab87eb40da8791ce165b8fd236c53015310b2655958",
+      "group_id": "1c35d91809881925f7d4450623532aba96fdfe15c6c68cf3ab5ab9b066b6646d",
+      "html_sha256": "cbf908dcea90b7c2dadb70f747d6566ec968e281a96386ae34dd34c836c42c05",
+      "label": 1,
+      "date": "2025-09-10"
+    },
+    {
+      "archive_id": "df29cb4c745cfa6bf60ee9d469f6243f955297a225ba39519b798fe1138fcbc0",
+      "group_id": "94a6c6e06eec8282a84ada121d8041197bb07449cc04c573ee69f8450ff9b178",
+      "html_sha256": "ba89ac15cc6806b2e6797b805c517c62f3478e040476b8ec5fa492f30e939104",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "e07a6fc5fbab305f7d30ee948db1eb6b26556b0dfaa880b3705713c18c0266d7",
+      "group_id": "23f8bc1d91710e9fd58bb8e70aead56e8f2ffa9648bdfd401d64eb28f26146f1",
+      "html_sha256": "c7e0d7298a8445a0e7656b7deec867e6c5346ebeea8664d3c2e214fa0ecfcf0e",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "e2a07eab046fdd9795336d866aad8d9870f970012fd855792f92b3def6c9c735",
+      "group_id": "d4f2aa8c29673eb62375d6c6b4703787e9205095e1f3da33ec68e0f3d41a9602",
+      "html_sha256": "6889d3facb98359073a824fa608a39beda9ee6c68732fd30d8a7652f704f5be3",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "e40b292c917d888add2e785da95ff6fbc01c34f15e0fde2f794e93741963e15d",
+      "group_id": "8b162c3a688e46dd3994e6228cb0425e2cdbcf0d1aa4b87b1d6b329416510463",
+      "html_sha256": "5be7a9d9bfccae0ed509873d0d961e5d70bb271a55b667b504a82a3fbb722e40",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "e862699ee44e02da6158e61c2273a8de3386d37e05f453c646e71983f6b18cba",
+      "group_id": "0a0724d01d9788b3dbd9a6feb62052ef05b6404ffd5bcc0a34c90061998a446c",
+      "html_sha256": "29365c57548b3b4562a19aab731cbc708b527d7a93f743bb776e5316ecc4e367",
+      "label": 1,
+      "date": "2025-10-21"
+    },
+    {
+      "archive_id": "e8945004d6212e2431f374ddb1c2fa038e74012556b18ca160c9bb4d72b1f7d4",
+      "group_id": "404a25f1f69a0304fe47862964879e859327dd9057cf238a27ca31ebef07158d",
+      "html_sha256": "c142da1deec8a08d296f0d62036f25635e33c1626a3613421ae58ba1059d59dc",
+      "label": 1,
+      "date": "2025-11-02"
+    },
+    {
+      "archive_id": "eb79e0271eee3270bb9fcf58adf69e08f2273643335f196be8c3cd0f20564482",
+      "group_id": "d3efabad50c2b0e9f33cc79f534d9f77e92938b2b8a288dc381569e622ff21eb",
+      "html_sha256": "ccd1f076addaa6701eb497c8a5235b61d02855ca98de68629ad19166552d296e",
+      "label": 1,
+      "date": "2025-11-03"
+    },
+    {
+      "archive_id": "ec034552d52cae6f69eab6ea896fd342a4f3a6fc14fdbe778d221e6cf35519dd",
+      "group_id": "8a087b07f3396a69e0edb6b2463e47187d950a83caa67282a8a84ea3cc171f9b",
+      "html_sha256": "0328641a0772dd64aff4d30d6184de046fb89f50125a58a5d6344948666de480",
+      "label": 1,
+      "date": "2025-10-24"
+    },
+    {
+      "archive_id": "ec2c3b46c8b2722ae4ff65fa265e89e4eafd326f4cc081c9349a091c97c1afec",
+      "group_id": "cd6c0e8d3057ccc1d626fd319b608fc83b48bbab2646bd1bfb2235cf0a1c4ccf",
+      "html_sha256": "1c1ea2b82063fd067d789c91e312b4712c144aed54757927407e040952267ebf",
+      "label": 1,
+      "date": "2025-10-26"
+    },
+    {
+      "archive_id": "ee7ed3611799f70e89222c2d8fad7f79296d2eb9a925656546e7d691f424a2ec",
+      "group_id": "5df8ddb5e3201d63ccbc6de66569c4a29916345c74f182d30e6e5552522968aa",
+      "html_sha256": "f98509007a597c1ac360dc4385e75f2b2b8405538d043633e8e873474b98a931",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "f30700d068b396f18fc3761b8e26dc611e66cde3c9dce31a42486b0d5845dea8",
+      "group_id": "b2b503584d8fa446fc8ecf72de428952ab3f38c5cf08a87ae6356ed45baa29ac",
+      "html_sha256": "3267fad09c013d5c7c125b43c6abe60ce94727906f616367aaa83feea77272d2",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "f441f3e5c1541589bfcb27ce76430e0972a95ce53d236951c175ad7a4ebd11f1",
+      "group_id": "3bcb746a15159ed3bda0212e7f6527d2c41f5c3178b9099f420d9b582ddb89e4",
+      "html_sha256": "525830697a7ef004cb24b0ffcf6e899e705fe59fe28c1d91783d674f046b4b88",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "f51c040ed1e13af2aa9c6e6ddd17ddb2c9c9c02d011810bf0fd2c65e19177cfe",
+      "group_id": "26a5150b045c8e798d29f0e76ce02e45e5304679dba072ebb1463c19c7bd92f7",
+      "html_sha256": "159c4a54e3f647c24525c6819704828852635545bf679b17e839071baff15bb8",
+      "label": 1,
+      "date": "2025-10-19"
+    },
+    {
+      "archive_id": "f648fe92bbc4ce68c535dbb6b96fb71e07050cd3088e1391020f7c591c7ac770",
+      "group_id": "6da63c511328a876885421a5abc54be698e69d698fba6f892900a8494ad659c1",
+      "html_sha256": "04bfbdf132cfc0d0a06f29ef1ea957374f854b1071e682b800babebaf53301f5",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "f684fe47d3c4d5e893baac110a9c65db2b8dcfa57457645210bfae8553a80f5f",
+      "group_id": "d1f923a09c54ff6a7e9c833bce24981a425cf9cafe8ed208776ce750bd521934",
+      "html_sha256": "a14731cf3232039a9d4807d6bf9fd2e2b2c3391739fe8f69032dc836c8a4ca44",
+      "label": 1,
+      "date": "2025-10-31"
+    },
+    {
+      "archive_id": "f69bd4fca4d8e84da5bf2124f039d2bafde838a8fb601851bbdfe604c28617b5",
+      "group_id": "a2294d424f87ae6f33ae61a77febf23559a7a566771d50d127a34874993477ec",
+      "html_sha256": "52d6015ec78f54218dc6a16c9746abbbd9d8f7a2c4903353a8d44c8566f03518",
+      "label": 1,
+      "date": "2025-10-20"
+    },
+    {
+      "archive_id": "f72d8786bacf7fb685cefc8044dfccc30536d1eb63c9ae160ed342a0e70d32a1",
+      "group_id": "908a7c1fd01a2328be3c760f01978a8b1d62bb55cc13bef455ef14645875fc9c",
+      "html_sha256": "bdbd57bb1445006a9d0d7b8c54aa39d13fac15e6f5ab15991f1cfb825b10968c",
+      "label": 1,
+      "date": "2025-09-20"
+    },
+    {
+      "archive_id": "f88f5e0aac5cac91b75fbf169cec837c9d492e4007250314084298ef6d06d612",
+      "group_id": "cc89312edfb616dca4fb3e6513d74573261dbcffca984bee0ccf26a5e5f4522d",
+      "html_sha256": "542af51614263ee86f0508ec20185d064b1adebaa7586d14d4523b0c382fd9fd",
+      "label": 1,
+      "date": "2025-10-02"
+    },
+    {
+      "archive_id": "f925b729a258e9cdaf9f4f368838d5b4440a6b67869426a469b3b55754717e17",
+      "group_id": "1fddaba87e93cc7c637df37fe0580050a993513d14bc8fe5f08019ab3cbd5e29",
+      "html_sha256": "1c5b59f7034759cd0a8c5e0082d7142cdf38ff34b78ca725b889e2757df7b09c",
+      "label": 1,
+      "date": "2025-10-28"
+    },
+    {
+      "archive_id": "f9768ab5bd23dd2923a506655254cf73ab1bb6c6011d8ad2968ee720dd3d0aa9",
+      "group_id": "921155e712b401d305d43bad4b34b821ae87a5aceff57aca3412db4c816e4418",
+      "html_sha256": "d62879d8af3440cc567bdae93c76d19c178735e1411542c5c992494055435400",
+      "label": 1,
+      "date": "2025-11-05"
+    },
+    {
+      "archive_id": "fc8d180b8c1c5489dcd01c5bfd7df28f3f6620e65d14199e6466651510daa8fd",
+      "group_id": "11aa8b7b2322eacd8e74c00cc81a4bf785d05944c452b8dd06aeb0e9576b42d4",
+      "html_sha256": "d69eea32cf67f87de42f6bfa92d7f7075c6c7b9a487645b810397b04c633fad3",
+      "label": 1,
+      "date": "2025-10-02"
+    },
+    {
+      "archive_id": "feb5dcbb21b01858cd686a8168147289b5ff14fa52f721eedf1d3255111460b8",
+      "group_id": "6bc21e24ac315be6b206de9959e99c4094ff97012d428abc047a8880ab5b14ea",
+      "html_sha256": "d1ae0a404ae4d554c407cf843d299ce48a1e4c429f2b8a6db08edd3d79cd4b16",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "feffc8013e01a27811f27790c7f3fc7989341ea0f99646e865a2f609a106678a",
+      "group_id": "f1a35f5404293232eb72e39f95c2bd1674b58f59a3680d06e1f3b84a94f2e789",
+      "html_sha256": "70efa22d97b18376c5a53ed50177dc2f4c90b7ea244731f729b28db88777998a",
+      "label": 1,
+      "date": "2025-10-29"
+    },
+    {
+      "archive_id": "ff7040560b7e4e9fcd1afbc0cfae2ac99676653a9e9d66e02506f4eb77d9f13f",
+      "group_id": "428bd7c1a6524b99b51c1f6f43e4d842beca7e8d2a8d0a4da0e599b27090c74f",
+      "html_sha256": "6555d48e87d3203b3aff7d9c6adab98589ec344845cea61f7f3a4e7f0d50adc5",
+      "label": 1,
+      "date": "2025-10-27"
+    },
+    {
+      "archive_id": "ffe024e56210c78e7bb0d070a352437938c64da2678d3d9a861033fcc1d1e294",
+      "group_id": "8b69e4de5e780687a8d69835cc04e9709d7850a17f7f20f45e4a2bf92d32f2da",
+      "html_sha256": "1baf5b9e1a5a12195cd7fbb6b2ffc29dc0b17f83b7ffdd98a0f2a4a65d6c2160",
+      "label": 1,
+      "date": "2025-10-26"
+    }
+  ]
+}

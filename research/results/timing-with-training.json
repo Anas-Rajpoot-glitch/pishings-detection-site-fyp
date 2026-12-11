@@ -1,0 +1,147 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "test": "HTTP client to API response, including live public retrieval; browser paint excluded",
+  "runs": [
+    {
+      "concurrency": 1,
+      "attempts": 12,
+      "completed": 11,
+      "within_3s": 11,
+      "median_ms": 1609.5,
+      "p95_ms": 2691,
+      "details": [
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1707
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1399
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1697
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1860
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1389
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 2307
+        },
+        {
+          "address": "https://example.com/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 2691
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1688
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1450
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1365
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1531
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1438
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "attempts": 12,
+      "completed": 4,
+      "within_3s": 4,
+      "median_ms": 2694.5,
+      "p95_ms": 2850,
+      "details": [
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 2814
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 2779
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 2557
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 2652
+        },
+        {
+          "address": "https://example.com/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 2850
+        },
+        {
+          "address": "https://example.org/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 2774
+        },
+        {
+          "address": "https://example.com/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 2737
+        },
+        {
+          "address": "https://example.org/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 2738
+        },
+        {
+          "address": "https://example.com/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 147
+        },
+        {
+          "address": "https://example.org/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 139
+        },
+        {
+          "address": "https://example.com/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 187
+        },
+        {
+          "address": "https://example.org/",
+          "status": "unable_to_assess",
+          "elapsed_ms": 152
+        }
+      ]
+    }
+  ]
+}

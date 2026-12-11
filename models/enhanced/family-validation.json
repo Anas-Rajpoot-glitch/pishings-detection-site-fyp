@@ -1,0 +1,97 @@
+{
+  "Logistic Regression": {
+    "metrics": {
+      "accuracy": 0.9231508165225745,
+      "precision": 0.9535628502802241,
+      "recall": 0.9211136890951276,
+      "f1": 0.9370574350904799,
+      "roc_auc": 0.9734663690712495,
+      "false_positive_rate": 0.07351077313054499,
+      "brier_score": 0.05887681224391476,
+      "counts": {
+        "tp": 1191,
+        "tn": 731,
+        "fp": 58,
+        "fn": 102
+      },
+      "n": 2082
+    },
+    "maximum_count_difference": 0
+  },
+  "Decision Tree": {
+    "metrics": {
+      "accuracy": 0.877521613832853,
+      "precision": 0.9528795811518325,
+      "recall": 0.8445475638051044,
+      "f1": 0.8954489544895449,
+      "roc_auc": 0.9307909313775943,
+      "false_positive_rate": 0.06844106463878327,
+      "brier_score": 0.11046878833423451,
+      "counts": {
+        "tp": 1092,
+        "tn": 735,
+        "fp": 54,
+        "fn": 201
+      },
+      "n": 2082
+    },
+    "maximum_count_difference": 0
+  },
+  "Random Forest": {
+    "metrics": {
+      "accuracy": 0.9433237271853987,
+      "precision": 0.962234461054288,
+      "recall": 0.945862335653519,
+      "f1": 0.9539781591263651,
+      "roc_auc": 0.9802196089502115,
+      "false_positive_rate": 0.060836501901140684,
+      "brier_score": 0.046138521052287974,
+      "counts": {
+        "tp": 1223,
+        "tn": 741,
+        "fp": 48,
+        "fn": 70
+      },
+      "n": 2082
+    },
+    "maximum_count_difference": 0
+  },
+  "XGBoost": {
+    "metrics": {
+      "accuracy": 0.94716618635927,
+      "precision": 0.9781729991915926,
+      "recall": 0.9358081979891725,
+      "f1": 0.9565217391304348,
+      "roc_auc": 0.9854339001957504,
+      "false_positive_rate": 0.034220532319391636,
+      "brier_score": 0.0424203033190823,
+      "counts": {
+        "tp": 1210,
+        "tn": 762,
+        "fp": 27,
+        "fn": 83
+      },
+      "n": 2082
+    },
+    "maximum_count_difference": 0
+  },
+  "Neural Network": {
+    "metrics": {
+      "accuracy": 0.9183477425552353,
+      "precision": 0.95028067361668,
+      "recall": 0.9164733178654292,
+      "f1": 0.9330708661417323,
+      "roc_auc": 0.9755767871653644,
+      "false_positive_rate": 0.07858048162230671,
+      "brier_score": 0.057507516001489005,
+      "counts": {
+        "tp": 1185,
+        "tn": 727,
+        "fp": 62,
+        "fn": 108
+      },
+      "n": 2082
+    },
+    "maximum_count_difference": 0
+  }
+}

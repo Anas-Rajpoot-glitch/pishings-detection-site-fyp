@@ -1,0 +1,53 @@
+{
+  "source": "UCI PhiUSIIL 967",
+  "source_sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "excluded": {
+    "source": 235795,
+    "protected_domain": 27804,
+    "invalid": 10
+  },
+  "split": {
+    "train": 122161,
+    "validation": 26178,
+    "test": 26178
+  },
+  "validation": {
+    "XGBoost": {
+      "n": 26178,
+      "accuracy": 0.99973259989304,
+      "recall": 0.9992383853769993,
+      "fpr": 0.00010197318105338296,
+      "roc_auc": 0.999960119399489,
+      "tn": 19611,
+      "fp": 2,
+      "fn": 5,
+      "tp": 6560,
+      "threshold": 0.39
+    },
+    "Extra Trees": {
+      "n": 26178,
+      "accuracy": 0.9993887997555199,
+      "recall": 0.9978674790555979,
+      "fpr": 0.00010197318105338296,
+      "roc_auc": 0.9996319179784582,
+      "tn": 19611,
+      "fp": 2,
+      "fn": 14,
+      "tp": 6551,
+      "threshold": 0.33
+    }
+  },
+  "algorithm": "XGBoost",
+  "threshold": 0.39,
+  "test": {
+    "n": 26178,
+    "accuracy": 0.99965619986248,
+    "recall": 0.9993763642033052,
+    "fpr": 0.0002529852256628213,
+    "roc_auc": 0.9999974677811837,
+    "tn": 19759,
+    "fp": 5,
+    "fn": 4,
+    "tp": 6410
+  }
+}

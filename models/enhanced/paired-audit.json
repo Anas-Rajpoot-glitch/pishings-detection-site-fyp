@@ -1,0 +1,34 @@
+{
+  "eligible_paired_records": 1592,
+  "both_correct": 1411,
+  "both_wrong": 70,
+  "disagreements_by_class": {
+    "phishing": {
+      "corrected_by_combined": 50,
+      "new_error_in_combined": 21
+    },
+    "legitimate": {
+      "corrected_by_combined": 28,
+      "new_error_in_combined": 12
+    }
+  },
+  "inference_time": {
+    "url_only": {
+      "n": 100,
+      "median_ms": 19.7285,
+      "p95_ms": 31.0876,
+      "max_ms": 49.5624
+    },
+    "combined": {
+      "n": 100,
+      "median_ms": 20.8389,
+      "p95_ms": 44.8572,
+      "max_ms": 55.1374
+    }
+  },
+  "computer": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.3"
+  },
+  "timing_scope": "Single-thread warmed inference on identical archived feature rows. Excludes network retrieval, evidence extraction, UI, explanation and queue delays. Use the separate full-service latency results for the three-second requirement."
+}

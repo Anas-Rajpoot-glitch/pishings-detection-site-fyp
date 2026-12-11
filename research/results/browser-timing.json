@@ -1,0 +1,165 @@
+{
+  "setup": "Windows desktop, guest checker, submit to visible result after paint, sequential",
+  "browsers": {
+    "Chrome": {
+      "version": "158.0.8127.108",
+      "rows": [
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1297,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1147,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1077,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1052,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1069,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1126,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        }
+      ],
+      "median_ms": 1101.5,
+      "p95_ms": 1297,
+      "within_3s": 6
+    },
+    "Edge": {
+      "version": "158.0.4370.61",
+      "rows": [
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1330,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1208,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1065,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1114,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.com/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 1003,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        },
+        {
+          "address": "https://example.org/",
+          "verdict": "Legitimate",
+          "elapsed_ms": 944,
+          "compared_models": [
+            "Logistic Regression",
+            "Decision Tree",
+            "Random Forest",
+            "XGBoost",
+            "Neural Network"
+          ]
+        }
+      ],
+      "median_ms": 1089.5,
+      "p95_ms": 1330,
+      "within_3s": 6
+    }
+  }
+}

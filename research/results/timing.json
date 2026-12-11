@@ -1,0 +1,147 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "test": "HTTP client to API response, including live public retrieval; browser paint excluded",
+  "runs": [
+    {
+      "concurrency": 1,
+      "attempts": 12,
+      "completed": 12,
+      "within_3s": 12,
+      "median_ms": 1143.0,
+      "p95_ms": 1631,
+      "details": [
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1361
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1068
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1041
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1064
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1152
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1130
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1351
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1256
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1631
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1134
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1232
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1034
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "attempts": 12,
+      "completed": 12,
+      "within_3s": 12,
+      "median_ms": 1864.0,
+      "p95_ms": 2237,
+      "details": [
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 2133
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 2152
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1900
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 2237
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1826
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1828
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1902
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1904
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1415
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1802
+        },
+        {
+          "address": "https://example.com/",
+          "status": "complete",
+          "elapsed_ms": 1773
+        },
+        {
+          "address": "https://example.org/",
+          "status": "complete",
+          "elapsed_ms": 1695
+        }
+      ]
+    }
+  ]
+}

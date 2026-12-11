@@ -1,0 +1,12 @@
+{
+  "manifest_version":3,
+  "name":"LinkSentry",
+  "version":"1.2.0",
+  "description":"Check public websites with LinkSentry and receive phishing warnings while browsing.",
+  "permissions":["storage","tabs","webNavigation"],
+  "host_permissions":["http://127.0.0.1/*"],
+  "optional_host_permissions":["https://*/*"],
+  "background":{"service_worker":"worker.js"},
+  "action":{"default_title":"LinkSentry","default_popup":"popup.html"},
+  "options_page":"settings.html"
+}

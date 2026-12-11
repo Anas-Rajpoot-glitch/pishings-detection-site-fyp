@@ -1,0 +1,27 @@
+{
+  "source": "https://www.kaggle.com/datasets/taruntiwarihp/phishing-site-urls",
+  "archive_sha256": "d2076cdfb371b9da65b7b8b8fcf71d2b1a7544f5002345fde0e5f15c9d6eb61f",
+  "cleaning": {
+    "source_rows": 549346,
+    "unsupported": 11422,
+    "repeated_keys": 38793,
+    "conflicting_keys": 1
+  },
+  "deployment_rows": 499130,
+  "deployment_phishing": 106864,
+  "exact_bad_keys": 106864,
+  "evaluation_training_rows": 398884,
+  "evaluation_test_rows": 100246,
+  "evaluation_training_domains": 119197,
+  "evaluation_test_domains": 29805,
+  "evaluation": "Separate domain-held-out estimator, model only, exact lookup disabled. Serving estimator fitted to all cleaned rows.",
+  "model_only_auc": 0.9715929161063156,
+  "model_only_accuracy_at_0.5": 0.924695249685773,
+  "confusion_at_0.9_TN_FP_FN_TP": [
+    77948,
+    864,
+    6642,
+    14792
+  ],
+  "version": "kaggle-v1-d2076cdfb371"
+}

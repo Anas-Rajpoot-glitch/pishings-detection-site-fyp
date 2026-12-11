@@ -1,0 +1,86 @@
+{
+  "release": "initial",
+  "since": "2020-06-01T00:00:00Z",
+  "classification": "url_only",
+  "schema": "linksentry-1",
+  "threshold": 0.5132790602220872,
+  "exclusions": {},
+  "class_cap": 0,
+  "sources": {
+    "openphish": 40,
+    "tranco": 40
+  },
+  "metrics": {
+    "count": 80,
+    "phishing": 40,
+    "legitimate": 40,
+    "domains": 80,
+    "confusion": {
+      "tn": 40,
+      "fp": 0,
+      "fn": 17,
+      "tp": 23
+    },
+    "accuracy": 0.7875,
+    "phishing_precision": 1.0,
+    "phishing_recall": 0.575,
+    "false_positive_rate": 0.0,
+    "phishing_f1": 0.7301587301587301,
+    "roc_auc": 0.9443750000000001
+  },
+  "provenance": {
+    "collected_at": "2026-12-09T17:42:24+00:00",
+    "openphish": {
+      "source": "openphish",
+      "commit_time": "2026-12-09T12:00:07Z",
+      "snapshot_sha256": "bd6b8c7ccf7b39dfaddf5cfff987e1187751c3b49d2b98f0dc90c572cc92762c",
+      "collected_at": "2026-12-09T17:42:24Z",
+      "schema": "linksentry-1",
+      "counts": {
+        "imported": 300
+      }
+    },
+    "tranco": {
+      "source": "tranco",
+      "snapshot_sha256": "eb0595ebcc8ac819fef7f2886ab590543e303b592b10446e382a9a95bdbefe56",
+      "collected_at": "2026-12-09T17:42:24Z",
+      "schema": "linksentry-1",
+      "reviews_sha256": "8e45aecaabb7e69c21de80d6a3257085e0d606ee0dbcd1d7b78ce104c43a6206",
+      "permanent_list": "https://tranco-list.eu/list/GQ5JK",
+      "list_id": "GQ5JK",
+      "counts": {
+        "unranked_or_unreviewed": 12,
+        "imported": 142
+      }
+    },
+    "cisa_registry": {
+      "source": "https://raw.githubusercontent.com/cisagov/dotgov-data/cc49b72ee65d0c47fb2e5b68fb18c8b2a0a1f1e6/current-full.csv",
+      "commit_time": "2026-12-08T17:52:21Z",
+      "sha256": "43d6cda88ec84fac39fb78f90a86d4658b682fdbd266bcd69e09fabfad1a318f"
+    },
+    "usagov_directory_sha256": {
+      "https://www.usa.gov/agency-index": "f58bf522cba1d6bf76fc99176ebc5dd39802ec3ac62b21a1ecefa3f7f531d6e0",
+      "https://www.usa.gov/agency-index/b": "859b807eb5b944adddf4ea23936ab493de344ebe6f217fc06cd860be0bca57f5",
+      "https://www.usa.gov/agency-index/c": "46ca3db395148e68aec39fd5dd2e71711d04f17508b3e5280aa77e23a34f0657",
+      "https://www.usa.gov/agency-index/d": "c72e23d7585b63bfbcafbad44bfee5ec0600bc30b34781cf91b96d37bb73e3e4",
+      "https://www.usa.gov/agency-index/e": "24638706859cfb75ae11bd3b7ab4e0bb00cb10607f6729998ca977f6feb09e48",
+      "https://www.usa.gov/agency-index/f": "cc3966682db2bd5ac8627d8f68bf11d6b164bf7babbc3f2c79fd92fa9f02d641"
+    },
+    "merge": {
+      "conflicts_quarantined": [],
+      "duplicate_observations": 0
+    }
+  },
+  "sampling": {
+    "source_observations": 442,
+    "older_domain_overlap_rows": 76,
+    "mixed_label_new_domains": 0,
+    "eligible_new_domains_by_class": [
+      82,
+      46
+    ],
+    "requested_maximum_per_class": 40,
+    "selected_per_class": 40
+  },
+  "scope": "URL-only held-out research arm, using frozen settings. One record per disjoint domain, limited to the same count per class. Legitimate labels are exact official US agency URLs cross-checked against the CISA registry and the Tranco ranking. Phishing labels reflect OpenPhish community-feed snapshot membership. Source and class are correlated. The sample is a dated pilot, not an estimate of everyday web performance."
+}

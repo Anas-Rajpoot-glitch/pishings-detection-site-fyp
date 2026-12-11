@@ -1,0 +1,28 @@
+{
+  "model_sha256": "b881c3326888c9e162ff2220c5289632e5fa946fb4dde2b1d68ee0b85379070e",
+  "archive_sha256": "9ae7908b64cc75669e4be4cbd0fec884ac2b3f4984211eacfbf013a2ada12851",
+  "html_limit_bytes": 1048576,
+  "counts_by_mode": {
+    "combined": {
+      "tn": 214,
+      "fp": 31,
+      "tp": 173,
+      "fn": 85
+    },
+    "url_only": {
+      "tn": 22,
+      "tp": 6,
+      "fp": 2,
+      "fn": 5
+    }
+  },
+  "total": 538,
+  "correct": 415,
+  "confusion": {
+    "tn": 236,
+    "fp": 33,
+    "tp": 179,
+    "fn": 90
+  },
+  "scope": "Archived HTML and URL replay. Live HTTP, TLS, registration and timing are unobserved."
+}

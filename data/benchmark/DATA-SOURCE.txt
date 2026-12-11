@@ -1,0 +1,25 @@
+Web page phishing detection, version 3
+
+Authors: Abdelhakim Hannousse and Salima Yahiouche
+Publisher: Mendeley Data (2021)
+DOI: https://doi.org/10.17632/c2gw7fy2j4.3
+Official release: https://data.mendeley.com/datasets/c2gw7fy2j4/3
+Official filename: dataset_B_05_2020.csv
+Official SHA-256: 21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c
+License: Creative Commons Attribution 4.0 International
+License text: https://creativecommons.org/licenses/by/4.0/
+
+The bundled release uses dataset_hannousse_mirror.csv, a publicly redistributed CSV.
+Mirror: https://github.com/mashmail/phishing-detection-ml/blob/main/data/raw/dataset_hannousse.csv
+Local copy SHA-256: 2297a707f98def73445d4a2882dbadd6f490b9c82743ee284b8d013836fcf22f
+The local file was renamed and kept byte-for-byte as downloaded from the mirror.
+Its hash differs from the publisher's. Row counts and label counts match the release
+description. The equivalence of all individual values was not established.
+To repeat the experiment on the versioned original, download it through Mendeley
+and verify its SHA-256. From the project root, run the following command in the
+installed Python environment, pointing --csv at the original downloaded file.
+python -m ml.train --csv dataset_B_05_2020.csv --output models/official-v3
+
+All site addresses in this benchmark are processed as offline text, and all page and
+domain measurements in the combined baseline come from the CSV. The original study
+assembled the data in May 2020. The metrics describe this historical collection.

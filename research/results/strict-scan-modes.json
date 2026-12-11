@@ -1,0 +1,34 @@
+{
+  "model_sha256": "b881c3326888c9e162ff2220c5289632e5fa946fb4dde2b1d68ee0b85379070e",
+  "archive_sha256": "9ae7908b64cc75669e4be4cbd0fec884ac2b3f4984211eacfbf013a2ada12851",
+  "html_limit_bytes": 1048576,
+  "counts_by_mode": {
+    "combined": {
+      "tn": 121,
+      "fp": 32,
+      "tp": 168,
+      "inconclusive_legitimate": 50,
+      "fn": 22,
+      "inconclusive_phishing": 52
+    },
+    "url_only": {
+      "inconclusive_legitimate": 16,
+      "tp": 7,
+      "fp": 2,
+      "inconclusive_phishing": 4
+    }
+  },
+  "total": 474,
+  "correct": 296,
+  "confusion": {
+    "tn": 121,
+    "fp": 34,
+    "tp": 175,
+    "inconclusive_legitimate": 66,
+    "fn": 22,
+    "inconclusive_phishing": 56
+  },
+  "scope": "Archived HTML and URL replay. Live HTTP, TLS, registration and timing are unobserved.",
+  "excluded_kaggle_domains": 64,
+  "index_lookup_used": false
+}

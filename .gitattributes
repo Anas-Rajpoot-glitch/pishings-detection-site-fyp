@@ -1,0 +1,9 @@
+# Training and evaluation verify dataset fingerprints byte for byte.
+*.csv -text
+*.npz binary
+*.joblib binary
+*.zip binary
+*.gz binary
+*.pdf binary
+*.xlsx binary
+*.png binary

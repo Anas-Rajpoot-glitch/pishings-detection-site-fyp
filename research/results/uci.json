@@ -1,0 +1,34 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+  "dataset_doi": "10.24432/C51W2X",
+  "license": "CC BY 4.0",
+  "archive_sha256": "514f582cb44cba17251baf1d59f64cddff16efa2b644d091ce8d2a1e8d492940",
+  "artifact": "Training Dataset.arff",
+  "rows": 11055,
+  "features": 30,
+  "label_mapping": {
+    "-1": "phishing",
+    "1": "legitimate"
+  },
+  "model": "RandomForestClassifier(n_estimators=160, random_state=17)",
+  "sklearn": "1.9.1",
+  "threshold": 0.5,
+  "split": "GroupShuffleSplit(random_state=17, test_size=0.20); identical feature rows form a group",
+  "unique_profiles": 5785,
+  "training_rows": 8833,
+  "test_rows": 2222,
+  "shared_profiles": 0,
+  "confusion": {
+    "tn": 1233,
+    "fp": 37,
+    "fn": 48,
+    "tp": 904
+  },
+  "accuracy": 0.9617461746174617,
+  "precision": 0.9606801275239107,
+  "recall": 0.9495798319327731,
+  "f1": 0.9550977284733227,
+  "false_positive_rate": 0.029133858267716535,
+  "roc_auc": 0.9933964136835838,
+  "applicability": "This historical feature table lacks domain identifiers. Domain and date independence cannot be verified. The model is used only for this benchmark."
+}
