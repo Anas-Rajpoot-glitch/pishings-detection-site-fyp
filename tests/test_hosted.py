@@ -9,7 +9,7 @@ import pytest
 
 from app import main
 from app.release_files import persist, restore
-from app.storage import ROOT, database
+from app.storage import ROOT, database, digest
 from ml.engine import load_release
 
 ORIGIN = "https://testserver"
@@ -66,3 +66,19 @@ def test_cloud_persistence(monkeypatch, tmp_path):
         persist(db,identifier,source)
     bundle=load_release(restore(identifier))
     assert bundle["schema_version"]==json.loads((source/"manifest.json").read_text())["schema_version"]
+    from app.training_sandbox import finish
+    from types import SimpleNamespace
+    from pathlib import Path
+    job=secrets.token_hex(8)
+    receipt=secrets.token_urlsafe(32)
+    with database() as db:
+        db.execute("INSERT INTO jobs VALUES(?,?, 'running','test',NULL,0)",(job,"test"))
+        db.execute("INSERT INTO sandbox_jobs VALUES(?,?)",(job,digest(receipt)))
+    with pytest.raises(PermissionError):
+        finish(job,"incorrect",True)
+    filesystem=SimpleNamespace(read_bytes=lambda p:(source/Path(p).name).read_bytes(),
+                               read_text=lambda p:(source/Path(p).name).read_text())
+    monkeypatch.setattr("vercel.sandbox.sync.get_sandbox",lambda **kw:SimpleNamespace(fs=filesystem,stop=lambda:None))
+    finish(job,receipt,True)
+    finish(job,receipt,True)
+    assert load_release(restore(job))["schema_version"]==bundle["schema_version"]

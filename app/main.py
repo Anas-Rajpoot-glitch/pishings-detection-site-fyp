@@ -237,6 +237,9 @@ async def report(data:Report,request:Request,u=Depends(user)):
 @app.get("/api/admin/overview")
 def overview(u=Depends(admin)):
     with database() as db:
+        if os.environ.get("VERCEL"):
+            from app.training_sandbox import expire_jobs
+            expire_jobs(db)
         reports=[dict(r) for r in db.execute("SELECT id,host,display_url,reason,status,created_at,review_note FROM reports ORDER BY created_at DESC LIMIT 250")]
         releases=[dict(r) for r in db.execute("SELECT * FROM releases ORDER BY created_at DESC")]
         jobs=[dict(r) for r in db.execute("SELECT id,status,detail,created_at FROM jobs ORDER BY created_at DESC LIMIT 50")]
@@ -258,11 +261,23 @@ def review(identifier:str,data:Review,u=Depends(admin)):
 def train(u=Depends(admin)):
     identifier=secrets.token_hex(8)
     with database() as db:
+        if os.environ.get("VERCEL"):
+            from app.training_sandbox import expire_jobs
+            expire_jobs(db)
         try:
             db.execute("INSERT INTO jobs VALUES(?,?,?,?,?,?)",(identifier,stamp(),"queued","Waiting to train",u["id"],time.time()))
         except sqlite3.IntegrityError:
             raise HTTPException(409,"Another training job is already in progress.")
-    if database_url():
+    if os.environ.get("VERCEL"):
+        from app.training_sandbox import launch
+        try:
+            launch(identifier)
+        except Exception as exc:
+            import logging
+            logging.getLogger(__name__).error("Sandbox launch failed (%s)",type(exc).__name__)
+            with database() as db:
+                db.execute("UPDATE jobs SET status='failed',detail='The hosted training worker failed to start.' WHERE id=? AND status IN ('queued','running')",(identifier,))
+            raise HTTPException(503,"Unable to start the hosted training worker.") from None
         return {"id":identifier,"status":"queued"}
     try:
         subprocess.Popen([sys.executable,"-m","app.jobs",identifier],cwd=ROOT,
@@ -272,6 +287,21 @@ def train(u=Depends(admin)):
         with database() as db: db.execute("UPDATE jobs SET status='failed',detail='Could not start training' WHERE id=?",(identifier,))
         raise HTTPException(503,"Unable to start the training process.")
     return {"id":identifier,"status":"queued"}
+
+class TrainingResult(BaseModel):
+    success: bool
+
+@app.post("/api/training-result/{identifier}")
+def training_result(identifier:str,data:TrainingResult,request:Request):
+    auth=request.headers.get("authorization","")
+    if not os.environ.get("VERCEL") or not auth.startswith("Bearer ") or len(auth)>180:
+        raise HTTPException(403,"Invalid job receipt.")
+    from app.training_sandbox import finish
+    try:
+        finish(identifier,auth[7:],data.success)
+    except PermissionError:
+        raise HTTPException(403,"Invalid job receipt.") from None
+    return {"received":True}
 
 @app.post("/api/admin/releases/{identifier}/activate")
 def activate(identifier:str,u=Depends(admin)):

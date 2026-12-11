@@ -52,3 +52,4 @@ uvicorn==0.56.0
 xgboost-cpu==3.4.1 ; sys_platform == "linux" and platform_machine == "x86_64"
 xgboost==3.4.1 ; sys_platform != "linux" or platform_machine != "x86_64"
 psycopg[binary]==3.3.10
+vercel-sandbox==1.4.0

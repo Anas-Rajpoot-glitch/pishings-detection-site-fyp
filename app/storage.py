@@ -72,6 +72,8 @@ def initialize():
         CREATE TABLE IF NOT EXISTS activations(id {identity},release_id TEXT,actor INTEGER,created_at TEXT);
         """)
         if pg:
+            db.execute("""CREATE TABLE IF NOT EXISTS sandbox_jobs(
+                job_id TEXT PRIMARY KEY REFERENCES jobs(id), receipt TEXT NOT NULL)""")
             db.execute("""CREATE TABLE IF NOT EXISTS release_files(
                 release_id TEXT NOT NULL REFERENCES releases(id),name TEXT NOT NULL,
                 content BYTEA NOT NULL,PRIMARY KEY(release_id,name))""")
