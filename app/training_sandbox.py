@@ -1,5 +1,4 @@
 """Run an isolated first-party training job. Database access stays in the API."""
-import hashlib
 import json
 import os
 import re
@@ -35,10 +34,14 @@ def launch(identifier):
     box = create_sandbox(name="linksentry-"+identifier, source=source, persistent=False,
                          image="vercel/sandbox/python:al-3.13.1", execution_time_limit=LIMIT)
     try:
+        checkout = "/pishings-detection-site-fyp"
+        head = box.run_command("git", ["rev-parse", "HEAD"], cwd=checkout, capture_output=True, check=True)
+        if head.stdout.decode().strip() != revision:
+            raise RuntimeError("Sandbox checkout does not match the deployed commit.")
         box.fs.write_text("/tmp/reviews.json", json.dumps(examples), mode=0o600)
         with database() as db:
             db.execute("UPDATE jobs SET status='running',detail='Training on Vercel' WHERE id=?",(identifier,))
-        box.create_command("python3", ["-m","app.sandbox_worker"],
+        box.create_command("python3", ["-m","app.sandbox_worker"], cwd=checkout,
                            env={"JOB_CALLBACK":"https://"+hostname+"/api/training-result/"+identifier,
                                 "JOB_RECEIPT":token,"PYTHONUNBUFFERED":"1"})
     except Exception:
